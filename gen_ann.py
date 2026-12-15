@@ -161,6 +161,58 @@ M = {
     None),
 }
 
+# ---- titulo em INGLES (padrao da loja): modelo + print como no site; cor em ingles ----
+EN = {
+ "b0014539fa752-002": "Storma Slim Fit Shirt with Lace",
+ "b0013790fa752-002": "Alba Asymmetric Wrap Shirt",
+ "b0014336fa134-099": "Otelli Slim Fit Tuxedo Shirt",
+ "b0010219fa749-378": "Elisabeth Long High Comfort Shirt Roses Devore Velvet",
+ "b0010219fa749-099": "Elisabeth Long High Comfort Shirt Devore Velvet",
+ "b0010219fa026-099": "Elisabeth Long High Comfort Shirt",
+ "b0010219fa026-002": "Elisabeth Long High Comfort Shirt",
+ "b0014835fa752-002": "Tonette Lace Plastron Shirt",
+ "b0014835fa752-099": "Tonette Lace Plastron Shirt",
+ "b0014811fa752-002": "Otine Ruffled Frame Shirt",
+ "b0014811fa132-099": "Otine Ruffled Frame Shirt",
+ "b0014812fa763-230": "Chantal Bow Tie Collar Shirt",
+ "b0014812fa806-330": "Chantal Bow Tie Collar Shirt",
+ "b0014523fa698-002": "Isaka Cropped Shirt with Lace",
+ "b0014765fa637-003": "Gitti East Of Eden Micro T-Shirt",
+ "b0014764fa206-099": "Nikita Relax Fit Boxy T-Shirt Wait For Me Draft",
+ "b0014763fa698-098": "Nikita Relax Fit Boxy T-Shirt Le Voyage Imaginaire",
+ "b0014760fa206-003": "Floor Micro T-Shirt Frame Farewell Ballad",
+ "b0014759fa206-099": "Floor East Of Eden Micro T-Shirt",
+ "b0014758fa206-099": "Frieke Relax Fit Boxy T-Shirt Angel Voice Script",
+ "b0014757fa206-099": "Frieke Relax Fit Boxy T-Shirt Silent Eyes",
+ "b0014756fa206-099": "Aga High Comfort T-Shirt Dialogue Lines",
+ "b0014755fa206-003": "Fanie Standard T-Shirt East Of Eden Screen",
+ "b0014755fa206-099": "Fanie Standard T-Shirt East Of Eden Screen",
+ "b0015336fa861-d0035": "Wrinkled Cropped Raglan Top Eyes Without A Face",
+ "b0015335fa861-099": "Billy Idol T-Shirt Portrait",
+ "b0015334fa861-003": "Micro T-Shirt Wants You",
+ "b0014681fa206-003": "Nikita Relax Fit Long Sleeve Boxy T-Shirt School Boy",
+ "b0014679fa206-003": "Floor Micro T-Shirt Le Voyou",
+ "b0014677fa206-099": "Aga High Comfort T-Shirt Lost Letter",
+ "b0014677fa206-003": "Aga High Comfort T-Shirt Lost Letter",
+ "b0014482fa790-098": "Floor Micro T-Shirt AD Emblem",
+ "b0014238fa206-003": "Agneta High Comfort T-Shirt Detachable Collar",
+ "b0014244fa757-295": "Nikita Relax Fit Boxy T-Shirt The Velvet Evening",
+ "b0014240fa206-003": "Floor Micro T-Shirt Monogram",
+ "b0014236fa206-099": "Fanie Standard T-Shirt The Return Of Light",
+ "b0014236fa206-003": "Fanie Standard T-Shirt The Return Of Light",
+ "b0014240fa206-099": "Floor Micro T-Shirt Monogram Short Sleeve",
+ "b0014239fa206-099": "Floor Micro T-Shirt Monogram Soft",
+ "b0014239fa206-003": "Floor Micro T-Shirt Monogram Soft",
+ "b0012545fa045-099": "Fanie Standard Fit T-Shirt Holy",
+ "b0012545fa045-001": "Fanie Standard Fit T-Shirt Holy",
+}
+COR_EN = {
+ "Branco Natural": "Natural White", "Branco": "White", "Preto": "Black",
+ "Carmesim": "Crimson", "Amendoa": "Almond", "Rosa Perola": "Pearl Pink",
+ "Marfim": "Ivory", "Marfim e Preto": "Ivory/Black", "Preto Desbotado": "Faded Black",
+ "Camelo": "Camel",
+}
+
 def key(handle):
     # pega o trecho b00XXXXXXfaYYY-ZZZ (codigo + cor) do fim do handle
     m = re.search(r"(b\d{7}[a-z]{2}\d{3}(?:-[a-z0-9]+)?)$", handle)
@@ -182,18 +234,20 @@ def main():
         preco = preco7(eur)
         br, nota = conv_sizes(p["sz"])
         imgs = [PRE + f for f in p["im"]]
-        nome = f"ANN DEMEULEMEESTER {core} {cor}".upper()
-        # descricao 3a pessoa
+        en_core = EN[k]
+        cor_en = COR_EN[cor]
+        nome = f"ANN DEMEULEMEESTER {en_core} {cor_en}".upper()
+        # descricao 3a pessoa (PT)
         desc = f"{det}. {core} da Ann Demeulemeester, na cor {cor.lower()}."
         bullets = [f"Material: {material}", det + ".", nota]
         if fit:
             bullets.append(fit + ".")
         bullets.append("Peca original Ann Demeulemeester, importada · pronta entrega")
         tipo = "Camisa" if core.lower().startswith("camisa") else ("Top" if core.lower().startswith("top") else "Camiseta")
-        seo_t = f"{core} Ann Demeulemeester {cor}"[:70]
+        seo_t = f"{en_core} Ann Demeulemeester {cor_en}"[:70]
         seo_d = (f"{core} da Ann Demeulemeester em {cor.lower()}. Original, importada, "
                  f"em ate 12x no cartao. Compre na Stivali.")[:160]
-        tags = ["ann demeulemeester", "feminino", tipo.lower(), cor.lower()]
+        tags = ["ann demeulemeester", "feminino", tipo.lower(), cor_en.lower()]
         out.append({
             "name": nome, "brand": "Ann Demeulemeester", "marca_header": "ANN DEMEULEMEESTER",
             "secao": "CAIMENTO & MATERIAL", "images": imgs, "color": cor,
