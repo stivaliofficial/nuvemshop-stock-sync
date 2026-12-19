@@ -672,17 +672,30 @@ def expandir_colecao(entry):
 
 def shopify_disponivel(url_produto):
     """True se o produto Shopify tem alguma variante disponivel (nao esgotado).
+    Usa primeiro o endpoint .js (traz 'available' real); o .json devolve
+    available=null em varios produtos e nao e confiavel.
     Em caso de duvida/erro, retorna True (nao bloqueia)."""
     base = url_produto.split("?")[0].rstrip("/")
-    try:
-        r = SESSION.get(base + ".json", timeout=30)
-        if r.status_code == 200:
-            vars_ = r.json().get("product", {}).get("variants", [])
-            if vars_:
-                return any(v.get("available", True) for v in vars_)
-    except Exception:  # noqa
-        pass
-    return True
+    for ext in (".js", ".json"):
+        try:
+            r = SESSION.get(base + ext, timeout=30)
+            if r.status_code != 200:
+                continue
+            d = r.json()
+            prod = d.get("product", d)  # .js = produto na raiz; .json = {"product": ...}
+            top = prod.get("available", None)
+            if top is not None:
+                return bool(top)
+            vars_ = prod.get("variants", [])
+            avs = [v.get("available") for v in vars_]
+            if any(a is True for a in avs):
+                return True
+            if vars_ and all(a is False for a in avs):
+                return False
+            # available ausente/null em tudo -> endpoint nao confiavel, tenta o proximo
+        except Exception:  # noqa
+            pass
+    return True  # em duvida, nao bloqueia (robo noturno desativa o que esgotar)
 
 
 def expandir_tnf(entry):

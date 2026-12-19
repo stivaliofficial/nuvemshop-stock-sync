@@ -23,7 +23,7 @@ def add(name,cor,eur,w,tags,desc,handle,sizes=None,prices=None):
       "seo_title":name.title()[:70],
       "seo_description":(name.title()+" da Rhode (Hailey Bieber). Original, importado, em ate 12x no cartao.")[:160],
       "tags":tags,"sizes":sizes or ["\u00danico"],"category_id":CAT,"weight":w,"stock":2,
-      "shopify_url":BASEURL+handle}
+      "shopify_url":BASEURL+handle,"imagens_por_url":True}
     if prices:
         item["prices_by_size"]={k:preco(v) for k,v in prices.items()}
         item["price_brl"]=min(item["prices_by_size"].values())
