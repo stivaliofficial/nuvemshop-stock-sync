@@ -847,6 +847,12 @@ class Nuvemshop:
             raise RuntimeError(f"{r.status_code}: {r.text[:500]}")
         return r.json()
 
+    def update_variant(self, pid, vid, data):
+        r = self._req("PUT", f"/products/{pid}/variants/{vid}", json=data, timeout=60)
+        if r.status_code >= 400:
+            raise RuntimeError(f"variante {r.status_code}: {r.text[:200]}")
+        return r.json()
+
 
 SELO = ("<p><br></p><hr><p><strong>\u2713 Produto 100% original, verificado pela nossa "
         "curadoria antes do envio.<br>\u2713 Compra 100% segura \u00b7 Em at\u00e9 12x no "
@@ -904,6 +910,35 @@ def monta_payload(p, imgs):
     }
 
 
+def monta_payload_cores(p):
+    """Produto UNICO com varias CORES, cada cor com sua propria foto.
+    Cada item de 'color_variants' = {cor, price_brl, img (url), sizes?}.
+    As imagens vao na ordem das cores (position 1..N); depois o main() linka
+    cada variacao a sua imagem pela posicao."""
+    cvs = p["color_variants"]
+    images, variants = [], []
+    for i, cv in enumerate(cvs):
+        images.append({"src": cv["img"], "position": i + 1})
+        for t in cv.get("sizes", ["\u00danico"]):
+            variants.append({"price": f'{float(cv["price_brl"]):.2f}', "stock": p.get("stock", 2),
+                             "values": [{"pt": cv["cor"]}, {"pt": t}],
+                             "weight": p.get("weight", 0.2), "width": 10, "height": 6, "depth": 10})
+    return {
+        "name": {"pt": p["name"]},
+        "description": {"pt": monta_descricao(p)},
+        "brand": p.get("brand", "Rhode"),
+        "published": True,
+        "requires_shipping": True,
+        "attributes": [{"pt": "Cor"}, {"pt": "Tamanho"}],
+        "categories": p.get("category_ids") or [p["category_id"]],
+        "seo_title": {"pt": p["seo_title"]},
+        "seo_description": {"pt": p["seo_description"]},
+        "tags": ", ".join(p.get("tags", [])),
+        "variants": variants,
+        "images": images,
+    }
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--arquivo", required=True, help="JSON de produtos, ex.: acne_saias.json")
@@ -938,6 +973,35 @@ def main():
         mpn = p.get("mpn", "")
         _tam = " | ".join(str(t) for t in p.get("sizes", []))
         print(f"[{i}/{len(produtos)}] {nome}  ->  R$ {p['price_brl']:.0f}  ({p['color']})  [tam: {_tam}]")
+        if p.get("color_variants"):
+            cvs = p["color_variants"]
+            print(f"    produto UNICO com {len(cvs)} cores (1 foto por cor)")
+            if not args.live:
+                continue
+            try:
+                existentes = ns.find_by_name(nome)
+                if existentes and not args.substituir:
+                    print("    ja existe na loja -> pulando"); pulados += 1; continue
+                if existentes and args.substituir:
+                    for pid in existentes:
+                        ns.delete(pid)
+                    print(f"    (apaguei {len(existentes)} versao(oes) antiga(s))")
+                prod = ns.create(monta_payload_cores(p))
+                pid = prod["id"]
+                pos2img = {im.get("position"): im.get("id") for im in prod.get("images", [])}
+                cor2pos = {cv["cor"].strip().lower(): idx + 1 for idx, cv in enumerate(cvs)}
+                linked = 0
+                for v in prod.get("variants", []):
+                    vals = v.get("values", [])
+                    cor = (vals[0].get("pt") if vals else "") or ""
+                    img_id = pos2img.get(cor2pos.get(cor.strip().lower()))
+                    if img_id:
+                        ns.update_variant(pid, v["id"], {"image_id": img_id}); linked += 1
+                print(f"    + criado ({len(cvs)} cores, {linked} fotos linkadas a variacoes)"); criados += 1
+                time.sleep(1)
+            except Exception as e:  # noqa
+                print(f"    ! falhou: {e}"); falhas += 1
+            continue
         if p.get("shopify_url") and not p.get("images"):
             if not shopify_disponivel(p["shopify_url"]):
                 print("    esgotado na Rhode -> pulando"); pulados += 1; continue

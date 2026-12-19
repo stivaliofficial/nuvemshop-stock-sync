@@ -32,13 +32,8 @@ def add(name,cor,eur,w,tags,desc,handle,sizes=None,prices=None):
     out.append(item)
 
 # ---------- FAMILIAS (todos os tons) ----------
-# Pocket Blush (13 tons, EUR 33)
-blush=["piggy","sprinkle","juice-box","spicy-marg","freckle","tan-line","teacup","sleepy-girl","toasted-teddy","sun-soak","plum","date-cake","candy-apple"]
-for h in blush:
-    sh=title_shade(h)
-    add(f"RHODE POCKET BLUSH {sh}".upper(),sh,33,0.15,["rhode","hailey bieber","blush",sh.lower(),"novidades"],
-        f"Blush em creme de bolso da Rhode, no tom {sh}. Desperta bochechas e labios com um rubor acetinado e difuso, de longa duracao. Formula leve que hidrata a pele, deixando as bochechas macias e com acabamento luminoso, sem efeito oleoso.",
-        "pocket-blush-"+h)
+# Pocket Blush: agora e 1 ANUNCIO UNICO com 13 cores (rhode_pocket_blush.json),
+# nao mais 13 produtos separados -> removido daqui.
 # Highlight Milk (4 tons, EUR 37)
 for n in ["01","02","03","04"]:
     add(f"RHODE HIGHLIGHT MILK {n}",n,37,0.15,["rhode","hailey bieber","iluminador",n,"novidades"],
