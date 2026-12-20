@@ -1,0 +1,163 @@
+[
+ {
+  "name": "RHODE PEPTIDE LIP BOOST",
+  "brand": "Rhode",
+  "marca_header": "RHODE",
+  "secao": "BENEFÍCIOS",
+  "color": "3 aromas",
+  "price_brl": 515.0,
+  "variant_attr": "Aroma",
+  "single_attr": true,
+  "color_variants": [
+   {
+    "cor": "Cherry Vanilla Cola",
+    "price_brl": 515.0,
+    "img": "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/lip-boost-cherry-cola-main_ec561080-6b4c-401a-b0c2-bc4f37be7c71.png"
+   },
+   {
+    "cor": "Sugarmint",
+    "price_brl": 515.0,
+    "img": "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/main-png-plb-sugarmint.png"
+   },
+   {
+    "cor": "Sem Aroma",
+    "price_brl": 515.0,
+    "img": "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/main-png-plb-unscented.png"
+   }
+  ],
+  "descricao": "O Peptide Lip Boost da Rhode e uma mascara labial plumping de textura encorpada que realca o volume dos labios instantaneamente e ao longo do tempo. A formula balmy entrega uma sensacao confortavel e deixa os labios macios e preenchidos. Escolha o aroma: Cherry Vanilla Cola (edicao limitada), Sugarmint ou Sem Aroma.",
+  "caimento_material": [
+   "Mascara labial plumping (lip mask)",
+   "Realca o volume instantaneamente e ao longo do tempo",
+   "3 aromas: Cherry Vanilla Cola, Sugarmint e Sem Aroma",
+   "Produto 100% original Rhode (Hailey Bieber)"
+  ],
+  "seo_title": "Rhode Peptide Lip Boost - 3 aromas",
+  "seo_description": "Peptide Lip Boost da Rhode, mascara labial plumping. Cherry Vanilla Cola, Sugarmint ou sem aroma. Original, importado, ate 12x.",
+  "tags": [
+   "rhode",
+   "hailey bieber",
+   "bochecha",
+   "labios",
+   "beleza"
+  ],
+  "sizes": [
+   "Único"
+  ],
+  "category_id": 41851829,
+  "weight": 0.1,
+  "stock": 4
+ },
+ {
+  "name": "RHODE PEPTIDE LIP TINT TOAST (SEM AROMA)",
+  "brand": "Rhode",
+  "marca_header": "RHODE",
+  "secao": "BENEFÍCIOS",
+  "color": "Toast",
+  "price_brl": 489.0,
+  "sizes": [
+   "Único"
+  ],
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/toast-flatlay-square.png",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/PDP-Toast-1-mobile_1a57d9f8-1c47-4288-a154-d62a002229ba.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/Mobile-ToastGrid-1.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/PDP-Toast-2-mobile_ccb614b0-23b8-419f-a992-c6dfdf2f4897.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/toast_1067ae46-555c-4eae-aa3f-630524e09b10.jpg"
+  ],
+  "imagens_por_url": true,
+  "descricao": "Peptide Lip Tint no tom Toast da Rhode: formula nutritiva com leve cor que hidrata e repoe os labios, deixando um acabamento glossy de alto brilho. Versao sem aroma. 10 ml / 0,3 fl oz.",
+  "caimento_material": [
+   "Peptide Lip Tint tom Toast - versao SEM AROMA",
+   "Hidrata e repoe os labios",
+   "Acabamento glossy de alto brilho",
+   "Produto 100% original Rhode (Hailey Bieber)"
+  ],
+  "seo_title": "Rhode Peptide Lip Tint Toast (sem aroma)",
+  "seo_description": "Peptide Lip Tint tom Toast da Rhode, sem aroma. Hidratacao e brilho glossy. Original, importado, em ate 12x na Stivali.",
+  "tags": [
+   "rhode",
+   "hailey bieber",
+   "bochecha",
+   "labios",
+   "beleza"
+  ],
+  "category_id": 41851829,
+  "weight": 0.1,
+  "stock": 3
+ },
+ {
+  "name": "RHODE POCKET PLUSH BALDWIN",
+  "brand": "Rhode",
+  "marca_header": "RHODE",
+  "secao": "BENEFÍCIOS",
+  "color": "Baldwin",
+  "price_brl": 456.5,
+  "sizes": [
+   "Único"
+  ],
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/baldwin-main.png",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/plush-baldwin-hero1-mobile.png",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/plush-baldwin-hero2-mobile.png",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/plush-baldwin-hero3-mobile.png"
+  ],
+  "imagens_por_url": true,
+  "descricao": "Pocket Plush no tom Baldwin da Rhode: um mini blush matte de edicao limitada, vestido de navy. Derrete nas bochechas e labios para um rubor aveludado, com formula leve e cremosa que constroi cor matte suave e deixa a pele hidratada.",
+  "caimento_material": [
+   "Mini blush matte (edicao limitada navy)",
+   "Rubor aveludado buildable",
+   "Formula leve e cremosa que hidrata",
+   "Produto 100% original Rhode (Hailey Bieber)"
+  ],
+  "seo_title": "Rhode Pocket Plush Baldwin - mini blush matte",
+  "seo_description": "Pocket Plush tom Baldwin da Rhode, mini blush matte (edicao limitada). Original, importado, em ate 12x na Stivali.",
+  "tags": [
+   "rhode",
+   "hailey bieber",
+   "bochecha",
+   "labios",
+   "beleza"
+  ],
+  "category_id": 41851829,
+  "weight": 0.1,
+  "stock": 3
+ },
+ {
+  "name": "RHODE POCKET BRUSH",
+  "brand": "Rhode",
+  "marca_header": "RHODE",
+  "secao": "BENEFÍCIOS",
+  "color": "unico",
+  "price_brl": 554.0,
+  "sizes": [
+   "Único"
+  ],
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/brush-main.png",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/FINAL-brush-hero1-mobile.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/brush-hero2-mobile.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/FINAL-brush-hero3-mobile.jpg"
+  ],
+  "imagens_por_url": true,
+  "descricao": "Pincel compacto da Rhode, feito para esfumar com facilidade onde voce estiver. O tamanho de bolso cabe na bolsa para retoques rapidos: use a ponta angulada para esfumar o bronzer e a ponta arredondada para difundir o blush. 5,1 pol de comprimento.",
+  "caimento_material": [
+   "Pincel compacto de bolso",
+   "Ponta angulada para bronzer, arredondada para blush",
+   "Ideal para retoques on-the-go",
+   "Produto 100% original Rhode (Hailey Bieber)"
+  ],
+  "seo_title": "Rhode Pocket Brush - pincel compacto",
+  "seo_description": "Pocket Brush da Rhode, pincel compacto para esfumar bronzer e blush. Original, importado, em ate 12x na Stivali.",
+  "tags": [
+   "rhode",
+   "hailey bieber",
+   "bochecha",
+   "labios",
+   "beleza"
+  ],
+  "category_id": 41851829,
+  "weight": 0.08,
+  "stock": 3
+ }
+]
