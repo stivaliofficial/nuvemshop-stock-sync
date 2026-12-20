@@ -1,0 +1,134 @@
+[
+ {
+  "name": "RHODE CAFFEINE RESET",
+  "brand": "Rhode",
+  "marca_header": "RHODE",
+  "secao": "BENEFÍCIOS",
+  "color": "opcoes",
+  "price_brl": 645.0,
+  "variant_attr": "Tamanho",
+  "single_attr": true,
+  "color_variants": [
+   {
+    "cor": "Big (1.7 fl oz)",
+    "price_brl": 645.0,
+    "img": "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/main-png-caffeine-reset.png"
+   },
+   {
+    "cor": "Little (0.7 fl oz)",
+    "price_brl": 508.5,
+    "img": "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/little-caffeine-reset-main.png"
+   }
+  ],
+  "descricao": "Caffeine Reset da Rhode: mascara-creme esculpente com formula rica em cafeina que desperta a pele cansada. Desincha e proporciona um efeito estimulante, deixando o rosto com aparencia mais lifted, menos inchado e mais desperto em minutos. Disponivel em dois tamanhos.",
+  "caimento_material": [
+   "Mascara-creme com cafeina",
+   "Desincha e da efeito lifted",
+   "2 tamanhos: Big (1.7 fl oz) e Little (0.7 fl oz)",
+   "Produto 100% original Rhode (Hailey Bieber)"
+  ],
+  "seo_title": "Rhode Caffeine Reset - 2 tamanhos",
+  "seo_description": "Caffeine Reset da Rhode, mascara-creme com cafeina que desincha. 2 tamanhos. Original, importado, ate 12x.",
+  "tags": [
+   "rhode",
+   "hailey bieber",
+   "skincare",
+   "beleza"
+  ],
+  "sizes": [
+   "Único"
+  ],
+  "category_id": 41851277,
+  "weight": 0.2,
+  "stock": 3
+ },
+ {
+  "name": "RHODE FULL RHODE KIT",
+  "brand": "Rhode",
+  "marca_header": "RHODE",
+  "secao": "O QUE VEM NO KIT",
+  "color": "kit skincare",
+  "price_brl": 1314.5,
+  "sizes": [
+   "Único"
+  ],
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/rhodekitmainimage_1.png",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/rhode-kit-hero-size-m-1_1.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/Hero-3-mobile_49a1e90a-5f83-4f16-b480-8177a4e9d26b.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/rhode-kit-hero-size-m_1.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/rhodekit-hero-mobile.jpg"
+  ],
+  "imagens_por_url": true,
+  "descricao": "Os classicos da Rhode reunidos na bubble bag oficial. Essenciais de skincare formulados para nutricao maxima da barreira, com toque sedoso e uso versatil: de manha e a noite, sozinhos ou com outros produtos, misturados a maquiagem ou na viagem.",
+  "caimento_material": [
+   "Kit de skincare essencial da Rhode",
+   "Vem na bubble bag oficial",
+   "Nutricao da barreira - uso manha e noite",
+   "Produto 100% original Rhode (Hailey Bieber)"
+  ],
+  "seo_title": "Rhode Full Rhode Kit - Skincare na Bubble Bag",
+  "seo_description": "Kit completo de skincare da Rhode na bubble bag oficial. Original, importado, em ate 12x na Stivali.",
+  "tags": [
+   "rhode",
+   "hailey bieber",
+   "skincare",
+   "beleza"
+  ],
+  "category_id": 41851277,
+  "weight": 0.6,
+  "stock": 3,
+  "category_ids": [
+   41852690,
+   41851277
+  ]
+ },
+ {
+  "name": "RHODE PEPTIDE LIP BOOST",
+  "brand": "Rhode",
+  "marca_header": "RHODE",
+  "secao": "BENEFÍCIOS",
+  "color": "opcoes",
+  "price_brl": 515.0,
+  "variant_attr": "Aroma",
+  "single_attr": true,
+  "color_variants": [
+   {
+    "cor": "Sugarmint",
+    "price_brl": 515.0,
+    "img": "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/main-png-plb-sugarmint.png"
+   },
+   {
+    "cor": "Sem Aroma",
+    "price_brl": 515.0,
+    "img": "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/main-png-plb-unscented.png"
+   }
+  ],
+  "descricao": "Mascara labial plumping da Rhode que realca o volume dos labios instantaneamente e ao longo do tempo. Formula balmy de toque confortavel. Escolha o aroma: Sugarmint ou Sem Aroma.",
+  "caimento_material": [
+   "Mascara labial plumping",
+   "Realca o volume dos labios",
+   "2 aromas: Sugarmint e Sem Aroma",
+   "Produto 100% original Rhode (Hailey Bieber)"
+  ],
+  "seo_title": "Rhode Peptide Lip Boost - 2 aromas",
+  "seo_description": "Peptide Lip Boost da Rhode, mascara labial plumping. Sugarmint ou sem aroma. Original, importado, ate 12x.",
+  "tags": [
+   "rhode",
+   "hailey bieber",
+   "skincare",
+   "beleza"
+  ],
+  "sizes": [
+   "Único"
+  ],
+  "category_id": 41851277,
+  "category_ids": [
+   41851277,
+   41853427,
+   41851829
+  ],
+  "weight": 0.1,
+  "stock": 4
+ }
+]
