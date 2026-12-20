@@ -1,54 +1,806 @@
 [
-  {
-    "shopify_collection": "https://www.rhodeskin.com/collections/on-the-go/products.json",
-    "category_id": 41853427,
-    "add_category_if_exists": true,
-    "brand": "Rhode",
-    "marca_header": "RHODE",
-    "secao": "BENEFÍCIOS",
-    "price_eur_map": {
-      "terry towel": 65,
-      "towel": 65,
-      "lip tint": 26,
-      "lip treatment": 26,
-      "lip shape": 32,
-      "lip boost": 30,
-      "pocket blush": 33,
-      "pocket pearl": 21,
-      "pocket bronze": 33,
-      "pocket brush": 36,
-      "snap-on lip case": 60,
-      "lip case": 50,
-      "mirror": 32,
-      "eye prep": 33,
-      "spotwear": 21,
-      "glazing milk": 42,
-      "glazing fluid": 42,
-      "glazing mist": 39,
-      "highlight milk": 37,
-      "barrier butter": 47,
-      "barrier restore": 42,
-      "pineapple": 39,
-      "caffeine": 50,
-      "travel set": 137,
-      "soft glam": 90,
-      "spotwear trio": 60,
-      "lip combos": 56,
-      "pocket duo": 64,
-      "sun-kissed": 67,
-      "the edits": 85,
-      "rhode kit": 153,
-      "on-the-go set": 135
-    },
-    "price_eur_default": 30,
-    "skip_keywords": [],
-    "tags": [
-      "rhode",
-      "hailey bieber",
-      "para levar",
-      "on the go"
-    ],
-    "weight": 0.2,
-    "stock": 2
-  }
+ {
+  "name": "RHODE POCKET BLUSH",
+  "brand": "Rhode",
+  "marca_header": "RHODE",
+  "secao": "BENEFÍCIOS",
+  "color": "opcoes",
+  "price_brl": 534.5,
+  "variant_attr": "Cor",
+  "single_attr": true,
+  "color_variants": [
+   {
+    "cor": "Piggy",
+    "price_brl": 534.5,
+    "img": "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/mainimage-SQ-piggy.png",
+    "sizes": [
+     "Único"
+    ]
+   },
+   {
+    "cor": "Sprinkle",
+    "price_brl": 534.5,
+    "img": "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/mainimage-SQ-sprinkle.png",
+    "sizes": [
+     "Único"
+    ]
+   },
+   {
+    "cor": "Juice Box",
+    "price_brl": 534.5,
+    "img": "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/mainimage-SQ-juicebox.png",
+    "sizes": [
+     "Único"
+    ]
+   },
+   {
+    "cor": "Spicy Marg",
+    "price_brl": 534.5,
+    "img": "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/mainimage-SQ-spicymarg.png",
+    "sizes": [
+     "Único"
+    ]
+   },
+   {
+    "cor": "Freckle",
+    "price_brl": 534.5,
+    "img": "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/mainimage-SQ-freckle.png",
+    "sizes": [
+     "Único"
+    ]
+   },
+   {
+    "cor": "Tan Line",
+    "price_brl": 534.5,
+    "img": "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/tanline-main_e79dd56e-2264-4542-8247-40e659c3825b.png",
+    "sizes": [
+     "Único"
+    ]
+   },
+   {
+    "cor": "Teacup",
+    "price_brl": 534.5,
+    "img": "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/teacup-main.png",
+    "sizes": [
+     "Único"
+    ]
+   },
+   {
+    "cor": "Sleepy Girl",
+    "price_brl": 534.5,
+    "img": "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/mainimage-SQ-sleepygirl.png",
+    "sizes": [
+     "Único"
+    ]
+   },
+   {
+    "cor": "Toasted Teddy",
+    "price_brl": 534.5,
+    "img": "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/mainimage-SQ-toastedteddy.png",
+    "sizes": [
+     "Único"
+    ]
+   },
+   {
+    "cor": "Sun Soak",
+    "price_brl": 534.5,
+    "img": "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/sunsoak-main_638a05cf-9dec-427c-a9b8-41d045843762.png",
+    "sizes": [
+     "Único"
+    ]
+   },
+   {
+    "cor": "Plum",
+    "price_brl": 534.5,
+    "img": "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/plum-main.png",
+    "sizes": [
+     "Único"
+    ]
+   },
+   {
+    "cor": "Date Cake",
+    "price_brl": 534.5,
+    "img": "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/datecake-main.png",
+    "sizes": [
+     "Único"
+    ]
+   },
+   {
+    "cor": "Candy Apple",
+    "price_brl": 534.5,
+    "img": "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/candy-apple-main.png",
+    "sizes": [
+     "Único"
+    ]
+   }
+  ],
+  "descricao": "Blush em creme on-the-go da Rhode: acorda bochechas e labios com um rubor acetinado e difuso que derrete na pele e dura o dia todo, com acabamento glowy sem sensacao oleosa. Escolha a cor - a foto muda conforme o tom. 5,3g / 0,18 oz.",
+  "caimento_material": [
+   "Blush em creme (13 tons)",
+   "Acabamento glowy, hidrata as bochechas",
+   "A foto muda conforme a cor escolhida",
+   "Produto 100% original Rhode (Hailey Bieber)"
+  ],
+  "seo_title": "Rhode Pocket Blush - 13 cores",
+  "seo_description": "Pocket Blush em creme da Rhode, 13 cores com foto por tom. Original, importado, em ate 12x na Stivali.",
+  "tags": [
+   "rhode",
+   "hailey bieber",
+   "para levar",
+   "beleza"
+  ],
+  "sizes": [
+   "Único"
+  ],
+  "category_id": 41853427,
+  "weight": 0.1,
+  "stock": 3
+ },
+ {
+  "name": "RHODE GLAZING MILK",
+  "brand": "Rhode",
+  "marca_header": "RHODE",
+  "secao": "BENEFÍCIOS",
+  "color": "opcoes",
+  "price_brl": 593.0,
+  "variant_attr": "Tamanho",
+  "single_attr": true,
+  "color_variants": [
+   {
+    "cor": "Big (4.2 oz)",
+    "price_brl": 593.0,
+    "img": "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/glazing-milk-sq.png"
+   },
+   {
+    "cor": "Little (1.7 oz)",
+    "price_brl": 489.0,
+    "img": "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/little-milk-menu-png-2000x2000.png"
+   }
+  ],
+  "descricao": "Glazing Milk da Rhode: leite hidratante leve que prepara e nutre a pele para o glaze assinatura da marca. Disponivel em dois tamanhos.",
+  "caimento_material": [
+   "Leite hidratante preparador",
+   "Glaze assinatura da Rhode",
+   "2 tamanhos: Big (4.2 oz) e Little (1.7 oz)",
+   "Produto 100% original Rhode (Hailey Bieber)"
+  ],
+  "seo_title": "Rhode Glazing Milk - 2 tamanhos",
+  "seo_description": "Glazing Milk da Rhode em 2 tamanhos. Hidratacao e glaze. Original, importado, em ate 12x na Stivali.",
+  "tags": [
+   "rhode",
+   "hailey bieber",
+   "para levar",
+   "beleza"
+  ],
+  "sizes": [
+   "Único"
+  ],
+  "category_id": 41853427,
+  "weight": 0.2,
+  "stock": 3
+ },
+ {
+  "name": "RHODE PEPTIDE LIP BOOST",
+  "brand": "Rhode",
+  "marca_header": "RHODE",
+  "secao": "BENEFÍCIOS",
+  "color": "opcoes",
+  "price_brl": 515.0,
+  "variant_attr": "Aroma",
+  "single_attr": true,
+  "color_variants": [
+   {
+    "cor": "Sugarmint",
+    "price_brl": 515.0,
+    "img": "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/main-png-plb-sugarmint.png"
+   },
+   {
+    "cor": "Sem Aroma",
+    "price_brl": 515.0,
+    "img": "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/main-png-plb-unscented.png"
+   }
+  ],
+  "descricao": "Mascara labial plumping da Rhode que realca o volume dos labios instantaneamente e ao longo do tempo. Formula balmy de toque confortavel. Escolha o aroma: Sugarmint ou Sem Aroma.",
+  "caimento_material": [
+   "Mascara labial plumping",
+   "Realca o volume dos labios",
+   "2 aromas: Sugarmint e Sem Aroma",
+   "Produto 100% original Rhode (Hailey Bieber)"
+  ],
+  "seo_title": "Rhode Peptide Lip Boost - 2 aromas",
+  "seo_description": "Peptide Lip Boost da Rhode, mascara labial plumping. Sugarmint ou sem aroma. Original, importado, ate 12x.",
+  "tags": [
+   "rhode",
+   "hailey bieber",
+   "para levar",
+   "beleza"
+  ],
+  "sizes": [
+   "Único"
+  ],
+  "category_id": 41853427,
+  "weight": 0.1,
+  "stock": 3,
+  "category_ids": [
+   41853427,
+   41851829
+  ]
+ },
+ {
+  "name": "RHODE CARRY CASE",
+  "brand": "Rhode",
+  "marca_header": "RHODE",
+  "secao": "DESCRIÇÃO",
+  "color": "edicao limitada",
+  "price_brl": 645.0,
+  "sizes": [
+   "Único"
+  ],
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/carry-case-main.png",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/260910_RHODE_BDAY_04_BATHROOM_160_11-1.png",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/0926-3_Q3Product_Bag_Navy_HBBday_00251.png",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/carry-case-hero2-mobile.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/IMG-3.png"
+  ],
+  "imagens_por_url": true,
+  "descricao": "Carry Case de edicao limitada da Rhode: necessaire compacta para levar seus produtos favoritos a qualquer lugar. Acabamento premium para prep e plump on-the-go.",
+  "caimento_material": [
+   "Necessaire / case de edicao limitada",
+   "Compacta, ideal para viagem",
+   "Acabamento premium",
+   "Produto 100% original Rhode (Hailey Bieber)"
+  ],
+  "seo_title": "Rhode Carry Case - edicao limitada",
+  "seo_description": "Carry Case da Rhode, necessaire compacta de edicao limitada. Original, importado, em ate 12x na Stivali.",
+  "tags": [
+   "rhode",
+   "hailey bieber",
+   "para levar",
+   "beleza"
+  ],
+  "category_id": 41853427,
+  "weight": 0.3,
+  "stock": 3
+ },
+ {
+  "name": "RHODE POCKET DUO - BRONZE + BLUSH",
+  "brand": "Rhode",
+  "marca_header": "RHODE",
+  "secao": "O QUE VEM NO KIT",
+  "color": "combo",
+  "price_brl": 736.0,
+  "combo_mode": true,
+  "variant_attr": "Combo",
+  "combos": [
+   {
+    "nome": "Plunge + Teacup: Bronze Plunge · Blush Teacup",
+    "tons": [
+     "Bronze Plunge",
+     "Blush Teacup"
+    ]
+   },
+   {
+    "nome": "Drench + Candy Apple: Bronze Drench · Blush Candy Apple",
+    "tons": [
+     "Bronze Drench",
+     "Blush Candy Apple"
+    ]
+   },
+   {
+    "nome": "Bake + Tan Line: Bronze Bake · Blush Tan Line",
+    "tons": [
+     "Bronze Bake",
+     "Blush Tan Line"
+    ]
+   },
+   {
+    "nome": "Sunbed + Sun Soak: Bronze Sunbed · Blush Sun Soak",
+    "tons": [
+     "Bronze Sunbed",
+     "Blush Sun Soak"
+    ]
+   },
+   {
+    "nome": "Pebble + Piggy: Bronze Pebble · Blush Piggy",
+    "tons": [
+     "Bronze Pebble",
+     "Blush Piggy"
+    ]
+   },
+   {
+    "nome": "Anklet + Freckle: Bronze Anklet · Blush Freckle",
+    "tons": [
+     "Bronze Anklet",
+     "Blush Freckle"
+    ]
+   },
+   {
+    "nome": "Sip + Toasted Teddy: Bronze Sip · Blush Toasted Teddy",
+    "tons": [
+     "Bronze Sip",
+     "Blush Toasted Teddy"
+    ]
+   }
+  ],
+  "gallery": [
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/pocket-duo-menu.png",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/pocket-duo-hero3-mobile_f7df1237-3a74-460d-a8bf-4c16a4507e8b.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/pocket-duo-hero3-mobile_0df42c30-0485-4475-947c-aaa38d99a340.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/plunge-hero1-mobile_ddca1a96-fe16-4c84-bd4e-a0ee308bd6c5.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/pocket-duo-hero1-mobile.jpg"
+  ],
+  "imagens_por_url": true,
+  "descricao": "Escolha seu duo de Pocket Bronze e Pocket Blush com beneficios de skincare, por um preco unico. Bronze traz calor onde o sol naturalmente bate; Blush acorda as bochechas com rubor acetinado. Dois produtos tamanho real.",
+  "caimento_material": [
+   "Kit = Pocket Bronze + Pocket Blush (tamanho real)",
+   "Cor hidratante e buildable",
+   "7 combinacoes para escolher",
+   "Produto 100% original Rhode (Hailey Bieber)"
+  ],
+  "seo_title": "Rhode Pocket Duo - Bronze + Blush",
+  "seo_description": "Duo Rhode de Pocket Bronze e Pocket Blush, 7 combinacoes. Original, importado, em ate 12x na Stivali.",
+  "tags": [
+   "rhode",
+   "hailey bieber",
+   "para levar",
+   "beleza"
+  ],
+  "category_id": 41853427,
+  "weight": 0.3,
+  "stock": 3
+ },
+ {
+  "name": "RHODE PINEAPPLE REFRESH CLEANSER",
+  "brand": "Rhode",
+  "marca_header": "RHODE",
+  "secao": "BENEFÍCIOS",
+  "color": "opcoes",
+  "price_brl": 573.5,
+  "variant_attr": "Tamanho",
+  "single_attr": true,
+  "color_variants": [
+   {
+    "cor": "Big (5 oz)",
+    "price_brl": 573.5,
+    "img": "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/cleanser-main-png-2000x2000-revision.png"
+   },
+   {
+    "cor": "Little (1.35 oz)",
+    "price_brl": 469.5,
+    "img": "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/little-cleanser-png-2000x2000_8c69f94e-33c2-4d51-b280-c7ea7fe1dc88.png"
+   }
+  ],
+  "descricao": "Gel de limpeza Pineapple Refresh da Rhode: limpa suavemente removendo impurezas e maquiagem, deixando a pele fresca e preparada. Disponivel em dois tamanhos.",
+  "caimento_material": [
+   "Gel de limpeza facial",
+   "Pele fresca e preparada",
+   "2 tamanhos: Big (5 oz) e Little (1.35 oz)",
+   "Produto 100% original Rhode (Hailey Bieber)"
+  ],
+  "seo_title": "Rhode Pineapple Refresh Cleanser - 2 tamanhos",
+  "seo_description": "Gel de limpeza Pineapple Refresh da Rhode em 2 tamanhos. Original, importado, em ate 12x na Stivali.",
+  "tags": [
+   "rhode",
+   "hailey bieber",
+   "para levar",
+   "beleza"
+  ],
+  "sizes": [
+   "Único"
+  ],
+  "category_id": 41853427,
+  "weight": 0.3,
+  "stock": 3
+ },
+ {
+  "name": "RHODE SPOTWEAR",
+  "brand": "Rhode",
+  "marca_header": "RHODE",
+  "secao": "BENEFÍCIOS",
+  "color": "opcoes",
+  "price_brl": 456.5,
+  "variant_attr": "Opção",
+  "single_attr": true,
+  "color_variants": [
+   {
+    "cor": "Solo Strawberry",
+    "price_brl": 456.5,
+    "img": "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/spotwear-strawberry-main-png-2000x2000.png"
+   },
+   {
+    "cor": "Solo Daisy",
+    "price_brl": 456.5,
+    "img": "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/spotwear-daisy-main-png-2000x2000.png"
+   },
+   {
+    "cor": "Solo Bubble",
+    "price_brl": 456.5,
+    "img": "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/spotwear-bubble-main-png-2000x2000.png"
+   },
+   {
+    "cor": "Solo Shroom",
+    "price_brl": 456.5,
+    "img": "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/spotwear-shroom-main-png-2000x2000.png"
+   },
+   {
+    "cor": "Solo Jelly Bean",
+    "price_brl": 456.5,
+    "img": "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/spotwear-jellybean-main-png-2000x2000.png"
+   },
+   {
+    "cor": "Solo Curve",
+    "price_brl": 456.5,
+    "img": "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/spotwear-curve-main-png-2000x2000.png"
+   },
+   {
+    "cor": "Trio Mix 1 (Strawberry+Daisy+Bubble)",
+    "price_brl": 710.0,
+    "img": "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/spotwear-trio-main-png-2000x2000.png"
+   },
+   {
+    "cor": "Trio Mix 2 (Shroom+Jelly Bean+Curve)",
+    "price_brl": 710.0,
+    "img": "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/spotwear-trio-hero1-mobile.jpg"
+   },
+   {
+    "cor": "Trio Mix 3 (Strawberry+Jelly Bean+Daisy)",
+    "price_brl": 710.0,
+    "img": "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/spotwear-set-hero4-mobile.jpg"
+   },
+   {
+    "cor": "Trio Mix 4 (Bubble+Curve+Shroom)",
+    "price_brl": 710.0,
+    "img": "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/spotwear-set-hero2-mobile.jpg"
+   }
+  ],
+  "descricao": "Adesivos 100% hidrocoloide da Rhode, clinicamente comprovados para minimizar a aparencia das espinhas. Escolha SOLO (1 cartela, mais barato) ou um TRIO (3 cartelas, preco de kit). 36 adesivos por cartela.",
+  "caimento_material": [
+   "Adesivos 100% hidrocoloide (36 por cartela)",
+   "Minimiza a aparencia das espinhas",
+   "Solo (1 cartela) ou Trio (3 cartelas)",
+   "Produto 100% original Rhode (Hailey Bieber)"
+  ],
+  "seo_title": "Rhode Spotwear - solo ou trio",
+  "seo_description": "Adesivos Spotwear da Rhode: escolha solo ou trio. Original, importado, em ate 12x na Stivali.",
+  "tags": [
+   "rhode",
+   "hailey bieber",
+   "para levar",
+   "beleza"
+  ],
+  "sizes": [
+   "Único"
+  ],
+  "category_id": 41853427,
+  "weight": 0.1,
+  "stock": 3
+ },
+ {
+  "name": "RHODE PEPTIDE GLAZING FLUID",
+  "brand": "Rhode",
+  "marca_header": "RHODE",
+  "secao": "BENEFÍCIOS",
+  "color": "opcoes",
+  "price_brl": 593.0,
+  "variant_attr": "Tamanho",
+  "single_attr": true,
+  "color_variants": [
+   {
+    "cor": "Big (1.7 oz)",
+    "price_brl": 593.0,
+    "img": "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/glaze-2000x2000_1.png"
+   },
+   {
+    "cor": "Little (0.5 oz)",
+    "price_brl": 489.0,
+    "img": "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/mini-pgf-main_fbf91f2d-be27-4119-b22f-d8cb3a7ad29e.png"
+   }
+  ],
+  "descricao": "Peptide Glazing Fluid da Rhode: serum hidratante que entrega o glaze assinatura da marca e nutre a barreira da pele. Disponivel em dois tamanhos.",
+  "caimento_material": [
+   "Serum hidratante glazing",
+   "Nutre a barreira da pele",
+   "2 tamanhos: Big (1.7 oz) e Little (0.5 oz)",
+   "Produto 100% original Rhode (Hailey Bieber)"
+  ],
+  "seo_title": "Rhode Peptide Glazing Fluid - 2 tamanhos",
+  "seo_description": "Peptide Glazing Fluid da Rhode em 2 tamanhos. Glaze e hidratacao. Original, importado, ate 12x.",
+  "tags": [
+   "rhode",
+   "hailey bieber",
+   "para levar",
+   "beleza"
+  ],
+  "sizes": [
+   "Único"
+  ],
+  "category_id": 41853427,
+  "weight": 0.2,
+  "stock": 3
+ },
+ {
+  "name": "RHODE HIGHLIGHT MILK",
+  "brand": "Rhode",
+  "marca_header": "RHODE",
+  "secao": "BENEFÍCIOS",
+  "color": "opcoes",
+  "price_brl": 560.5,
+  "variant_attr": "Tom",
+  "single_attr": true,
+  "color_variants": [
+   {
+    "cor": "01",
+    "price_brl": 560.5,
+    "img": "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/highlight-milk-1-main.png",
+    "sizes": [
+     "Único"
+    ]
+   },
+   {
+    "cor": "02",
+    "price_brl": 560.5,
+    "img": "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/highlight-milk-2-main.png",
+    "sizes": [
+     "Único"
+    ]
+   },
+   {
+    "cor": "03",
+    "price_brl": 560.5,
+    "img": "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/highlight-milk-3-main.png",
+    "sizes": [
+     "Único"
+    ]
+   },
+   {
+    "cor": "04",
+    "price_brl": 560.5,
+    "img": "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/highlight-milk-4-main.png",
+    "sizes": [
+     "Único"
+    ]
+   }
+  ],
+  "descricao": "Highlight Milk da Rhode: luminizador hibrido que realca pele e maquiagem com brilho naturalmente luminoso. Escolha o tom - a foto muda conforme a opcao.",
+  "caimento_material": [
+   "Luminizador hibrido",
+   "Brilho naturalmente luminoso",
+   "4 tons (01 a 04), foto por tom",
+   "Produto 100% original Rhode (Hailey Bieber)"
+  ],
+  "seo_title": "Rhode Highlight Milk - 4 tons",
+  "seo_description": "Highlight Milk da Rhode, luminizador em 4 tons com foto por tom. Original, importado, ate 12x.",
+  "tags": [
+   "rhode",
+   "hailey bieber",
+   "para levar",
+   "beleza"
+  ],
+  "sizes": [
+   "Único"
+  ],
+  "category_id": 41853427,
+  "weight": 0.1,
+  "stock": 3
+ },
+ {
+  "name": "RHODE TERRY TOWEL",
+  "brand": "Rhode",
+  "marca_header": "RHODE",
+  "secao": "DESCRIÇÃO",
+  "color": "unico",
+  "price_brl": 742.5,
+  "sizes": [
+   "Único"
+  ],
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/towel-main.png",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/FINAL-towel-hero2-mobile.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/FINAL-towel-hero4-mobile.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/FINAL-towel-hero3-mobile.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/towel-hero1-mobile.jpg"
+  ],
+  "imagens_por_url": true,
+  "descricao": "Terry Towel da Rhode: toalha de rosto macia e absorvente, ideal para a rotina de skincare. Material terry de toque suave que cuida da pele ao secar.",
+  "caimento_material": [
+   "Toalha de rosto em terry macio",
+   "Absorvente e delicada com a pele",
+   "Ideal para a rotina de skincare",
+   "Produto 100% original Rhode (Hailey Bieber)"
+  ],
+  "seo_title": "Rhode Terry Towel - toalha de rosto",
+  "seo_description": "Terry Towel da Rhode, toalha de rosto macia para skincare. Original, importado, em ate 12x na Stivali.",
+  "tags": [
+   "rhode",
+   "hailey bieber",
+   "para levar",
+   "beleza"
+  ],
+  "category_id": 41853427,
+  "weight": 0.3,
+  "stock": 3
+ },
+ {
+  "name": "RHODE BARRIER RESTORE CREAM",
+  "brand": "Rhode",
+  "marca_header": "RHODE",
+  "secao": "BENEFÍCIOS",
+  "color": "opcoes",
+  "price_brl": 593.0,
+  "variant_attr": "Tamanho",
+  "single_attr": true,
+  "color_variants": [
+   {
+    "cor": "Big (1.7 oz)",
+    "price_brl": 593.0,
+    "img": "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/brc-2000x2000_1.png"
+   },
+   {
+    "cor": "Little (1.0 oz)",
+    "price_brl": 489.0,
+    "img": "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/mini-brc-main_a8fc3f37-b664-4fd9-865f-d18f60a76ac2.png"
+   }
+  ],
+  "descricao": "Barrier Restore Cream da Rhode: creme reparador rico que conforta e nutre a barreira da pele, deixando-a hidratada e glazed. Disponivel em dois tamanhos.",
+  "caimento_material": [
+   "Creme reparador da barreira",
+   "Pele hidratada e glazed",
+   "2 tamanhos: Big (1.7 oz) e Little (1.0 oz)",
+   "Produto 100% original Rhode (Hailey Bieber)"
+  ],
+  "seo_title": "Rhode Barrier Restore Cream - 2 tamanhos",
+  "seo_description": "Barrier Restore Cream da Rhode em 2 tamanhos. Repara a barreira. Original, importado, ate 12x.",
+  "tags": [
+   "rhode",
+   "hailey bieber",
+   "para levar",
+   "beleza"
+  ],
+  "sizes": [
+   "Único"
+  ],
+  "category_id": 41853427,
+  "weight": 0.2,
+  "stock": 3
+ },
+ {
+  "name": "RHODE SPOT CASE",
+  "brand": "Rhode",
+  "marca_header": "RHODE",
+  "secao": "DESCRIÇÃO",
+  "color": "unico",
+  "price_brl": 456.5,
+  "sizes": [
+   "Único"
+  ],
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/spot-case-main-png-2000x2000.png",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/spot-case-hero5-mobile.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/spot-case-hero1-mobile.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/spot-case-hero2-mobile.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/spot-case-hero4-mobile.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/spot-case-hero3-mobile.jpg"
+  ],
+  "imagens_por_url": true,
+  "descricao": "Spot Case da Rhode: estojo compacto para guardar e levar seus adesivos Spotwear a qualquer lugar, sempre a mao para quando precisar.",
+  "caimento_material": [
+   "Estojo para adesivos Spotwear",
+   "Compacto, ideal para levar na bolsa",
+   "Pratico para o dia a dia",
+   "Produto 100% original Rhode (Hailey Bieber)"
+  ],
+  "seo_title": "Rhode Spot Case - estojo para Spotwear",
+  "seo_description": "Spot Case da Rhode, estojo compacto para os adesivos Spotwear. Original, importado, em ate 12x.",
+  "tags": [
+   "rhode",
+   "hailey bieber",
+   "para levar",
+   "beleza"
+  ],
+  "category_id": 41853427,
+  "weight": 0.1,
+  "stock": 3
+ },
+ {
+  "name": "RHODE PEPTIDE EYE PREP",
+  "brand": "Rhode",
+  "marca_header": "RHODE",
+  "secao": "BENEFÍCIOS",
+  "color": "opcoes",
+  "price_brl": 534.5,
+  "variant_attr": "Estilo",
+  "single_attr": true,
+  "color_variants": [
+   {
+    "cor": "R Icon",
+    "price_brl": 534.5,
+    "img": "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/eyeprep-r-icon-main-png-2000x2000.png"
+   },
+   {
+    "cor": "Rhode Logo",
+    "price_brl": 534.5,
+    "img": "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/eyeprep-rhode-main-png-2000x2000.png"
+   }
+  ],
+  "descricao": "Peptide Eye Prep da Rhode: patches de hidrogel gelado que desincham e iluminam a area dos olhos, ajudando a reduzir a aparencia de linhas finas e olheiras. Escolha o estilo (6 pares).",
+  "caimento_material": [
+   "Patches de hidrogel gelado (6 pares)",
+   "Desincham e iluminam os olhos",
+   "2 estilos: R Icon e Rhode Logo",
+   "Produto 100% original Rhode (Hailey Bieber)"
+  ],
+  "seo_title": "Rhode Peptide Eye Prep - 2 estilos",
+  "seo_description": "Peptide Eye Prep da Rhode, patches de hidrogel. R Icon ou Rhode Logo. Original, importado, ate 12x.",
+  "tags": [
+   "rhode",
+   "hailey bieber",
+   "para levar",
+   "beleza"
+  ],
+  "sizes": [
+   "Único"
+  ],
+  "category_id": 41853427,
+  "weight": 0.1,
+  "stock": 3
+ },
+ {
+  "name": "RHODE SNAP-ON LIP CASE",
+  "brand": "Rhode",
+  "marca_header": "RHODE",
+  "secao": "BENEFÍCIOS",
+  "color": "opcoes",
+  "price_brl": 710.0,
+  "variant_attr": "Opção",
+  "single_attr": true,
+  "color_variants": [
+   {
+    "cor": "Somente a Case (Grey)",
+    "price_brl": 710.0,
+    "img": "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/snap-on-grey-main-no-lip.png"
+   },
+   {
+    "cor": "Case + Lip Tint Ribbon",
+    "price_brl": 879.0,
+    "img": "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/snap-on-grey-main.png"
+   },
+   {
+    "cor": "Case + Lip Tint Toast",
+    "price_brl": 879.0,
+    "img": "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/snap-on-grey-main.png"
+   },
+   {
+    "cor": "Case + Lip Tint Raspberry Jelly",
+    "price_brl": 879.0,
+    "img": "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/snap-on-grey-main.png"
+   },
+   {
+    "cor": "Case + Lip Tint PBJ",
+    "price_brl": 879.0,
+    "img": "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/snap-on-grey-main.png"
+   }
+  ],
+  "descricao": "Snap-On Lip Case da Rhode (cor Grey): acessorio para celular que acopla seu Peptide Lip Tint ao aparelho, sempre a mao. Escolha SOMENTE A CASE ou CASE + LIP TINT (com valor adicional) em um dos tons disponiveis.",
+  "caimento_material": [
+   "Acessorio de celular (cor Grey)",
+   "Acopla o Peptide Lip Tint ao aparelho",
+   "Opcao so a case ou case + lip tint (extra)",
+   "Produto 100% original Rhode (Hailey Bieber)"
+  ],
+  "seo_title": "Rhode Snap-On Lip Case - Grey",
+  "seo_description": "Snap-On Lip Case da Rhode (grey), com opcao de adicionar Lip Tint. Original, importado, em ate 12x na Stivali.",
+  "tags": [
+   "rhode",
+   "hailey bieber",
+   "para levar",
+   "beleza"
+  ],
+  "sizes": [
+   "Único"
+  ],
+  "category_id": 41853427,
+  "weight": 0.2,
+  "stock": 3
+ }
 ]
