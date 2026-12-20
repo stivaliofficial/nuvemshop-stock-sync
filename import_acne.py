@@ -918,20 +918,27 @@ def monta_payload_cores(p):
     As imagens vao na ordem das cores (position 1..N); depois o main() linka
     cada variacao a sua imagem pela posicao."""
     cvs = p["color_variants"]
+    attr = p.get("variant_attr", "Cor")      # rotulo do atributo das opcoes (ex.: Cor, Tamanho)
+    single = p.get("single_attr", False)     # True = so 1 atributo (sem Tamanho)
     images, variants = [], []
     for i, cv in enumerate(cvs):
         images.append({"src": cv["img"], "position": i + 1})
-        for t in cv.get("sizes", ["\u00danico"]):
+        if single:
             variants.append({"price": f'{float(cv["price_brl"]):.2f}', "stock": p.get("stock", 2),
-                             "values": [{"pt": cv["cor"]}, {"pt": t}],
+                             "values": [{"pt": cv["cor"]}],
                              "weight": p.get("weight", 0.2), "width": 10, "height": 6, "depth": 10})
+        else:
+            for t in cv.get("sizes", ["\u00danico"]):
+                variants.append({"price": f'{float(cv["price_brl"]):.2f}', "stock": p.get("stock", 2),
+                                 "values": [{"pt": cv["cor"]}, {"pt": t}],
+                                 "weight": p.get("weight", 0.2), "width": 10, "height": 6, "depth": 10})
     return {
         "name": {"pt": p["name"]},
         "description": {"pt": monta_descricao(p)},
         "brand": p.get("brand", "Rhode"),
         "published": True,
         "requires_shipping": True,
-        "attributes": [{"pt": "Cor"}, {"pt": "Tamanho"}],
+        "attributes": ([{"pt": attr}] if single else [{"pt": attr}, {"pt": "Tamanho"}]),
         "categories": p.get("category_ids") or [p["category_id"]],
         "seo_title": {"pt": p["seo_title"]},
         "seo_description": {"pt": p["seo_description"]},
