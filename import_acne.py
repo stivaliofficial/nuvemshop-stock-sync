@@ -890,8 +890,10 @@ def _montar_imagens(imgs, por_url=False):
 def monta_payload(p, imgs):
     cor = p["color"]
     variants = []
+    pbs = p.get("prices_by_size") or {}  # preco por tamanho (ex.: Chrome Hearts/resell); fallback = price_brl
     for t in p["sizes"]:
-        variants.append({"price": f"{p['price_brl']:.2f}", "stock": p.get("stock", 1),
+        pr = pbs.get(str(t), p["price_brl"])
+        variants.append({"price": f"{float(pr):.2f}", "stock": p.get("stock", 1),
                          "values": [{"pt": cor}, {"pt": t}],
                          "weight": p.get("weight", 0.6), "width": 28, "height": 6, "depth": 30})
     return {
@@ -901,7 +903,7 @@ def monta_payload(p, imgs):
         "published": True,
         "requires_shipping": True,
         "attributes": [{"pt": "Cor"}, {"pt": "Tamanho"}],
-        "categories": [p["category_id"]],
+        "categories": p.get("category_ids") or [p["category_id"]],
         "seo_title": {"pt": p["seo_title"]},
         "seo_description": {"pt": p["seo_description"]},
         "tags": ", ".join(p.get("tags", [])),
