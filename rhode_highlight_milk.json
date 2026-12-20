@@ -1,0 +1,65 @@
+[
+ {
+  "name": "RHODE HIGHLIGHT MILK",
+  "brand": "Rhode",
+  "marca_header": "RHODE",
+  "secao": "BENEFÍCIOS",
+  "color": "4 tons",
+  "price_brl": 560.5,
+  "descricao": "Iluminador hibrido da Rhode, disponivel em 4 tons (01 a 04), que realca a pele nua e a maquiagem com acabamento shimmer e luminoso. Feito com a formula assinatura da Glazing Milk, entrega hidratacao clinicamente comprovada, beneficios de skincare e um brilho perolado suave. Escolha o tom na opcao.",
+  "caimento_material": [
+   "Produto 100% original Rhode (Hailey Bieber)",
+   "4 tons disponiveis - selecione na opcao",
+   "Pronta entrega / importado"
+  ],
+  "seo_title": "Rhode Highlight Milk (4 tons)",
+  "seo_description": "Highlight Milk da Rhode (Hailey Bieber) em 4 tons. Iluminador hibrido original, importado, em ate 12x. Compre na Stivali.",
+  "tags": [
+   "rhode",
+   "hailey bieber",
+   "iluminador",
+   "highlight milk",
+   "novidades"
+  ],
+  "sizes": [
+   "Único"
+  ],
+  "category_id": 42699662,
+  "weight": 0.15,
+  "stock": 2,
+  "color_variants": [
+   {
+    "cor": "01",
+    "price_brl": 560.5,
+    "img": "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/highlight-milk-1-main.png",
+    "sizes": [
+     "Único"
+    ]
+   },
+   {
+    "cor": "02",
+    "price_brl": 560.5,
+    "img": "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/highlight-milk-2-main.png",
+    "sizes": [
+     "Único"
+    ]
+   },
+   {
+    "cor": "03",
+    "price_brl": 560.5,
+    "img": "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/highlight-milk-3-main.png",
+    "sizes": [
+     "Único"
+    ]
+   },
+   {
+    "cor": "04",
+    "price_brl": 560.5,
+    "img": "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/highlight-milk-4-main.png",
+    "sizes": [
+     "Único"
+    ]
+   }
+  ]
+ }
+]

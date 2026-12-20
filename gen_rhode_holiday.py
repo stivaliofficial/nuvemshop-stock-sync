@@ -34,11 +34,7 @@ def add(name,cor,eur,w,tags,desc,handle,sizes=None,prices=None):
 # ---------- FAMILIAS (todos os tons) ----------
 # Pocket Blush: agora e 1 ANUNCIO UNICO com 13 cores (rhode_pocket_blush.json),
 # nao mais 13 produtos separados -> removido daqui.
-# Highlight Milk (4 tons, EUR 37)
-for n in ["01","02","03","04"]:
-    add(f"RHODE HIGHLIGHT MILK {n}",n,37,0.15,["rhode","hailey bieber","iluminador",n,"novidades"],
-        f"Iluminador hibrido da Rhode (tom {n}) que realca a pele nua e a maquiagem com acabamento shimmer e luminoso. Feito com a formula assinatura da Glazing Milk, entrega hidratacao clinicamente comprovada, beneficios de skincare e um brilho perolado suave.",
-        "highlight-milk-"+n)
+# Highlight Milk: agora 1 ANUNCIO com 4 tons (rhode_highlight_milk.json) -> removido daqui.
 # Peptide Lip Treatment (5 opcoes, EUR 26)  (base handle = unscented)
 treat=[("strawberry-glaze","Strawberry Glaze"),("rhode-vanilla","Rhode Vanilla"),("salted-caramel","Salted Caramel"),("","Unscented"),("watermelon-slice","Watermelon Slice")]
 for suf,sh in treat:
