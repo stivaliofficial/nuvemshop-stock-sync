@@ -1,39 +1,62 @@
 # -*- coding: utf-8 -*-
-"""RHODE PEPTIDE LIP TINT -> rhode_lip_tint.json (cat 41842392 Mais Vendidos).
-1 anuncio: atributo Tom (9 cores, foto por cor) x Aroma (com/sem). EUR 26 -> R$489 unidade.
-Promocao 'leve 4 por R$931' e criada a parte."""
+"""RHODE PEPTIDE LIP TINT (KIT 4 TONS) -> rhode_lip_tint.json (cat 41842392 Mais Vendidos).
+1 anuncio tipo KIT: atributo 'Combo' com 6 opcoes, cada uma = kit pronto de 4 tons, preco unico R$931.
+A galeria traz TODAS as fotos dos 9 tons para a cliente ver as opcoes (sem foto por combo)."""
 import json
-from decimal import Decimal
-CAT=41842392
-IMGBASE="https://cdn.shopify.com/s/files/1/0606/5451/8510/files/"
-def preco(eur): return float(Decimal(str(eur))*Decimal("6.5")+Decimal(320))
-PR=preco(26)  # 489
-# (tom, arquivo da foto, aromas disponiveis)
-TOMS=[
- ("Sweet Pea","sweet-pea-main.png",["Com aroma"]),
- ("Jelly Bean","JB-square.png",["Com aroma"]),
- ("Ribbon","flatlay-square.png",["Com aroma","Sem aroma"]),
- ("Pretzel","pretzel-main_6426d8b6-d5d4-4180-9ec8-97c4b6672cad.png",["Com aroma"]),
- ("Toast","toast-flatlay-square.png",["Com aroma","Sem aroma"]),
- ("Salty Tan","mainimage-saltytan-SQ.png",["Com aroma","Sem aroma"]),
- ("Raspberry Jelly","flatlay-square-rasp.png",["Com aroma","Sem aroma"]),
- ("PBJ","PBJ-main.png",["Com aroma","Sem aroma"]),
- ("Espresso","esp-flatlay-square.png",["Com aroma","Sem aroma"]),
+CAT = 41842392
+IMGBASE = "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/"
+PRECO_KIT = 931.0  # leve 4 (preco de kit igual ao anuncio original)
+
+# (tom, arquivo da foto)
+TOMS = [
+    ("Sweet Pea", "sweet-pea-main.png"),
+    ("Jelly Bean", "JB-square.png"),
+    ("Ribbon", "flatlay-square.png"),
+    ("Pretzel", "pretzel-main_6426d8b6-d5d4-4180-9ec8-97c4b6672cad.png"),
+    ("Toast", "toast-flatlay-square.png"),
+    ("Salty Tan", "mainimage-saltytan-SQ.png"),
+    ("Raspberry Jelly", "flatlay-square-rasp.png"),
+    ("PBJ", "PBJ-main.png"),
+    ("Espresso", "esp-flatlay-square.png"),
 ]
-tons_txt=", ".join(t[0] for t in TOMS)
-prod={
- "name":"RHODE PEPTIDE LIP TINT","brand":"Rhode","marca_header":"RHODE","secao":"BENEF\u00cdCIOS",
- "color":"9 tons","price_brl":PR,
- "variant_attr":"Tom","variant_attr2":"Aroma",
- "descricao":("Peptide Lip Tint da Rhode: formula nutritiva que hidrata e repoe os labios, com acabamento glossy de alto brilho e leve cor. Escolha o TOM e o AROMA (com ou sem). Tons disponiveis: "+tons_txt+". "
-   "COMBO: leve 4 unidades por R$931 (preco de kit) - adicione 4 tons ao carrinho e o desconto e aplicado automaticamente."),
- "caimento_material":["Produto 100% original Rhode (Hailey Bieber)","9 tons: "+tons_txt,"Disponivel com e sem aroma (selecione na opcao)","COMBO: leve 4 por R$931 - escolha os tons que quiser","Pronta entrega / importado"],
- "seo_title":"Rhode Peptide Lip Tint (9 tons) - leve 4 em combo",
- "seo_description":"Peptide Lip Tint da Rhode em 9 tons (com/sem aroma). Leve 4 por R$931. Original, importado, em ate 12x. Compre na Stivali.",
- "tags":["rhode","hailey bieber","labios","peptide lip tint","mais vendidos"],
- "sizes":["\u00danico"],"category_id":CAT,"weight":0.1,"stock":4,
- "color_variants":[{"cor":t,"price_brl":PR,"img":IMGBASE+a,"sizes":ar} for t,a,ar in TOMS],
+tons_txt = ", ".join(t[0] for t in TOMS)
+gallery = [IMGBASE + a for _, a in TOMS]
+
+# 6 combos prontos de 4 tons (o proprio nome da variacao mostra os 4 tons do kit)
+COMBOS = [
+    ("Cl\u00e1ssicos",  ["Ribbon", "Toast", "Espresso", "Salty Tan"]),
+    ("Doces",          ["Sweet Pea", "Jelly Bean", "Raspberry Jelly", "PBJ"]),
+    ("Favoritos",      ["Toast", "Ribbon", "Raspberry Jelly", "Pretzel"]),
+    ("Neutros",        ["Salty Tan", "Toast", "Espresso", "Pretzel"]),
+    ("Vibrantes",      ["Raspberry Jelly", "Jelly Bean", "Sweet Pea", "Ribbon"]),
+    ("Completo",       ["Ribbon", "Toast", "Raspberry Jelly", "Espresso"]),
+]
+combos = [{"nome": f"{nome}: " + " \u00b7 ".join(tons), "tons": tons} for nome, tons in COMBOS]
+combos_txt = "".join(f"\u2022 {c['nome']}<br>" for c in combos).rstrip("<br>")
+
+descricao = (
+    "Kit com 4 unidades do Peptide Lip Tint da Rhode por um preco unico de kit. "
+    "Cada unidade tem formula nutritiva que hidrata e repoe os labios, com acabamento glossy de alto brilho e leve cor. "
+    "Escolha abaixo o combo de 4 tons que preferir. Os 9 tons disponiveis sao: " + tons_txt + "."
+)
+prod = {
+    "name": "RHODE PEPTIDE LIP TINT - KIT 4 TONS",
+    "brand": "Rhode", "marca_header": "RHODE", "secao": "COMBOS DISPON\u00cdVEIS",
+    "color": "kit 4 tons", "price_brl": PRECO_KIT,
+    "combo_mode": True, "variant_attr": "Combo",
+    "combos": combos,
+    "gallery": gallery, "imagens_por_url": True,
+    "descricao": descricao,
+    "caimento_material": [combos_txt.replace("<br>", " | ").replace("\u2022 ", ""),
+                          "Cada kit = 4 unidades do Peptide Lip Tint", "9 tons no total: " + tons_txt,
+                          "Produto 100% original Rhode (Hailey Bieber)", "Pronta entrega / importado"],
+    "seo_title": "Rhode Peptide Lip Tint - Kit 4 Tons por R$931",
+    "seo_description": "Kit com 4 Peptide Lip Tint da Rhode em combos prontos de tons. Original, importado, em ate 12x. Compre na Stivali.",
+    "tags": ["rhode", "hailey bieber", "labios", "peptide lip tint", "kit", "mais vendidos"],
+    "category_id": CAT, "weight": 0.4, "stock": 4,
 }
-json.dump([prod],open("/home/claude/nuvemshop-stock-sync/rhode_lip_tint.json","w",encoding="utf-8"),ensure_ascii=False,indent=1)
-nv=sum(len(t[2]) for t in TOMS)
-print(prod["name"],"|",len(TOMS),"tons |",nv,"variacoes (tom x aroma) | R$",PR,"unidade")
+json.dump([prod], open("/home/claude/nuvemshop-stock-sync/rhode_lip_tint.json", "w", encoding="utf-8"),
+          ensure_ascii=False, indent=1)
+print(prod["name"], "|", len(combos), "combos | preco unico R$", PRECO_KIT, "| galeria", len(gallery), "fotos")
+for c in combos:
+    print("   -", c["nome"])
