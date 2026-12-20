@@ -1,0 +1,2256 @@
+[
+ {
+  "name": "ARC'TERYX MACAI DOWN JACKET",
+  "brand": "Arc'teryx",
+  "marca_header": "ARC'TERYX",
+  "secao": "DETALHES",
+  "color": "3 cores",
+  "price_brl": 11147.0,
+  "variant_attr": "Cor",
+  "variant_attr2": "Tamanho",
+  "single_attr": false,
+  "color_variants": [
+   {
+    "cor": "Ultima",
+    "price_brl": 11147.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000010942-Macai-Down-Jacket-Ultima-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG"
+    ]
+   },
+   {
+    "cor": "Black",
+    "price_brl": 11147.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000010942-Macai-Down-Jacket-Black-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG"
+    ]
+   },
+   {
+    "cor": "Dark Jade / Mongoose",
+    "price_brl": 11147.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000010942-Macai-Down-Jacket-Dark-Jade-Mongoose-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG"
+    ]
+   }
+  ],
+  "descricao": "Macai Down Jacket da Arc'teryx. Isolamento de pluma de alta performance e acabamento premium para o frio. Escolha a cor e o tamanho. Disponivel em 3 cores: Ultima, Black, Dark Jade / Mongoose.",
+  "caimento_material": [
+   "Jaqueta de pluma (down) para frio intenso",
+   "Isolamento de pluma de alta performance e acabamento premium para o frio.",
+   "3 cores disponiveis",
+   "Produto 100% original Arc'teryx"
+  ],
+  "seo_title": "Macai Down Jacket - Arc'teryx",
+  "seo_description": "Macai Down Jacket da Arc'teryx (Jaqueta de pluma (down) para frio intenso). 3 cores. Original, importado, ate 12x na Stivali.",
+  "tags": [
+   "arcteryx",
+   "jaqueta",
+   "mais vendidos",
+   "masculino"
+  ],
+  "sizes": [
+   "PP",
+   "P",
+   "M",
+   "G",
+   "GG",
+   "2GG"
+  ],
+  "category_id": 42231035,
+  "add_category_if_exists": true,
+  "weight": 0.7,
+  "stock": 2
+ },
+ {
+  "name": "ARC'TERYX BETA AR JACKET",
+  "brand": "Arc'teryx",
+  "marca_header": "ARC'TERYX",
+  "secao": "DETALHES",
+  "color": "6 cores",
+  "price_brl": 8217.0,
+  "variant_attr": "Cor",
+  "variant_attr2": "Tamanho",
+  "single_attr": false,
+  "color_variants": [
+   {
+    "cor": "Black",
+    "price_brl": 8217.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000011062-Beta-AR-Jacket-Black-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG",
+     "3GG"
+    ]
+   },
+   {
+    "cor": "Cloud / Void",
+    "price_brl": 8217.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000011062-Beta-AR-Jacket-Cloud-Void-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG",
+     "3GG"
+    ]
+   },
+   {
+    "cor": "Dark Jade / Mongoose",
+    "price_brl": 8217.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000011062-Beta-AR-Jacket-Dark-Jade-Mongoose-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG",
+     "3GG"
+    ]
+   },
+   {
+    "cor": "Rune / Sea Salt",
+    "price_brl": 8217.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000011062-Beta-AR-Jacket-Rune-Sea-Salt-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG",
+     "3GG"
+    ]
+   },
+   {
+    "cor": "Nucleus / Larch",
+    "price_brl": 8217.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000011062-Beta-AR-Jacket-Nucleus-Larch-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG",
+     "3GG"
+    ]
+   },
+   {
+    "cor": "Dk Stratus / Stratus",
+    "price_brl": 8217.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000011062-Beta-AR-Jacket-Dk-Stratus-Stratus-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG",
+     "3GG"
+    ]
+   }
+  ],
+  "descricao": "Beta AR Jacket da Arc'teryx. Impermeavel, corta-vento e respiravel, com costuras seladas para montanha e chuva. Escolha a cor e o tamanho. Disponivel em 6 cores: Black, Cloud / Void, Dark Jade / Mongoose, Rune / Sea Salt, Nucleus / Larch, Dk Stratus / Stratus.",
+  "caimento_material": [
+   "Hardshell GORE-TEX",
+   "Impermeavel, corta-vento e respiravel, com costuras seladas para montanha e chuva.",
+   "6 cores disponiveis",
+   "Produto 100% original Arc'teryx"
+  ],
+  "seo_title": "Beta AR Jacket - Arc'teryx",
+  "seo_description": "Beta AR Jacket da Arc'teryx (Hardshell GORE-TEX). 6 cores. Original, importado, ate 12x na Stivali.",
+  "tags": [
+   "arcteryx",
+   "jaqueta",
+   "mais vendidos",
+   "masculino"
+  ],
+  "sizes": [
+   "PP",
+   "P",
+   "M",
+   "G",
+   "GG",
+   "2GG",
+   "3GG"
+  ],
+  "category_id": 42231035,
+  "add_category_if_exists": true,
+  "weight": 0.7,
+  "stock": 2
+ },
+ {
+  "name": "ARC'TERYX GAMMA MX HOODY",
+  "brand": "Arc'teryx",
+  "marca_header": "ARC'TERYX",
+  "secao": "DETALHES",
+  "color": "4 cores",
+  "price_brl": 6597.0,
+  "variant_attr": "Cor",
+  "variant_attr2": "Tamanho",
+  "single_attr": false,
+  "color_variants": [
+   {
+    "cor": "Black Sapphire II",
+    "price_brl": 6597.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000008485-Gamma-MX-Hoody-Black-Sapphire-II-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG"
+    ]
+   },
+   {
+    "cor": "Black",
+    "price_brl": 6597.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000008485-Gamma-MX-Hoody-Black-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG"
+    ]
+   },
+   {
+    "cor": "Night Shade",
+    "price_brl": 6597.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000008485-Gamma-MX-Hoody-Night-Shade-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG"
+    ]
+   },
+   {
+    "cor": "Cloud",
+    "price_brl": 6597.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000008485-Gamma-MX-Hoody-Cloud-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG"
+    ]
+   }
+  ],
+  "descricao": "Gamma MX Hoody da Arc'teryx. Tecido softshell resistente ao vento e a abrasao, respiravel e com elasticidade. Escolha a cor e o tamanho. Disponivel em 4 cores: Black Sapphire II, Black, Night Shade, Cloud.",
+  "caimento_material": [
+   "Softshell",
+   "Tecido softshell resistente ao vento e a abrasao, respiravel e com elasticidade.",
+   "4 cores disponiveis",
+   "Produto 100% original Arc'teryx"
+  ],
+  "seo_title": "Gamma MX Hoody - Arc'teryx",
+  "seo_description": "Gamma MX Hoody da Arc'teryx (Softshell). 4 cores. Original, importado, ate 12x na Stivali.",
+  "tags": [
+   "arcteryx",
+   "jaqueta",
+   "mais vendidos",
+   "masculino"
+  ],
+  "sizes": [
+   "PP",
+   "P",
+   "M",
+   "G",
+   "GG",
+   "2GG"
+  ],
+  "category_id": 42231035,
+  "add_category_if_exists": true,
+  "weight": 0.7,
+  "stock": 2
+ },
+ {
+  "name": "ARC'TERYX BETA JACKET",
+  "brand": "Arc'teryx",
+  "marca_header": "ARC'TERYX",
+  "secao": "DETALHES",
+  "color": "5 cores",
+  "price_brl": 6597.0,
+  "variant_attr": "Cor",
+  "variant_attr2": "Tamanho",
+  "single_attr": false,
+  "color_variants": [
+   {
+    "cor": "Black Sapphire",
+    "price_brl": 6597.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000010878-Beta-Jacket-Black-Sapphire-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG",
+     "3GG"
+    ]
+   },
+   {
+    "cor": "Black",
+    "price_brl": 6597.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000010878-Beta-Jacket-Black-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG",
+     "3GG"
+    ]
+   },
+   {
+    "cor": "Night Shade",
+    "price_brl": 6597.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000010868-Beta-Jacket-Night-Shade-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG",
+     "3GG"
+    ]
+   },
+   {
+    "cor": "Mongoose",
+    "price_brl": 6597.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000010878-Beta-Jacket-Mongoose-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG",
+     "3GG"
+    ]
+   },
+   {
+    "cor": "Vitality",
+    "price_brl": 6597.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000010878-Beta-Jacket-Vitality-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG",
+     "3GG"
+    ]
+   }
+  ],
+  "descricao": "Beta Jacket da Arc'teryx. Impermeavel, corta-vento e respiravel, com costuras seladas para montanha e chuva. Escolha a cor e o tamanho. Disponivel em 5 cores: Black Sapphire, Black, Night Shade, Mongoose, Vitality.",
+  "caimento_material": [
+   "Hardshell GORE-TEX",
+   "Impermeavel, corta-vento e respiravel, com costuras seladas para montanha e chuva.",
+   "5 cores disponiveis",
+   "Produto 100% original Arc'teryx"
+  ],
+  "seo_title": "Beta Jacket - Arc'teryx",
+  "seo_description": "Beta Jacket da Arc'teryx (Hardshell GORE-TEX). 5 cores. Original, importado, ate 12x na Stivali.",
+  "tags": [
+   "arcteryx",
+   "jaqueta",
+   "mais vendidos",
+   "masculino"
+  ],
+  "sizes": [
+   "PP",
+   "P",
+   "M",
+   "G",
+   "GG",
+   "2GG",
+   "3GG"
+  ],
+  "category_id": 42231035,
+  "add_category_if_exists": true,
+  "weight": 0.7,
+  "stock": 2
+ },
+ {
+  "name": "ARC'TERYX ATOM HOODY",
+  "brand": "Arc'teryx",
+  "marca_header": "ARC'TERYX",
+  "secao": "DETALHES",
+  "color": "8 cores",
+  "price_brl": 5817.0,
+  "variant_attr": "Cor",
+  "variant_attr2": "Tamanho",
+  "single_attr": false,
+  "color_variants": [
+   {
+    "cor": "Solitude",
+    "price_brl": 5817.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000009556-Atom-Hoody-Solitude-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG",
+     "3GG"
+    ]
+   },
+   {
+    "cor": "Black",
+    "price_brl": 5817.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000009556-Atom-Hoody-Black-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG",
+     "3GG"
+    ]
+   },
+   {
+    "cor": "Stratus",
+    "price_brl": 5817.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000009556-Atom-Hoody-Stratus-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG",
+     "3GG"
+    ]
+   },
+   {
+    "cor": "Mongoose / Bracken",
+    "price_brl": 5817.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000009556-Atom-Hoody-Mongoose-Bracken-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG",
+     "3GG"
+    ]
+   },
+   {
+    "cor": "Aquaculture",
+    "price_brl": 5817.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000009556-Atom-Hoody-Aquaculture-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG",
+     "3GG"
+    ]
+   },
+   {
+    "cor": "Larch",
+    "price_brl": 5817.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000009556-Atom-Hoody-Larch-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG",
+     "3GG"
+    ]
+   },
+   {
+    "cor": "Night Shade",
+    "price_brl": 5817.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000009556-Atom-Hoody-Night-Shade-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG",
+     "3GG"
+    ]
+   },
+   {
+    "cor": "Black Sapphire",
+    "price_brl": 5817.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000009556-Atom-Hoody-Black-Sapphire-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG",
+     "3GG"
+    ]
+   }
+  ],
+  "descricao": "Atom Hoody da Arc'teryx. Isolamento sintetico leve e respiravel, otimo para uso ativo e como camada intermediaria. Escolha a cor e o tamanho. Disponivel em 8 cores: Solitude, Black, Stratus, Mongoose / Bracken, Aquaculture, Larch, Night Shade, Black Sapphire.",
+  "caimento_material": [
+   "Isolamento sintetico",
+   "Isolamento sintetico leve e respiravel, otimo para uso ativo e como camada intermediaria.",
+   "8 cores disponiveis",
+   "Produto 100% original Arc'teryx"
+  ],
+  "seo_title": "Atom Hoody - Arc'teryx",
+  "seo_description": "Atom Hoody da Arc'teryx (Isolamento sintetico). 8 cores. Original, importado, ate 12x na Stivali.",
+  "tags": [
+   "arcteryx",
+   "jaqueta",
+   "mais vendidos",
+   "masculino"
+  ],
+  "sizes": [
+   "PP",
+   "P",
+   "M",
+   "G",
+   "GG",
+   "2GG",
+   "3GG"
+  ],
+  "category_id": 42231035,
+  "add_category_if_exists": true,
+  "weight": 0.7,
+  "stock": 2
+ },
+ {
+  "name": "ARC'TERYX BETA SV JACKET",
+  "brand": "Arc'teryx",
+  "marca_header": "ARC'TERYX",
+  "secao": "DETALHES",
+  "color": "3 cores",
+  "price_brl": 9197.0,
+  "variant_attr": "Cor",
+  "variant_attr2": "Tamanho",
+  "single_attr": false,
+  "color_variants": [
+   {
+    "cor": "Ultima",
+    "price_brl": 9197.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000011003-Beta-SV-Jacket-Ultima-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG",
+     "3GG"
+    ]
+   },
+   {
+    "cor": "Black",
+    "price_brl": 9197.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000011022-Beta-SV-Jacket-Black-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG",
+     "3GG"
+    ]
+   },
+   {
+    "cor": "Dark Jade",
+    "price_brl": 9197.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000011022-Beta-SV-Jacket-Dark-Jade-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG",
+     "3GG"
+    ]
+   }
+  ],
+  "descricao": "Beta SV Jacket da Arc'teryx. Impermeavel, corta-vento e respiravel, com costuras seladas para montanha e chuva. Escolha a cor e o tamanho. Disponivel em 3 cores: Ultima, Black, Dark Jade.",
+  "caimento_material": [
+   "Hardshell GORE-TEX",
+   "Impermeavel, corta-vento e respiravel, com costuras seladas para montanha e chuva.",
+   "3 cores disponiveis",
+   "Produto 100% original Arc'teryx"
+  ],
+  "seo_title": "Beta SV Jacket - Arc'teryx",
+  "seo_description": "Beta SV Jacket da Arc'teryx (Hardshell GORE-TEX). 3 cores. Original, importado, ate 12x na Stivali.",
+  "tags": [
+   "arcteryx",
+   "jaqueta",
+   "mais vendidos",
+   "masculino"
+  ],
+  "sizes": [
+   "PP",
+   "P",
+   "M",
+   "G",
+   "GG",
+   "2GG",
+   "3GG"
+  ],
+  "category_id": 42231035,
+  "add_category_if_exists": true,
+  "weight": 0.7,
+  "stock": 2
+ },
+ {
+  "name": "ARC'TERYX CERIUM VEST",
+  "brand": "Arc'teryx",
+  "marca_header": "ARC'TERYX",
+  "secao": "DETALHES",
+  "color": "3 cores",
+  "price_brl": 5947.0,
+  "variant_attr": "Cor",
+  "variant_attr2": "Tamanho",
+  "single_attr": false,
+  "color_variants": [
+   {
+    "cor": "Ultima",
+    "price_brl": 5947.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000010531-Cerium-Vest-Ultima-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG"
+    ]
+   },
+   {
+    "cor": "Black",
+    "price_brl": 5947.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000010531-Cerium-Vest-Black-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG"
+    ]
+   },
+   {
+    "cor": "Black Sapphire",
+    "price_brl": 5947.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000010531-Cerium-Vest-Black-Sapphire-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG"
+    ]
+   }
+  ],
+  "descricao": "Cerium Vest da Arc'teryx. Isolamento de pluma leve e altamente compressivel, ideal como camada termica. Escolha a cor e o tamanho. Disponivel em 3 cores: Ultima, Black, Black Sapphire.",
+  "caimento_material": [
+   "Pluma (down) ultraleve",
+   "Isolamento de pluma leve e altamente compressivel, ideal como camada termica.",
+   "3 cores disponiveis",
+   "Produto 100% original Arc'teryx"
+  ],
+  "seo_title": "Cerium Vest - Arc'teryx",
+  "seo_description": "Cerium Vest da Arc'teryx (Pluma (down) ultraleve). 3 cores. Original, importado, ate 12x na Stivali.",
+  "tags": [
+   "arcteryx",
+   "jaqueta",
+   "mais vendidos",
+   "masculino"
+  ],
+  "sizes": [
+   "PP",
+   "P",
+   "M",
+   "G",
+   "GG",
+   "2GG"
+  ],
+  "category_id": 42231035,
+  "add_category_if_exists": true,
+  "weight": 0.7,
+  "stock": 2
+ },
+ {
+  "name": "ARC'TERYX ALPHA SV JACKET",
+  "brand": "Arc'teryx",
+  "marca_header": "ARC'TERYX",
+  "secao": "DETALHES",
+  "color": "4 cores",
+  "price_brl": 9847.0,
+  "variant_attr": "Cor",
+  "variant_attr2": "Tamanho",
+  "single_attr": false,
+  "color_variants": [
+   {
+    "cor": "Larch",
+    "price_brl": 9847.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000009899-Alpha-SV-Jacket-Larch-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG"
+    ]
+   },
+   {
+    "cor": "24K Black",
+    "price_brl": 9847.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000009899-Alpha-SV-Jacket-24K-Black-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG"
+    ]
+   },
+   {
+    "cor": "Dark Jade",
+    "price_brl": 9847.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000009899-Alpha-SV-Jacket-Dark-Jade-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG"
+    ]
+   },
+   {
+    "cor": "Aquaculture AC",
+    "price_brl": 9847.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000009899-Alpha-SV-Jacket-Aquaculture-AC-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG"
+    ]
+   }
+  ],
+  "descricao": "Alpha SV Jacket da Arc'teryx. Impermeavel e respiravel para alpinismo severo, com costuras seladas. Escolha a cor e o tamanho. Disponivel em 4 cores: Larch, 24K Black, Dark Jade, Aquaculture AC.",
+  "caimento_material": [
+   "Hardshell GORE-TEX Pro",
+   "Impermeavel e respiravel para alpinismo severo, com costuras seladas.",
+   "4 cores disponiveis",
+   "Produto 100% original Arc'teryx"
+  ],
+  "seo_title": "Alpha SV Jacket - Arc'teryx",
+  "seo_description": "Alpha SV Jacket da Arc'teryx (Hardshell GORE-TEX Pro). 4 cores. Original, importado, ate 12x na Stivali.",
+  "tags": [
+   "arcteryx",
+   "jaqueta",
+   "mais vendidos",
+   "masculino"
+  ],
+  "sizes": [
+   "PP",
+   "P",
+   "M",
+   "G",
+   "GG",
+   "2GG"
+  ],
+  "category_id": 42231035,
+  "add_category_if_exists": true,
+  "weight": 0.7,
+  "stock": 2
+ },
+ {
+  "name": "ARC'TERYX CERIUM HOODY",
+  "brand": "Arc'teryx",
+  "marca_header": "ARC'TERYX",
+  "secao": "DETALHES",
+  "color": "6 cores",
+  "price_brl": 6597.0,
+  "variant_attr": "Cor",
+  "variant_attr2": "Tamanho",
+  "single_attr": false,
+  "color_variants": [
+   {
+    "cor": "Dark Jade",
+    "price_brl": 6597.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000010521-Cerium-Hoody-Dark-Jade-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG",
+     "3GG"
+    ]
+   },
+   {
+    "cor": "Larch",
+    "price_brl": 6597.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000010521-Cerium-Hoody-Larch-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG",
+     "3GG"
+    ]
+   },
+   {
+    "cor": "Black Sapphire",
+    "price_brl": 6597.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000010521-Cerium-Hoody-Black-Sapphire-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG",
+     "3GG"
+    ]
+   },
+   {
+    "cor": "Mongoose",
+    "price_brl": 6597.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000010521-Cerium-Hoody-Mongoose-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG",
+     "3GG"
+    ]
+   },
+   {
+    "cor": "Aquaculture",
+    "price_brl": 6597.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000010521-Cerium-Hoody-Aquaculture-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG",
+     "3GG"
+    ]
+   },
+   {
+    "cor": "Black",
+    "price_brl": 6597.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000010521-Cerium-Hoody-Black-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG",
+     "3GG"
+    ]
+   }
+  ],
+  "descricao": "Cerium Hoody da Arc'teryx. Isolamento de pluma leve e altamente compressivel, ideal como camada termica. Escolha a cor e o tamanho. Disponivel em 6 cores: Dark Jade, Larch, Black Sapphire, Mongoose, Aquaculture, Black.",
+  "caimento_material": [
+   "Pluma (down) ultraleve",
+   "Isolamento de pluma leve e altamente compressivel, ideal como camada termica.",
+   "6 cores disponiveis",
+   "Produto 100% original Arc'teryx"
+  ],
+  "seo_title": "Cerium Hoody - Arc'teryx",
+  "seo_description": "Cerium Hoody da Arc'teryx (Pluma (down) ultraleve). 6 cores. Original, importado, ate 12x na Stivali.",
+  "tags": [
+   "arcteryx",
+   "jaqueta",
+   "mais vendidos",
+   "masculino"
+  ],
+  "sizes": [
+   "PP",
+   "P",
+   "M",
+   "G",
+   "GG",
+   "2GG",
+   "3GG"
+  ],
+  "category_id": 42231035,
+  "add_category_if_exists": true,
+  "weight": 0.7,
+  "stock": 2
+ },
+ {
+  "name": "ARC'TERYX ATOM JACKET",
+  "brand": "Arc'teryx",
+  "marca_header": "ARC'TERYX",
+  "secao": "DETALHES",
+  "color": "5 cores",
+  "price_brl": 5687.0,
+  "variant_attr": "Cor",
+  "variant_attr2": "Tamanho",
+  "single_attr": false,
+  "color_variants": [
+   {
+    "cor": "Black",
+    "price_brl": 5687.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000009561-Atom-Jacket-Black-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG"
+    ]
+   },
+   {
+    "cor": "Black Sapphire",
+    "price_brl": 5687.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/S26-X000009561-Atom-Jacket-Black-Sapphire-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG"
+    ]
+   },
+   {
+    "cor": "Stratus",
+    "price_brl": 5687.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000009561-Atom-Jacket-Stratus-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG"
+    ]
+   },
+   {
+    "cor": "Bracken",
+    "price_brl": 5687.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000009561-Atom-Jacket-Bracken-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG"
+    ]
+   },
+   {
+    "cor": "Solitude",
+    "price_brl": 5687.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000009561-Atom-Jacket-Solitude-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG"
+    ]
+   }
+  ],
+  "descricao": "Atom Jacket da Arc'teryx. Isolamento sintetico leve e respiravel, otimo para uso ativo e como camada intermediaria. Escolha a cor e o tamanho. Disponivel em 5 cores: Black, Black Sapphire, Stratus, Bracken, Solitude.",
+  "caimento_material": [
+   "Isolamento sintetico",
+   "Isolamento sintetico leve e respiravel, otimo para uso ativo e como camada intermediaria.",
+   "5 cores disponiveis",
+   "Produto 100% original Arc'teryx"
+  ],
+  "seo_title": "Atom Jacket - Arc'teryx",
+  "seo_description": "Atom Jacket da Arc'teryx (Isolamento sintetico). 5 cores. Original, importado, ate 12x na Stivali.",
+  "tags": [
+   "arcteryx",
+   "jaqueta",
+   "mais vendidos",
+   "masculino"
+  ],
+  "sizes": [
+   "PP",
+   "P",
+   "M",
+   "G",
+   "GG",
+   "2GG"
+  ],
+  "category_id": 42231035,
+  "add_category_if_exists": true,
+  "weight": 0.7,
+  "stock": 2
+ },
+ {
+  "name": "ARC'TERYX CERIUM JACKET",
+  "brand": "Arc'teryx",
+  "marca_header": "ARC'TERYX",
+  "secao": "DETALHES",
+  "color": "5 cores",
+  "price_brl": 6467.0,
+  "variant_attr": "Cor",
+  "variant_attr2": "Tamanho",
+  "single_attr": false,
+  "color_variants": [
+   {
+    "cor": "Black Sapphire",
+    "price_brl": 6467.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000010579-Cerium-Jacket-Black-Sapphire-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG"
+    ]
+   },
+   {
+    "cor": "Black",
+    "price_brl": 6467.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000010579-Cerium-Jacket-Black-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG"
+    ]
+   },
+   {
+    "cor": "Aquaculture",
+    "price_brl": 6467.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000010579-Cerium-Jacket-Aquaculture-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG"
+    ]
+   },
+   {
+    "cor": "Mongoose",
+    "price_brl": 6467.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000010579-Cerium-Jacket-Mongoose-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG"
+    ]
+   },
+   {
+    "cor": "Larch",
+    "price_brl": 6467.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000010579-Cerium-Jacket-Larch-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG"
+    ]
+   }
+  ],
+  "descricao": "Cerium Jacket da Arc'teryx. Isolamento de pluma leve e altamente compressivel, ideal como camada termica. Escolha a cor e o tamanho. Disponivel em 5 cores: Black Sapphire, Black, Aquaculture, Mongoose, Larch.",
+  "caimento_material": [
+   "Pluma (down) ultraleve",
+   "Isolamento de pluma leve e altamente compressivel, ideal como camada termica.",
+   "5 cores disponiveis",
+   "Produto 100% original Arc'teryx"
+  ],
+  "seo_title": "Cerium Jacket - Arc'teryx",
+  "seo_description": "Cerium Jacket da Arc'teryx (Pluma (down) ultraleve). 5 cores. Original, importado, ate 12x na Stivali.",
+  "tags": [
+   "arcteryx",
+   "jaqueta",
+   "mais vendidos",
+   "masculino"
+  ],
+  "sizes": [
+   "PP",
+   "P",
+   "M",
+   "G",
+   "GG",
+   "2GG"
+  ],
+  "category_id": 42231035,
+  "add_category_if_exists": true,
+  "weight": 0.7,
+  "stock": 2
+ },
+ {
+  "name": "ARC'TERYX KONSEAL INSULATED JACKET",
+  "brand": "Arc'teryx",
+  "marca_header": "ARC'TERYX",
+  "secao": "DETALHES",
+  "color": "3 cores",
+  "price_brl": 6077.0,
+  "variant_attr": "Cor",
+  "variant_attr2": "Tamanho",
+  "single_attr": false,
+  "color_variants": [
+   {
+    "cor": "Sea Salt",
+    "price_brl": 6077.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000010656-Konseal-Insulated-Jacket-Sea-Salt-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG"
+    ]
+   },
+   {
+    "cor": "Black Sapphire",
+    "price_brl": 6077.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000010656-Konseal-Insulated-Jacket-Black-Sapphire-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG"
+    ]
+   },
+   {
+    "cor": "Dark Jade",
+    "price_brl": 6077.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000010656-Konseal-Insulated-Jacket-Dark-Jade-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG"
+    ]
+   }
+  ],
+  "descricao": "Konseal Insulated Jacket da Arc'teryx. Isolamento sintetico leve e respiravel, otimo para uso ativo e como camada intermediaria. Escolha a cor e o tamanho. Disponivel em 3 cores: Sea Salt, Black Sapphire, Dark Jade.",
+  "caimento_material": [
+   "Isolamento sintetico",
+   "Isolamento sintetico leve e respiravel, otimo para uso ativo e como camada intermediaria.",
+   "3 cores disponiveis",
+   "Produto 100% original Arc'teryx"
+  ],
+  "seo_title": "Konseal Insulated Jacket - Arc'teryx",
+  "seo_description": "Konseal Insulated Jacket da Arc'teryx (Isolamento sintetico). 3 cores. Original, importado, ate 12x na Stivali.",
+  "tags": [
+   "arcteryx",
+   "jaqueta",
+   "mais vendidos",
+   "masculino"
+  ],
+  "sizes": [
+   "PP",
+   "P",
+   "M",
+   "G",
+   "GG",
+   "2GG"
+  ],
+  "category_id": 42231035,
+  "add_category_if_exists": true,
+  "weight": 0.7,
+  "stock": 2
+ },
+ {
+  "name": "ARC'TERYX THERME INSULATED JACKET",
+  "brand": "Arc'teryx",
+  "marca_header": "ARC'TERYX",
+  "secao": "DETALHES",
+  "color": "2 cores",
+  "price_brl": 8867.0,
+  "variant_attr": "Cor",
+  "variant_attr2": "Tamanho",
+  "single_attr": false,
+  "color_variants": [
+   {
+    "cor": "Dark Jade",
+    "price_brl": 8867.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000010894-Therme-Insulated-Jacket-Dark-Jade-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG"
+    ]
+   },
+   {
+    "cor": "Black",
+    "price_brl": 8867.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000010894-Therme-Insulated-Jacket-Black-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG"
+    ]
+   }
+  ],
+  "descricao": "Therme Insulated Jacket da Arc'teryx. Isolamento sintetico leve e respiravel, otimo para uso ativo e como camada intermediaria. Escolha a cor e o tamanho. Disponivel em 2 cores: Dark Jade, Black.",
+  "caimento_material": [
+   "Isolamento sintetico",
+   "Isolamento sintetico leve e respiravel, otimo para uso ativo e como camada intermediaria.",
+   "2 cores disponiveis",
+   "Produto 100% original Arc'teryx"
+  ],
+  "seo_title": "Therme Insulated Jacket - Arc'teryx",
+  "seo_description": "Therme Insulated Jacket da Arc'teryx (Isolamento sintetico). 2 cores. Original, importado, ate 12x na Stivali.",
+  "tags": [
+   "arcteryx",
+   "jaqueta",
+   "mais vendidos",
+   "masculino"
+  ],
+  "sizes": [
+   "PP",
+   "P",
+   "M",
+   "G",
+   "GG",
+   "2GG"
+  ],
+  "category_id": 42231035,
+  "add_category_if_exists": true,
+  "weight": 0.7,
+  "stock": 2
+ },
+ {
+  "name": "ARC'TERYX PROTON HOODY",
+  "brand": "Arc'teryx",
+  "marca_header": "ARC'TERYX",
+  "secao": "DETALHES",
+  "color": "5 cores",
+  "price_brl": 6137.0,
+  "variant_attr": "Cor",
+  "variant_attr2": "Tamanho",
+  "single_attr": false,
+  "color_variants": [
+   {
+    "cor": "Ultima",
+    "price_brl": 6137.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000008436-Proton-Hoody-Ultima-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG"
+    ]
+   },
+   {
+    "cor": "Black",
+    "price_brl": 6137.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000008436-Proton-Hoody-Black-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG"
+    ]
+   },
+   {
+    "cor": "Aquaculture / Stratus",
+    "price_brl": 6137.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000008436-Proton-Hoody-Aquaculture-Stratus-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG"
+    ]
+   },
+   {
+    "cor": "Dark Jade / Mongoose",
+    "price_brl": 6137.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000008436-Proton-Hoody-Dark-Jade-Mongoose-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG"
+    ]
+   },
+   {
+    "cor": "Rune / Sea Salt",
+    "price_brl": 6137.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000008436-Proton-Hoody-Rune-Sea-Salt-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG"
+    ]
+   }
+  ],
+  "descricao": "Proton Hoody da Arc'teryx. Isolamento sintetico leve e respiravel, otimo para uso ativo e como camada intermediaria. Escolha a cor e o tamanho. Disponivel em 5 cores: Ultima, Black, Aquaculture / Stratus, Dark Jade / Mongoose, Rune / Sea Salt.",
+  "caimento_material": [
+   "Isolamento sintetico",
+   "Isolamento sintetico leve e respiravel, otimo para uso ativo e como camada intermediaria.",
+   "5 cores disponiveis",
+   "Produto 100% original Arc'teryx"
+  ],
+  "seo_title": "Proton Hoody - Arc'teryx",
+  "seo_description": "Proton Hoody da Arc'teryx (Isolamento sintetico). 5 cores. Original, importado, ate 12x na Stivali.",
+  "tags": [
+   "arcteryx",
+   "jaqueta",
+   "mais vendidos",
+   "masculino"
+  ],
+  "sizes": [
+   "PP",
+   "P",
+   "M",
+   "G",
+   "GG",
+   "2GG"
+  ],
+  "category_id": 42231035,
+  "add_category_if_exists": true,
+  "weight": 0.7,
+  "stock": 2
+ },
+ {
+  "name": "ARC'TERYX GAMMA MX JACKET",
+  "brand": "Arc'teryx",
+  "marca_header": "ARC'TERYX",
+  "secao": "DETALHES",
+  "color": "3 cores",
+  "price_brl": 6267.0,
+  "variant_attr": "Cor",
+  "variant_attr2": "Tamanho",
+  "single_attr": false,
+  "color_variants": [
+   {
+    "cor": "Sea Salt",
+    "price_brl": 6267.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000008486-Gamma-MX-Jacket-Sea-Salt-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG"
+    ]
+   },
+   {
+    "cor": "Dark Jade",
+    "price_brl": 6267.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000008486-Gamma-MX-Jacket-Dark-Jade-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG"
+    ]
+   },
+   {
+    "cor": "Black",
+    "price_brl": 6267.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000008486-Gamma-MX-Jacket-Black-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG"
+    ]
+   }
+  ],
+  "descricao": "Gamma MX Jacket da Arc'teryx. Tecido softshell resistente ao vento e a abrasao, respiravel e com elasticidade. Escolha a cor e o tamanho. Disponivel em 3 cores: Sea Salt, Dark Jade, Black.",
+  "caimento_material": [
+   "Softshell",
+   "Tecido softshell resistente ao vento e a abrasao, respiravel e com elasticidade.",
+   "3 cores disponiveis",
+   "Produto 100% original Arc'teryx"
+  ],
+  "seo_title": "Gamma MX Jacket - Arc'teryx",
+  "seo_description": "Gamma MX Jacket da Arc'teryx (Softshell). 3 cores. Original, importado, ate 12x na Stivali.",
+  "tags": [
+   "arcteryx",
+   "jaqueta",
+   "mais vendidos",
+   "masculino"
+  ],
+  "sizes": [
+   "PP",
+   "P",
+   "M",
+   "G",
+   "GG",
+   "2GG"
+  ],
+  "category_id": 42231035,
+  "add_category_if_exists": true,
+  "weight": 0.7,
+  "stock": 2
+ },
+ {
+  "name": "ARC'TERYX GAMMA LIGHTWEIGHT HOODY",
+  "brand": "Arc'teryx",
+  "marca_header": "ARC'TERYX",
+  "secao": "DETALHES",
+  "color": "3 cores",
+  "price_brl": 5687.0,
+  "variant_attr": "Cor",
+  "variant_attr2": "Tamanho",
+  "single_attr": false,
+  "color_variants": [
+   {
+    "cor": "Dark Jade",
+    "price_brl": 5687.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000010895-Gamma-Lightweight-Hoody-Dark-Jade-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG"
+    ]
+   },
+   {
+    "cor": "Black",
+    "price_brl": 5687.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000010895-Gamma-Lightweight-Hoody-Black-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG"
+    ]
+   },
+   {
+    "cor": "Sea Salt",
+    "price_brl": 5687.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000010895-Gamma-Lightweight-Hoody-Sea-Salt-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG"
+    ]
+   }
+  ],
+  "descricao": "Gamma Lightweight Hoody da Arc'teryx. Tecido softshell resistente ao vento e a abrasao, respiravel e com elasticidade. Escolha a cor e o tamanho. Disponivel em 3 cores: Dark Jade, Black, Sea Salt.",
+  "caimento_material": [
+   "Softshell",
+   "Tecido softshell resistente ao vento e a abrasao, respiravel e com elasticidade.",
+   "3 cores disponiveis",
+   "Produto 100% original Arc'teryx"
+  ],
+  "seo_title": "Gamma Lightweight Hoody - Arc'teryx",
+  "seo_description": "Gamma Lightweight Hoody da Arc'teryx (Softshell). 3 cores. Original, importado, ate 12x na Stivali.",
+  "tags": [
+   "arcteryx",
+   "jaqueta",
+   "mais vendidos",
+   "masculino"
+  ],
+  "sizes": [
+   "PP",
+   "P",
+   "M",
+   "G",
+   "GG",
+   "2GG"
+  ],
+  "category_id": 42231035,
+  "add_category_if_exists": true,
+  "weight": 0.7,
+  "stock": 2
+ },
+ {
+  "name": "ARC'TERYX GAMMA JACKET",
+  "brand": "Arc'teryx",
+  "marca_header": "ARC'TERYX",
+  "secao": "DETALHES",
+  "color": "3 cores",
+  "price_brl": 5817.0,
+  "variant_attr": "Cor",
+  "variant_attr2": "Tamanho",
+  "single_attr": false,
+  "color_variants": [
+   {
+    "cor": "Mongoose",
+    "price_brl": 5817.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000010940-Gamma-Jacket-Mongoose-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG"
+    ]
+   },
+   {
+    "cor": "Rune",
+    "price_brl": 5817.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000010940-Gamma-Jacket-Rune-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG"
+    ]
+   },
+   {
+    "cor": "Black",
+    "price_brl": 5817.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000010940-Gamma-Jacket-Black-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG"
+    ]
+   }
+  ],
+  "descricao": "Gamma Jacket da Arc'teryx. Tecido softshell resistente ao vento e a abrasao, respiravel e com elasticidade. Escolha a cor e o tamanho. Disponivel em 3 cores: Mongoose, Rune, Black.",
+  "caimento_material": [
+   "Softshell",
+   "Tecido softshell resistente ao vento e a abrasao, respiravel e com elasticidade.",
+   "3 cores disponiveis",
+   "Produto 100% original Arc'teryx"
+  ],
+  "seo_title": "Gamma Jacket - Arc'teryx",
+  "seo_description": "Gamma Jacket da Arc'teryx (Softshell). 3 cores. Original, importado, ate 12x na Stivali.",
+  "tags": [
+   "arcteryx",
+   "jaqueta",
+   "mais vendidos",
+   "masculino"
+  ],
+  "sizes": [
+   "PP",
+   "P",
+   "M",
+   "G",
+   "GG",
+   "2GG"
+  ],
+  "category_id": 42231035,
+  "add_category_if_exists": true,
+  "weight": 0.7,
+  "stock": 2
+ },
+ {
+  "name": "ARC'TERYX NORVAN JACKET",
+  "brand": "Arc'teryx",
+  "marca_header": "ARC'TERYX",
+  "secao": "DETALHES",
+  "color": "3 cores",
+  "price_brl": 6917.0,
+  "variant_attr": "Cor",
+  "variant_attr2": "Tamanho",
+  "single_attr": false,
+  "color_variants": [
+   {
+    "cor": "Solitude / Stratus",
+    "price_brl": 6917.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000009571-Norvan-Jacket-Solitude-Stratus-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG"
+    ]
+   },
+   {
+    "cor": "Blurple / Blk Sapphire",
+    "price_brl": 6917.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000009571-Norvan-Jacket-Blurple-Blk-Sapphire-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG"
+    ]
+   },
+   {
+    "cor": "Black",
+    "price_brl": 6917.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000009571-Norvan-Jacket-Black-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG"
+    ]
+   }
+  ],
+  "descricao": "Norvan Jacket da Arc'teryx. Protecao impermeavel minimalista para trail running e corridas na montanha. Escolha a cor e o tamanho. Disponivel em 3 cores: Solitude / Stratus, Blurple / Blk Sapphire, Black.",
+  "caimento_material": [
+   "Impermeavel ultraleve",
+   "Protecao impermeavel minimalista para trail running e corridas na montanha.",
+   "3 cores disponiveis",
+   "Produto 100% original Arc'teryx"
+  ],
+  "seo_title": "Norvan Jacket - Arc'teryx",
+  "seo_description": "Norvan Jacket da Arc'teryx (Impermeavel ultraleve). 3 cores. Original, importado, ate 12x na Stivali.",
+  "tags": [
+   "arcteryx",
+   "jaqueta",
+   "mais vendidos",
+   "masculino"
+  ],
+  "sizes": [
+   "PP",
+   "P",
+   "M",
+   "G",
+   "GG",
+   "2GG"
+  ],
+  "category_id": 42231035,
+  "add_category_if_exists": true,
+  "weight": 0.7,
+  "stock": 2
+ },
+ {
+  "name": "ARC'TERYX BETA INSULATED JACKET",
+  "brand": "Arc'teryx",
+  "marca_header": "ARC'TERYX",
+  "secao": "DETALHES",
+  "color": "3 cores",
+  "price_brl": 8867.0,
+  "variant_attr": "Cor",
+  "variant_attr2": "Tamanho",
+  "single_attr": false,
+  "color_variants": [
+   {
+    "cor": "Black",
+    "price_brl": 8867.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000010866-Beta-Insulated-Jacket-Black-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG"
+    ]
+   },
+   {
+    "cor": "Mongoose",
+    "price_brl": 8867.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000010866-Beta-Insulated-Jacket-Mongoose-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG"
+    ]
+   },
+   {
+    "cor": "Stratus / Dk Stratus",
+    "price_brl": 8867.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000010866-Beta-Insulated-Jacket-Stratus-Dk-Stratus-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG"
+    ]
+   }
+  ],
+  "descricao": "Beta Insulated Jacket da Arc'teryx. Isolamento sintetico leve e respiravel, otimo para uso ativo e como camada intermediaria. Escolha a cor e o tamanho. Disponivel em 3 cores: Black, Mongoose, Stratus / Dk Stratus.",
+  "caimento_material": [
+   "Isolamento sintetico",
+   "Isolamento sintetico leve e respiravel, otimo para uso ativo e como camada intermediaria.",
+   "3 cores disponiveis",
+   "Produto 100% original Arc'teryx"
+  ],
+  "seo_title": "Beta Insulated Jacket - Arc'teryx",
+  "seo_description": "Beta Insulated Jacket da Arc'teryx (Isolamento sintetico). 3 cores. Original, importado, ate 12x na Stivali.",
+  "tags": [
+   "arcteryx",
+   "jaqueta",
+   "mais vendidos",
+   "masculino"
+  ],
+  "sizes": [
+   "PP",
+   "P",
+   "M",
+   "G",
+   "GG",
+   "2GG"
+  ],
+  "category_id": 42231035,
+  "add_category_if_exists": true,
+  "weight": 0.7,
+  "stock": 2
+ },
+ {
+  "name": "ARC'TERYX SQUAMISH HOODY",
+  "brand": "Arc'teryx",
+  "marca_header": "ARC'TERYX",
+  "secao": "DETALHES",
+  "color": "3 cores",
+  "price_brl": 5297.0,
+  "variant_attr": "Cor",
+  "variant_attr2": "Tamanho",
+  "single_attr": false,
+  "color_variants": [
+   {
+    "cor": "Black",
+    "price_brl": 5297.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000010276-Squamish-Hoody-Black-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG"
+    ]
+   },
+   {
+    "cor": "Blurple",
+    "price_brl": 5297.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000010276-Squamish-Hoody-Blurple-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG"
+    ]
+   },
+   {
+    "cor": "Aquaculture",
+    "price_brl": 5297.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000010276-Squamish-Hoody-Aquaculture-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG"
+    ]
+   }
+  ],
+  "descricao": "Squamish Hoody da Arc'teryx. Corta-vento ultraleve e compactavel para dias de vento e atividades rapidas. Escolha a cor e o tamanho. Disponivel em 3 cores: Black, Blurple, Aquaculture.",
+  "caimento_material": [
+   "Windshell ultraleve",
+   "Corta-vento ultraleve e compactavel para dias de vento e atividades rapidas.",
+   "3 cores disponiveis",
+   "Produto 100% original Arc'teryx"
+  ],
+  "seo_title": "Squamish Hoody - Arc'teryx",
+  "seo_description": "Squamish Hoody da Arc'teryx (Windshell ultraleve). 3 cores. Original, importado, ate 12x na Stivali.",
+  "tags": [
+   "arcteryx",
+   "jaqueta",
+   "mais vendidos",
+   "masculino"
+  ],
+  "sizes": [
+   "PP",
+   "P",
+   "M",
+   "G",
+   "GG",
+   "2GG"
+  ],
+  "category_id": 42231035,
+  "add_category_if_exists": true,
+  "weight": 0.7,
+  "stock": 2
+ },
+ {
+  "name": "ARC'TERYX ATOM SV JACKET",
+  "brand": "Arc'teryx",
+  "marca_header": "ARC'TERYX",
+  "secao": "DETALHES",
+  "color": "4 cores",
+  "price_brl": 5947.0,
+  "variant_attr": "Cor",
+  "variant_attr2": "Tamanho",
+  "single_attr": false,
+  "color_variants": [
+   {
+    "cor": "Black",
+    "price_brl": 5947.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000009901-Atom-SV-Jacket-Black-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG"
+    ]
+   },
+   {
+    "cor": "Bracken",
+    "price_brl": 5947.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000009901-Atom-SV-Jacket-Bracken-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG"
+    ]
+   },
+   {
+    "cor": "Black Sapphire",
+    "price_brl": 5947.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000009901-Atom-SV-Jacket-Black-Sapphire-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG"
+    ]
+   },
+   {
+    "cor": "Blurple",
+    "price_brl": 5947.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000009901-Atom-SV-Jacket-Blurple-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG"
+    ]
+   }
+  ],
+  "descricao": "Atom SV Jacket da Arc'teryx. Isolamento sintetico leve e respiravel, otimo para uso ativo e como camada intermediaria. Escolha a cor e o tamanho. Disponivel em 4 cores: Black, Bracken, Black Sapphire, Blurple.",
+  "caimento_material": [
+   "Isolamento sintetico",
+   "Isolamento sintetico leve e respiravel, otimo para uso ativo e como camada intermediaria.",
+   "4 cores disponiveis",
+   "Produto 100% original Arc'teryx"
+  ],
+  "seo_title": "Atom SV Jacket - Arc'teryx",
+  "seo_description": "Atom SV Jacket da Arc'teryx (Isolamento sintetico). 4 cores. Original, importado, ate 12x na Stivali.",
+  "tags": [
+   "arcteryx",
+   "jaqueta",
+   "mais vendidos",
+   "masculino"
+  ],
+  "sizes": [
+   "PP",
+   "P",
+   "M",
+   "G",
+   "GG",
+   "2GG"
+  ],
+  "category_id": 42231035,
+  "add_category_if_exists": true,
+  "weight": 0.7,
+  "stock": 2
+ },
+ {
+  "name": "ARC'TERYX BETA SL JACKET",
+  "brand": "Arc'teryx",
+  "marca_header": "ARC'TERYX",
+  "secao": "DETALHES",
+  "color": "4 cores",
+  "price_brl": 7247.0,
+  "variant_attr": "Cor",
+  "variant_attr2": "Tamanho",
+  "single_attr": false,
+  "color_variants": [
+   {
+    "cor": "Dark Jade",
+    "price_brl": 7247.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000010854-Beta-SL-Jacket-Dark-Jade-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG"
+    ]
+   },
+   {
+    "cor": "Cloud",
+    "price_brl": 7247.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000010854-Beta-SL-Jacket-Cloud-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG"
+    ]
+   },
+   {
+    "cor": "Black",
+    "price_brl": 7247.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000010854-Beta-SL-Jacket-Black-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG"
+    ]
+   },
+   {
+    "cor": "Nucleus",
+    "price_brl": 7247.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000010854-Beta-SL-Jacket-Nucleus-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG"
+    ]
+   }
+  ],
+  "descricao": "Beta SL Jacket da Arc'teryx. Impermeavel, corta-vento e respiravel, com costuras seladas para montanha e chuva. Escolha a cor e o tamanho. Disponivel em 4 cores: Dark Jade, Cloud, Black, Nucleus.",
+  "caimento_material": [
+   "Hardshell GORE-TEX",
+   "Impermeavel, corta-vento e respiravel, com costuras seladas para montanha e chuva.",
+   "4 cores disponiveis",
+   "Produto 100% original Arc'teryx"
+  ],
+  "seo_title": "Beta SL Jacket - Arc'teryx",
+  "seo_description": "Beta SL Jacket da Arc'teryx (Hardshell GORE-TEX). 4 cores. Original, importado, ate 12x na Stivali.",
+  "tags": [
+   "arcteryx",
+   "jaqueta",
+   "mais vendidos",
+   "masculino"
+  ],
+  "sizes": [
+   "PP",
+   "P",
+   "M",
+   "G",
+   "GG",
+   "2GG"
+  ],
+  "category_id": 42231035,
+  "add_category_if_exists": true,
+  "weight": 0.7,
+  "stock": 2
+ },
+ {
+  "name": "ARC'TERYX THORIUM HOODY",
+  "brand": "Arc'teryx",
+  "marca_header": "ARC'TERYX",
+  "secao": "DETALHES",
+  "color": "4 cores",
+  "price_brl": 7247.0,
+  "variant_attr": "Cor",
+  "variant_attr2": "Tamanho",
+  "single_attr": false,
+  "color_variants": [
+   {
+    "cor": "Sea Salt",
+    "price_brl": 7247.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000010657-Thorium-Hoody-Sea-Salt-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG"
+    ]
+   },
+   {
+    "cor": "Bracken",
+    "price_brl": 7247.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000010657-Thorium-Hoody-Bracken-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG"
+    ]
+   },
+   {
+    "cor": "Blurple",
+    "price_brl": 7247.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000010657-Thorium-Hoody-Blurple-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG"
+    ]
+   },
+   {
+    "cor": "Black",
+    "price_brl": 7247.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000010657-Thorium-Hoody-Black-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG"
+    ]
+   }
+  ],
+  "descricao": "Thorium Hoody da Arc'teryx. Pluma nas areas centrais e isolamento sintetico nas zonas de atrito. Escolha a cor e o tamanho. Disponivel em 4 cores: Sea Salt, Bracken, Blurple, Black.",
+  "caimento_material": [
+   "Pluma (down) com reforcos",
+   "Pluma nas areas centrais e isolamento sintetico nas zonas de atrito.",
+   "4 cores disponiveis",
+   "Produto 100% original Arc'teryx"
+  ],
+  "seo_title": "Thorium Hoody - Arc'teryx",
+  "seo_description": "Thorium Hoody da Arc'teryx (Pluma (down) com reforcos). 4 cores. Original, importado, ate 12x na Stivali.",
+  "tags": [
+   "arcteryx",
+   "jaqueta",
+   "mais vendidos",
+   "masculino"
+  ],
+  "sizes": [
+   "PP",
+   "P",
+   "M",
+   "G",
+   "GG",
+   "2GG"
+  ],
+  "category_id": 42231035,
+  "add_category_if_exists": true,
+  "weight": 0.7,
+  "stock": 2
+ },
+ {
+  "name": "ARC'TERYX ATOM SV HOODY",
+  "brand": "Arc'teryx",
+  "marca_header": "ARC'TERYX",
+  "secao": "DETALHES",
+  "color": "5 cores",
+  "price_brl": 6077.0,
+  "variant_attr": "Cor",
+  "variant_attr2": "Tamanho",
+  "single_attr": false,
+  "color_variants": [
+   {
+    "cor": "Black",
+    "price_brl": 6077.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000009902-Atom-SV-Hoody-Black-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG"
+    ]
+   },
+   {
+    "cor": "Cloud",
+    "price_brl": 6077.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000009902-Atom-SV-Hoody-Cloud-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG"
+    ]
+   },
+   {
+    "cor": "Blurple",
+    "price_brl": 6077.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000009902-Atom-SV-Hoody-Blurple-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG"
+    ]
+   },
+   {
+    "cor": "Bracken",
+    "price_brl": 6077.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000009902-Atom-SV-Hoody-Bracken-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG"
+    ]
+   },
+   {
+    "cor": "Sea Salt",
+    "price_brl": 6077.0,
+    "img": "https://images.arcteryx.com/details/1350x1710/F26-X000009902-Atom-SV-Hoody-Sea-Salt-Front-View.jpg",
+    "sizes": [
+     "PP",
+     "P",
+     "M",
+     "G",
+     "GG",
+     "2GG"
+    ]
+   }
+  ],
+  "descricao": "Atom SV Hoody da Arc'teryx. Isolamento sintetico leve e respiravel, otimo para uso ativo e como camada intermediaria. Escolha a cor e o tamanho. Disponivel em 5 cores: Black, Cloud, Blurple, Bracken, Sea Salt.",
+  "caimento_material": [
+   "Isolamento sintetico",
+   "Isolamento sintetico leve e respiravel, otimo para uso ativo e como camada intermediaria.",
+   "5 cores disponiveis",
+   "Produto 100% original Arc'teryx"
+  ],
+  "seo_title": "Atom SV Hoody - Arc'teryx",
+  "seo_description": "Atom SV Hoody da Arc'teryx (Isolamento sintetico). 5 cores. Original, importado, ate 12x na Stivali.",
+  "tags": [
+   "arcteryx",
+   "jaqueta",
+   "mais vendidos",
+   "masculino"
+  ],
+  "sizes": [
+   "PP",
+   "P",
+   "M",
+   "G",
+   "GG",
+   "2GG"
+  ],
+  "category_id": 42231035,
+  "add_category_if_exists": true,
+  "weight": 0.7,
+  "stock": 2
+ }
+]

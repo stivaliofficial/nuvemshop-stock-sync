@@ -1036,6 +1036,11 @@ def main():
             try:
                 existentes = ns.find_by_name(nome)
                 if existentes and not args.substituir:
+                    if p.get("add_category_if_exists"):
+                        r = "nenhum"
+                        for pid in existentes:
+                            r = ns.add_category(pid, p["category_id"])
+                        print(f"    ja existe -> categoria {p['category_id']} adicionada ({r})"); pulados += 1; continue
                     print("    ja existe na loja -> pulando"); pulados += 1; continue
                 if existentes and args.substituir:
                     for pid in existentes:
