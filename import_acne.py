@@ -938,7 +938,7 @@ def monta_payload_cores(p):
         "brand": p.get("brand", "Rhode"),
         "published": True,
         "requires_shipping": True,
-        "attributes": ([{"pt": attr}] if single else [{"pt": attr}, {"pt": "Tamanho"}]),
+        "attributes": ([{"pt": attr}] if single else [{"pt": attr}, {"pt": p.get("variant_attr2", "Tamanho")}]),
         "categories": p.get("category_ids") or [p["category_id"]],
         "seo_title": {"pt": p["seo_title"]},
         "seo_description": {"pt": p["seo_description"]},
