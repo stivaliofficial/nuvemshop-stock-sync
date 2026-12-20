@@ -49,32 +49,50 @@
   "stock": 4
  },
  {
-  "name": "RHODE PEPTIDE LIP TINT TOAST (SEM AROMA)",
+  "name": "RHODE PEPTIDE LIP TINT (SEM AROMA)",
   "brand": "Rhode",
   "marca_header": "RHODE",
   "secao": "BENEFÍCIOS",
-  "color": "Toast",
+  "color": "5 tons",
   "price_brl": 489.0,
-  "sizes": [
-   "Único"
+  "variant_attr": "Tom",
+  "single_attr": true,
+  "color_variants": [
+   {
+    "cor": "Toast",
+    "price_brl": 489.0,
+    "img": "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/toast-flatlay-square.png"
+   },
+   {
+    "cor": "Raspberry Jelly",
+    "price_brl": 489.0,
+    "img": "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/flatlay-square-rasp.png"
+   },
+   {
+    "cor": "PBJ",
+    "price_brl": 489.0,
+    "img": "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/PBJ-main.png"
+   },
+   {
+    "cor": "Espresso",
+    "price_brl": 489.0,
+    "img": "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/esp-flatlay-square.png"
+   },
+   {
+    "cor": "Ribbon",
+    "price_brl": 489.0,
+    "img": "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/flatlay-square.png"
+   }
   ],
-  "images": [
-   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/toast-flatlay-square.png",
-   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/PDP-Toast-1-mobile_1a57d9f8-1c47-4288-a154-d62a002229ba.jpg",
-   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/Mobile-ToastGrid-1.jpg",
-   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/PDP-Toast-2-mobile_ccb614b0-23b8-419f-a992-c6dfdf2f4897.jpg",
-   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/toast_1067ae46-555c-4eae-aa3f-630524e09b10.jpg"
-  ],
-  "imagens_por_url": true,
-  "descricao": "Peptide Lip Tint no tom Toast da Rhode: formula nutritiva com leve cor que hidrata e repoe os labios, deixando um acabamento glossy de alto brilho. Versao sem aroma. 10 ml / 0,3 fl oz.",
+  "descricao": "Peptide Lip Tint da Rhode na versao SEM AROMA: formula nutritiva com leve cor que hidrata e repoe os labios, com acabamento glossy de alto brilho. Escolha o tom. Tons disponiveis: Toast, Raspberry Jelly, PBJ, Espresso, Ribbon. 10 ml / 0,3 fl oz.",
   "caimento_material": [
-   "Peptide Lip Tint tom Toast - versao SEM AROMA",
-   "Hidrata e repoe os labios",
-   "Acabamento glossy de alto brilho",
+   "Peptide Lip Tint - versao SEM AROMA",
+   "Hidrata e repoe os labios com brilho glossy",
+   "5 tons: Toast, Raspberry Jelly, PBJ, Espresso, Ribbon",
    "Produto 100% original Rhode (Hailey Bieber)"
   ],
-  "seo_title": "Rhode Peptide Lip Tint Toast (sem aroma)",
-  "seo_description": "Peptide Lip Tint tom Toast da Rhode, sem aroma. Hidratacao e brilho glossy. Original, importado, em ate 12x na Stivali.",
+  "seo_title": "Rhode Peptide Lip Tint sem aroma - 5 tons",
+  "seo_description": "Peptide Lip Tint da Rhode sem aroma, 5 tons a escolher. Hidratacao e brilho glossy. Original, importado, ate 12x.",
   "tags": [
    "rhode",
    "hailey bieber",
@@ -82,9 +100,12 @@
    "labios",
    "beleza"
   ],
+  "sizes": [
+   "Único"
+  ],
   "category_id": 41851829,
   "weight": 0.1,
-  "stock": 3
+  "stock": 4
  },
  {
   "name": "RHODE POCKET PLUSH BALDWIN",
