@@ -37,13 +37,27 @@ def unica(name, eur, cover_imgs, descricao, bullets, seo_t, seo_d, cor, weight=0
         "tags": TAGS, "category_id": CAT, "weight": weight, "stock": 3,
     })
 
-# 2) LIP TINT TOAST (sem aroma)
-unica("RHODE PEPTIDE LIP TINT TOAST (SEM AROMA)", 26,
-    ["toast-flatlay-square.png", "PDP-Toast-1-mobile_1a57d9f8-1c47-4288-a154-d62a002229ba.jpg", "Mobile-ToastGrid-1.jpg", "PDP-Toast-2-mobile_ccb614b0-23b8-419f-a992-c6dfdf2f4897.jpg", "toast_1067ae46-555c-4eae-aa3f-630524e09b10.jpg"],
-    "Peptide Lip Tint no tom Toast da Rhode: formula nutritiva com leve cor que hidrata e repoe os labios, deixando um acabamento glossy de alto brilho. Versao sem aroma. 10 ml / 0,3 fl oz.",
-    ["Peptide Lip Tint tom Toast - versao SEM AROMA", "Hidrata e repoe os labios", "Acabamento glossy de alto brilho", "Produto 100% original Rhode (Hailey Bieber)"],
-    "Rhode Peptide Lip Tint Toast (sem aroma)",
-    "Peptide Lip Tint tom Toast da Rhode, sem aroma. Hidratacao e brilho glossy. Original, importado, em ate 12x na Stivali.", "Toast")
+# 2) LIP TINT SEM AROMA - combo com os tons disponiveis (foto por tom)
+PT = preco(26)  # 489
+TONS_SA = [  # (tom, foto) - apenas disponiveis (Salty Tan esgotado -> fora)
+    ("Toast", "toast-flatlay-square.png"),
+    ("Raspberry Jelly", "flatlay-square-rasp.png"),
+    ("PBJ", "PBJ-main.png"),
+    ("Espresso", "esp-flatlay-square.png"),
+    ("Ribbon", "flatlay-square.png"),
+]
+tons_sa_txt = ", ".join(t for t, _ in TONS_SA)
+out.append({
+    "name": "RHODE PEPTIDE LIP TINT (SEM AROMA)", "brand": "Rhode", "marca_header": "RHODE", "secao": "BENEF\u00cdCIOS",
+    "color": str(len(TONS_SA)) + " tons", "price_brl": PT,
+    "variant_attr": "Tom", "single_attr": True,
+    "color_variants": [{"cor": t, "price_brl": PT, "img": B + f} for t, f in TONS_SA],
+    "descricao": "Peptide Lip Tint da Rhode na versao SEM AROMA: formula nutritiva com leve cor que hidrata e repoe os labios, com acabamento glossy de alto brilho. Escolha o tom. Tons disponiveis: " + tons_sa_txt + ". 10 ml / 0,3 fl oz.",
+    "caimento_material": ["Peptide Lip Tint - versao SEM AROMA", "Hidrata e repoe os labios com brilho glossy", str(len(TONS_SA)) + " tons: " + tons_sa_txt, "Produto 100% original Rhode (Hailey Bieber)"],
+    "seo_title": "Rhode Peptide Lip Tint sem aroma - 5 tons",
+    "seo_description": ("Peptide Lip Tint da Rhode sem aroma, " + str(len(TONS_SA)) + " tons a escolher. Hidratacao e brilho glossy. Original, importado, ate 12x.")[:160],
+    "tags": TAGS, "sizes": ["\u00danico"], "category_id": CAT, "weight": 0.1, "stock": 4,
+})
 
 # 3) POCKET PLUSH BALDWIN
 unica("RHODE POCKET PLUSH BALDWIN", 21,
