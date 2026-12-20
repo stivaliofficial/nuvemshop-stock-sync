@@ -143,7 +143,12 @@
   "category_id": 41842392,
   "weight": 0.3,
   "stock": 2,
-  "shopify_url": "https://www.rhodeskin.com/en-es/products/the-peptide-lip-tint-set",
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/quad-tplt-main.png",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/tint-set-hero1-mobile_c48b5fea-7890-4537-af8b-259eea708ffa.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/tint-set-hero2-mobile_47c1c630-3681-4c28-a991-4c143f790fbb.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/tint-set-hero4-mobile_a1367262-ef4c-4adf-9ba6-97bce3ebb261.jpg"
+  ],
   "imagens_por_url": true
  }
 ]
