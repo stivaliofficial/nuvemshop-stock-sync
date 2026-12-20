@@ -61,7 +61,8 @@ tint_set={
  "imagens_por_url":True,
 }
 
-out=[lip_treat,cleanser,tint_set]
+# tint_set removido: substituido por rhode_lip_tint.json (9 tons x aroma) + promocao leve-4
+out=[lip_treat,cleanser]
 json.dump(out,open("/home/claude/nuvemshop-stock-sync/rhode_maisvendidos.json","w",encoding="utf-8"),ensure_ascii=False,indent=1)
 for x in out:
     if x.get("color_variants"):

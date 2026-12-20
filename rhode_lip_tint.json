@@ -1,0 +1,115 @@
+[
+ {
+  "name": "RHODE PEPTIDE LIP TINT",
+  "brand": "Rhode",
+  "marca_header": "RHODE",
+  "secao": "BENEFÍCIOS",
+  "color": "9 tons",
+  "price_brl": 489.0,
+  "variant_attr": "Tom",
+  "variant_attr2": "Aroma",
+  "descricao": "Peptide Lip Tint da Rhode: formula nutritiva que hidrata e repoe os labios, com acabamento glossy de alto brilho e leve cor. Escolha o TOM e o AROMA (com ou sem). Tons disponiveis: Sweet Pea, Jelly Bean, Ribbon, Pretzel, Toast, Salty Tan, Raspberry Jelly, PBJ, Espresso. COMBO: leve 4 unidades por R$931 (preco de kit) - adicione 4 tons ao carrinho e o desconto e aplicado automaticamente.",
+  "caimento_material": [
+   "Produto 100% original Rhode (Hailey Bieber)",
+   "9 tons: Sweet Pea, Jelly Bean, Ribbon, Pretzel, Toast, Salty Tan, Raspberry Jelly, PBJ, Espresso",
+   "Disponivel com e sem aroma (selecione na opcao)",
+   "COMBO: leve 4 por R$931 - escolha os tons que quiser",
+   "Pronta entrega / importado"
+  ],
+  "seo_title": "Rhode Peptide Lip Tint (9 tons) - leve 4 em combo",
+  "seo_description": "Peptide Lip Tint da Rhode em 9 tons (com/sem aroma). Leve 4 por R$931. Original, importado, em ate 12x. Compre na Stivali.",
+  "tags": [
+   "rhode",
+   "hailey bieber",
+   "labios",
+   "peptide lip tint",
+   "mais vendidos"
+  ],
+  "sizes": [
+   "Único"
+  ],
+  "category_id": 41842392,
+  "weight": 0.1,
+  "stock": 4,
+  "color_variants": [
+   {
+    "cor": "Sweet Pea",
+    "price_brl": 489.0,
+    "img": "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/sweet-pea-main.png",
+    "sizes": [
+     "Com aroma"
+    ]
+   },
+   {
+    "cor": "Jelly Bean",
+    "price_brl": 489.0,
+    "img": "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/JB-square.png",
+    "sizes": [
+     "Com aroma"
+    ]
+   },
+   {
+    "cor": "Ribbon",
+    "price_brl": 489.0,
+    "img": "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/flatlay-square.png",
+    "sizes": [
+     "Com aroma",
+     "Sem aroma"
+    ]
+   },
+   {
+    "cor": "Pretzel",
+    "price_brl": 489.0,
+    "img": "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/pretzel-main_6426d8b6-d5d4-4180-9ec8-97c4b6672cad.png",
+    "sizes": [
+     "Com aroma"
+    ]
+   },
+   {
+    "cor": "Toast",
+    "price_brl": 489.0,
+    "img": "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/toast-flatlay-square.png",
+    "sizes": [
+     "Com aroma",
+     "Sem aroma"
+    ]
+   },
+   {
+    "cor": "Salty Tan",
+    "price_brl": 489.0,
+    "img": "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/mainimage-saltytan-SQ.png",
+    "sizes": [
+     "Com aroma",
+     "Sem aroma"
+    ]
+   },
+   {
+    "cor": "Raspberry Jelly",
+    "price_brl": 489.0,
+    "img": "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/flatlay-square-rasp.png",
+    "sizes": [
+     "Com aroma",
+     "Sem aroma"
+    ]
+   },
+   {
+    "cor": "PBJ",
+    "price_brl": 489.0,
+    "img": "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/PBJ-main.png",
+    "sizes": [
+     "Com aroma",
+     "Sem aroma"
+    ]
+   },
+   {
+    "cor": "Espresso",
+    "price_brl": 489.0,
+    "img": "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/esp-flatlay-square.png",
+    "sizes": [
+     "Com aroma",
+     "Sem aroma"
+    ]
+   }
+  ]
+ }
+]
