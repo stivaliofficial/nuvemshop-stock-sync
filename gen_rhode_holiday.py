@@ -47,20 +47,8 @@ for suf,sh in treat:
     add(f"RHODE PEPTIDE LIP TREATMENT {sh}".upper(),sh,26,0.1,["rhode","hailey bieber","labios",sh.lower(),"novidades"],
         f"Peptide Lip Treatment da Rhode, {aroma}. Formula nutritiva que hidrata e repoe os labios com acabamento glossy de alto brilho. Tamanho: 10ml / .3 fl oz. Colecao completa na formula aprimorada, com toque suave e duradouro.",
         handle)
-# Peptide Lip Shape (14 tons, EUR 32)
-shapes=["lift","push","press","bend","squeeze","lunge","twist","balance","lean","jump","stretch","flex","spin","move"]
-for h in shapes:
-    sh=title_shade(h)
-    add(f"RHODE PEPTIDE LIP SHAPE {sh}".upper(),sh,32,0.1,["rhode","hailey bieber","labios",sh.lower(),"novidades"],
-        f"Peptide Lip Shape da Rhode, no tom {sh}, que combina cor soft-focus e skincare de alta performance para dar dimensao aos labios. Mais cremoso e uniforme que um lapis labial, desliza criando efeito contornado e entrega ingredientes que realcam visivelmente os labios.",
-        "peptide-lip-shape-"+h)
-# Peptide Present (10 aromas, EUR 16) - minis ornamento
-present=["lemontini","sweet-pea","jelly-bean","pretzel","salty-tan","cinnamon-roll","pbj","espresso","passionfruit-jelly","rhode-vanilla"]
-for h in present:
-    sh=title_shade(h)
-    add(f"RHODE PEPTIDE PRESENT {sh}".upper(),sh,16,0.1,["rhode","hailey bieber","labios",sh.lower(),"novidades"],
-        f"Mini edicao limitada da Rhode (ornamento com laco para pendurar), no aroma {sh}: Peptide Lip Tint ou Treatment com formula premiada que derrete nos labios com acabamento hidratado e glossy.",
-        "peptide-present-"+h)
+# Peptide Lip Shape (14 tons) e Peptide Present (10 aromas): agora sao 1 ANUNCIO
+# cada um, com as opcoes de cor/aroma (rhode_present_lipshape.json) -> removidos daqui.
 
 # ---------- SETS / ITENS UNICOS (sem familia de tom) ----------
 add("RHODE THE WINTER SKIN SET","\u00danico",112,0.4,["rhode","hailey bieber","skincare","kit","novidades"],
