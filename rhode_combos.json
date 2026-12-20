@@ -1,542 +1,1250 @@
 [
-  {
-    "name": "RHODE THE RHODE KIT",
-    "brand": "Rhode",
-    "marca_header": "RHODE",
-    "secao": "O QUE VEM NO KIT",
-    "shopify_url": "https://www.rhodeskin.com/en-es/products/full-rhode-kit",
-    "color": "Único",
-    "price_brl": 1314.5,
-    "descricao": "Kit com 4 essenciais diários de skincare da Rhode: Pineapple Refresh, Glazing Milk, Peptide Glazing Fluid e Barrier Restore Cream, na bubble bag da Rhode.",
-    "caimento_material": [
-      "Kit/combo Rhode (Hailey Bieber)",
-      "Produto 100% original",
-      "Pronta entrega / importado"
-    ],
-    "seo_title": "Rhode The Rhode Kit",
-    "seo_description": "The Rhode Kit da Rhode (Hailey Bieber). Kit original, importado, em até 12x no cartão.",
-    "tags": [
-      "rhode",
-      "hailey bieber",
-      "combo",
-      "kit",
-      "set"
-    ],
-    "sizes": [
-      "Único"
-    ],
-    "category_id": 41852690,
-    "weight": 0.5,
-    "stock": 2
-  },
-  {
-    "name": "RHODE THE ON-THE-GO SET",
-    "brand": "Rhode",
-    "marca_header": "RHODE",
-    "secao": "O QUE VEM NO KIT",
-    "shopify_url": "https://www.rhodeskin.com/en-es/products/the-on-the-go-set",
-    "color": "Único",
-    "price_brl": 1197.5,
-    "descricao": "Set com 5 essenciais para levar a qualquer lugar.",
-    "caimento_material": [
-      "Kit/combo Rhode (Hailey Bieber)",
-      "Produto 100% original",
-      "Pronta entrega / importado"
-    ],
-    "seo_title": "Rhode The On-The-Go Set",
-    "seo_description": "The On-The-Go Set da Rhode (Hailey Bieber). Kit original, importado, em até 12x no cartão.",
-    "tags": [
-      "rhode",
-      "hailey bieber",
-      "combo",
-      "kit",
-      "set"
-    ],
-    "sizes": [
-      "Único"
-    ],
-    "category_id": 41852690,
-    "weight": 0.5,
-    "stock": 2
-  },
-  {
-    "name": "RHODE THE TRAVEL SET",
-    "brand": "Rhode",
-    "marca_header": "RHODE",
-    "secao": "O QUE VEM NO KIT",
-    "shopify_url": "https://www.rhodeskin.com/en-es/products/the-travel-set",
-    "color": "Único",
-    "price_brl": 1210.5,
-    "descricao": "Seis essenciais em tamanho viagem: Pineapple Refresh, Glazing Milk, Peptide Glazing Fluid, Barrier Restore Cream, Barrier Butter e Glazing Mist (minis).",
-    "caimento_material": [
-      "Kit/combo Rhode (Hailey Bieber)",
-      "Produto 100% original",
-      "Pronta entrega / importado"
-    ],
-    "seo_title": "Rhode The Travel Set",
-    "seo_description": "The Travel Set da Rhode (Hailey Bieber). Kit original, importado, em até 12x no cartão.",
-    "tags": [
-      "rhode",
-      "hailey bieber",
-      "combo",
-      "kit",
-      "set"
-    ],
-    "sizes": [
-      "Único"
-    ],
-    "category_id": 41852690,
-    "weight": 0.5,
-    "stock": 2
-  },
-  {
-    "name": "RHODE THE SOFT GLAM SET",
-    "brand": "Rhode",
-    "marca_header": "RHODE",
-    "secao": "O QUE VEM NO KIT",
-    "shopify_url": "https://www.rhodeskin.com/en-es/products/the-soft-glam-set",
-    "color": "Único",
-    "price_brl": 905.0,
-    "descricao": "Essenciais de maquiagem glow: Glazing Milk mini, Highlight Milk e Pocket Bronze.",
-    "caimento_material": [
-      "Kit/combo Rhode (Hailey Bieber)",
-      "Produto 100% original",
-      "Pronta entrega / importado"
-    ],
-    "seo_title": "Rhode The Soft Glam Set",
-    "seo_description": "The Soft Glam Set da Rhode (Hailey Bieber). Kit original, importado, em até 12x no cartão.",
-    "tags": [
-      "rhode",
-      "hailey bieber",
-      "combo",
-      "kit",
-      "set"
-    ],
-    "sizes": [
-      "Único"
-    ],
-    "category_id": 41852690,
-    "weight": 0.5,
-    "stock": 2
-  },
-  {
-    "name": "RHODE THE BARRIER SET",
-    "brand": "Rhode",
-    "marca_header": "RHODE",
-    "secao": "O QUE VEM NO KIT",
-    "shopify_url": "https://www.rhodeskin.com/en-es/products/the-barrier-set",
-    "color": "Único",
-    "price_brl": 1067.5,
-    "descricao": "Trio nutritivo da barreira da pele da Rhode.",
-    "caimento_material": [
-      "Kit/combo Rhode (Hailey Bieber)",
-      "Produto 100% original",
-      "Pronta entrega / importado"
-    ],
-    "seo_title": "Rhode The Barrier Set",
-    "seo_description": "The Barrier Set da Rhode (Hailey Bieber). Kit original, importado, em até 12x no cartão.",
-    "tags": [
-      "rhode",
-      "hailey bieber",
-      "combo",
-      "kit",
-      "set"
-    ],
-    "sizes": [
-      "Único"
-    ],
-    "category_id": 41852690,
-    "weight": 0.5,
-    "stock": 2
-  },
-  {
-    "name": "RHODE THE EDITS",
-    "brand": "Rhode",
-    "marca_header": "RHODE",
-    "secao": "O QUE VEM NO KIT",
-    "shopify_url": "https://www.rhodeskin.com/en-es/products/the-edits",
-    "color": "Único",
-    "price_brl": 872.5,
-    "descricao": "Trio de blush + lábios: Pocket Blush, Peptide Lip Shape e Peptide Lip Tint.",
-    "caimento_material": [
-      "Kit/combo Rhode (Hailey Bieber)",
-      "Produto 100% original",
-      "Pronta entrega / importado"
-    ],
-    "seo_title": "Rhode The Edits",
-    "seo_description": "The Edits da Rhode (Hailey Bieber). Kit original, importado, em até 12x no cartão.",
-    "tags": [
-      "rhode",
-      "hailey bieber",
-      "combo",
-      "kit",
-      "set"
-    ],
-    "sizes": [
-      "Único"
-    ],
-    "category_id": 41852690,
-    "weight": 0.5,
-    "stock": 2
-  },
-  {
-    "name": "RHODE THE SUN-KISSED SET",
-    "brand": "Rhode",
-    "marca_header": "RHODE",
-    "secao": "O QUE VEM NO KIT",
-    "shopify_url": "https://www.rhodeskin.com/en-es/products/the-sun-kissed-set",
-    "color": "Único",
-    "price_brl": 755.5,
-    "descricao": "Highlight + Bronze: duas cores à sua escolha.",
-    "caimento_material": [
-      "Kit/combo Rhode (Hailey Bieber)",
-      "Produto 100% original",
-      "Pronta entrega / importado"
-    ],
-    "seo_title": "Rhode The Sun-Kissed Set",
-    "seo_description": "The Sun-Kissed Set da Rhode (Hailey Bieber). Kit original, importado, em até 12x no cartão.",
-    "tags": [
-      "rhode",
-      "hailey bieber",
-      "combo",
-      "kit",
-      "set"
-    ],
-    "sizes": [
-      "Único"
-    ],
-    "category_id": 41852690,
-    "weight": 0.5,
-    "stock": 2
-  },
-  {
-    "name": "RHODE THE POCKET DUO",
-    "brand": "Rhode",
-    "marca_header": "RHODE",
-    "secao": "O QUE VEM NO KIT",
-    "shopify_url": "https://www.rhodeskin.com/en-es/products/the-pocket-duo",
-    "color": "Único",
-    "price_brl": 736.0,
-    "descricao": "Pocket Bronze + Pocket Blush: duas cores à sua escolha.",
-    "caimento_material": [
-      "Kit/combo Rhode (Hailey Bieber)",
-      "Produto 100% original",
-      "Pronta entrega / importado"
-    ],
-    "seo_title": "Rhode The Pocket Duo",
-    "seo_description": "The Pocket Duo da Rhode (Hailey Bieber). Kit original, importado, em até 12x no cartão.",
-    "tags": [
-      "rhode",
-      "hailey bieber",
-      "combo",
-      "kit",
-      "set"
-    ],
-    "sizes": [
-      "Único"
-    ],
-    "category_id": 41852690,
-    "weight": 0.5,
-    "stock": 2
-  },
-  {
-    "name": "RHODE THE PEPTIDE EYE PREP SET",
-    "brand": "Rhode",
-    "marca_header": "RHODE",
-    "secao": "O QUE VEM NO KIT",
-    "shopify_url": "https://www.rhodeskin.com/en-es/products/the-peptide-eye-prep-set",
-    "color": "Único",
-    "price_brl": 723.0,
-    "descricao": "Patches para a área dos olhos Peptide Eye Prep (kit).",
-    "caimento_material": [
-      "Kit/combo Rhode (Hailey Bieber)",
-      "Produto 100% original",
-      "Pronta entrega / importado"
-    ],
-    "seo_title": "Rhode The Peptide Eye Prep Set",
-    "seo_description": "The Peptide Eye Prep Set da Rhode (Hailey Bieber). Kit original, importado, em até 12x no cartão.",
-    "tags": [
-      "rhode",
-      "hailey bieber",
-      "combo",
-      "kit",
-      "set"
-    ],
-    "sizes": [
-      "Único"
-    ],
-    "category_id": 41852690,
-    "weight": 0.5,
-    "stock": 2
-  },
-  {
-    "name": "RHODE THE SPOTWEAR TRIO",
-    "brand": "Rhode",
-    "marca_header": "RHODE",
-    "secao": "O QUE VEM NO KIT",
-    "shopify_url": "https://www.rhodeskin.com/en-es/products/the-spotwear-trio",
-    "color": "Único",
-    "price_brl": 710.0,
-    "descricao": "Três formatos de adesivos Spotwear à sua escolha.",
-    "caimento_material": [
-      "Kit/combo Rhode (Hailey Bieber)",
-      "Produto 100% original",
-      "Pronta entrega / importado"
-    ],
-    "seo_title": "Rhode The Spotwear Trio",
-    "seo_description": "The Spotwear Trio da Rhode (Hailey Bieber). Kit original, importado, em até 12x no cartão.",
-    "tags": [
-      "rhode",
-      "hailey bieber",
-      "combo",
-      "kit",
-      "set"
-    ],
-    "sizes": [
-      "Único"
-    ],
-    "category_id": 41852690,
-    "weight": 0.5,
-    "stock": 2
-  },
-  {
-    "name": "RHODE THE DUOS",
-    "brand": "Rhode",
-    "marca_header": "RHODE",
-    "secao": "O QUE VEM NO KIT",
-    "shopify_url": "https://www.rhodeskin.com/en-es/products/the-duos",
-    "color": "Único",
-    "price_brl": 690.5,
-    "descricao": "Pocket Blush + Peptide Lip Tint: combos de blush + lábios.",
-    "caimento_material": [
-      "Kit/combo Rhode (Hailey Bieber)",
-      "Produto 100% original",
-      "Pronta entrega / importado"
-    ],
-    "seo_title": "Rhode The Duos",
-    "seo_description": "The Duos da Rhode (Hailey Bieber). Kit original, importado, em até 12x no cartão.",
-    "tags": [
-      "rhode",
-      "hailey bieber",
-      "combo",
-      "kit",
-      "set"
-    ],
-    "sizes": [
-      "Único"
-    ],
-    "category_id": 41852690,
-    "weight": 0.5,
-    "stock": 2
-  },
-  {
-    "name": "RHODE THE PEPTIDE LIP TREATMENT SET",
-    "brand": "Rhode",
-    "marca_header": "RHODE",
-    "secao": "O QUE VEM NO KIT",
-    "shopify_url": "https://www.rhodeskin.com/en-es/products/the-peptide-lip-treatment-set",
-    "color": "Único",
-    "price_brl": 788.0,
-    "descricao": "Três arom as de Peptide Lip Treatment à sua escolha (ex: Rhode Vanilla, Salted Caramel, Strawberry Glaze).",
-    "caimento_material": [
-      "Kit/combo Rhode (Hailey Bieber)",
-      "Produto 100% original",
-      "Pronta entrega / importado"
-    ],
-    "seo_title": "Rhode The Peptide Lip Treatment Set",
-    "seo_description": "The Peptide Lip Treatment Set da Rhode (Hailey Bieber). Kit original, importado, em até 12x no cartão.",
-    "tags": [
-      "rhode",
-      "hailey bieber",
-      "combo",
-      "kit",
-      "set"
-    ],
-    "sizes": [
-      "Único"
-    ],
-    "category_id": 41852690,
-    "weight": 0.5,
-    "stock": 2
-  },
-  {
-    "name": "RHODE THE PEPTIDE LIP COMBOS",
-    "brand": "Rhode",
-    "marca_header": "RHODE",
-    "secao": "O QUE VEM NO KIT",
-    "shopify_url": "https://www.rhodeskin.com/en-es/products/the-peptide-lip-combos",
-    "color": "Único",
-    "price_brl": 684.0,
-    "descricao": "Peptide Lip Shape + Peptide Lip Tint: duas cores à sua escolha.",
-    "caimento_material": [
-      "Kit/combo Rhode (Hailey Bieber)",
-      "Produto 100% original",
-      "Pronta entrega / importado"
-    ],
-    "seo_title": "Rhode The Peptide Lip Combos",
-    "seo_description": "The Peptide Lip Combos da Rhode (Hailey Bieber). Kit original, importado, em até 12x no cartão.",
-    "tags": [
-      "rhode",
-      "hailey bieber",
-      "combo",
-      "kit",
-      "set"
-    ],
-    "sizes": [
-      "Único"
-    ],
-    "category_id": 41852690,
-    "weight": 0.5,
-    "stock": 2
-  },
-  {
-    "name": "RHODE THE POCKET BLUSH TRIO",
-    "brand": "Rhode",
-    "marca_header": "RHODE",
-    "secao": "O QUE VEM NO KIT",
-    "shopify_url": "https://www.rhodeskin.com/en-es/products/the-pocket-blush-trio",
-    "color": "Único",
-    "price_brl": 924.5,
-    "descricao": "Três cores de Pocket Blush à sua escolha.",
-    "caimento_material": [
-      "Kit/combo Rhode (Hailey Bieber)",
-      "Produto 100% original",
-      "Pronta entrega / importado"
-    ],
-    "seo_title": "Rhode The Pocket Blush Trio",
-    "seo_description": "The Pocket Blush Trio da Rhode (Hailey Bieber). Kit original, importado, em até 12x no cartão.",
-    "tags": [
-      "rhode",
-      "hailey bieber",
-      "combo",
-      "kit",
-      "set"
-    ],
-    "sizes": [
-      "Único"
-    ],
-    "category_id": 41852690,
-    "weight": 0.5,
-    "stock": 2
-  },
-  {
-    "name": "RHODE THE PEPTIDE LIP TINT SET",
-    "brand": "Rhode",
-    "marca_header": "RHODE",
-    "secao": "O QUE VEM NO KIT",
-    "shopify_url": "https://www.rhodeskin.com/en-es/products/the-peptide-lip-tint-set",
-    "color": "Único",
-    "price_brl": 931.0,
-    "descricao": "Quatro cores de Peptide Lip Tint à sua escolha.",
-    "caimento_material": [
-      "Kit/combo Rhode (Hailey Bieber)",
-      "Produto 100% original",
-      "Pronta entrega / importado"
-    ],
-    "seo_title": "Rhode The Peptide Lip Tint Set",
-    "seo_description": "The Peptide Lip Tint Set da Rhode (Hailey Bieber). Kit original, importado, em até 12x no cartão.",
-    "tags": [
-      "rhode",
-      "hailey bieber",
-      "combo",
-      "kit",
-      "set"
-    ],
-    "sizes": [
-      "Único"
-    ],
-    "category_id": 41852690,
-    "weight": 0.5,
-    "stock": 2
-  },
-  {
-    "name": "RHODE THE PEPTIDE LIP SHAPE SET",
-    "brand": "Rhode",
-    "marca_header": "RHODE",
-    "secao": "O QUE VEM NO KIT",
-    "shopify_url": "https://www.rhodeskin.com/en-es/products/the-peptide-lip-shape-set",
-    "color": "Único",
-    "price_brl": 1113.0,
-    "descricao": "Quatro cores de Peptide Lip Shape à sua escolha.",
-    "caimento_material": [
-      "Kit/combo Rhode (Hailey Bieber)",
-      "Produto 100% original",
-      "Pronta entrega / importado"
-    ],
-    "seo_title": "Rhode The Peptide Lip Shape Set",
-    "seo_description": "The Peptide Lip Shape Set da Rhode (Hailey Bieber). Kit original, importado, em até 12x no cartão.",
-    "tags": [
-      "rhode",
-      "hailey bieber",
-      "combo",
-      "kit",
-      "set"
-    ],
-    "sizes": [
-      "Único"
-    ],
-    "category_id": 41852690,
-    "weight": 0.5,
-    "stock": 2
-  },
-  {
-    "name": "RHODE THE POCKET BLUSH SET",
-    "brand": "Rhode",
-    "marca_header": "RHODE",
-    "secao": "O QUE VEM NO KIT",
-    "shopify_url": "https://www.rhodeskin.com/en-es/products/the-pocket-blush-set",
-    "color": "Único",
-    "price_brl": 1490.0,
-    "descricao": "Seis cores de Pocket Blush à sua escolha.",
-    "caimento_material": [
-      "Kit/combo Rhode (Hailey Bieber)",
-      "Produto 100% original",
-      "Pronta entrega / importado"
-    ],
-    "seo_title": "Rhode The Pocket Blush Set",
-    "seo_description": "The Pocket Blush Set da Rhode (Hailey Bieber). Kit original, importado, em até 12x no cartão.",
-    "tags": [
-      "rhode",
-      "hailey bieber",
-      "combo",
-      "kit",
-      "set"
-    ],
-    "sizes": [
-      "Único"
-    ],
-    "category_id": 41852690,
-    "weight": 0.5,
-    "stock": 2
-  },
-  {
-    "name": "RHODE THE LIP BOOST SET",
-    "brand": "Rhode",
-    "marca_header": "RHODE",
-    "secao": "O QUE VEM NO KIT",
-    "shopify_url": "https://www.rhodeskin.com/en-es/products/the-peptide-lip-boost-set",
-    "color": "Único",
-    "price_brl": 697.0,
-    "descricao": "Kit de máscaras labiais Peptide Lip Boost.",
-    "caimento_material": [
-      "Kit/combo Rhode (Hailey Bieber)",
-      "Produto 100% original",
-      "Pronta entrega / importado"
-    ],
-    "seo_title": "Rhode The Lip Boost Set",
-    "seo_description": "The Lip Boost Set da Rhode (Hailey Bieber). Kit original, importado, em até 12x no cartão.",
-    "tags": [
-      "rhode",
-      "hailey bieber",
-      "combo",
-      "kit",
-      "set"
-    ],
-    "sizes": [
-      "Único"
-    ],
-    "category_id": 41852690,
-    "weight": 0.5,
-    "stock": 0
-  }
+ {
+  "name": "RHODE PEPTIDE PRESENT SET",
+  "brand": "Rhode",
+  "marca_header": "RHODE",
+  "secao": "O QUE VEM NO KIT",
+  "color": "combo",
+  "price_brl": 723.0,
+  "combo_mode": true,
+  "variant_attr": "Combo",
+  "combos": [
+   {
+    "nome": "Clássicos: Ribbon · Toast · Espresso · Salty Tan",
+    "tons": [
+     "Ribbon",
+     "Toast",
+     "Espresso",
+     "Salty Tan"
+    ]
+   },
+   {
+    "nome": "Doces: Sweet Pea · Jelly Bean · Raspberry Jelly · PBJ",
+    "tons": [
+     "Sweet Pea",
+     "Jelly Bean",
+     "Raspberry Jelly",
+     "PBJ"
+    ]
+   },
+   {
+    "nome": "Favoritos: Toast · Ribbon · Pretzel · Raspberry Jelly",
+    "tons": [
+     "Toast",
+     "Ribbon",
+     "Pretzel",
+     "Raspberry Jelly"
+    ]
+   },
+   {
+    "nome": "Tropicais: Colada · Honey Mango · Sweet Apple · Macadamia Butter",
+    "tons": [
+     "Colada",
+     "Honey Mango",
+     "Sweet Apple",
+     "Macadamia Butter"
+    ]
+   }
+  ],
+  "gallery": [
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/peptide-present-set-main.png",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/peptide-present-set-hero1-mobile.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/peptide-present-hero1-mobile.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/peptide-present-hero3-mobile.jpg"
+  ],
+  "imagens_por_url": true,
+  "descricao": "Edicao limitada de Natal: quatro Peptide Lip Tint embrulhados em caixinhas de ornamento com laco para pendurar. A formula premiada da Rhode derrete nos labios para um acabamento glossy, hidratado e com leve cor. Escolha abaixo o combo de 4 tons que preferir.",
+  "caimento_material": [
+   "Kit = 4 Peptide Lip Tint (tamanho real)",
+   "Caixinhas de ornamento com laco (edicao de Natal)",
+   "Acabamento glossy, hidratado e com cor leve",
+   "Produto 100% original Rhode (Hailey Bieber)"
+  ],
+  "seo_title": "Rhode Peptide Present Set - Kit 4 Lip Tint (Natal)",
+  "seo_description": "Kit de Natal com 4 Peptide Lip Tint da Rhode em combos de tons. Original, importado, em ate 12x na Stivali.",
+  "tags": [
+   "rhode",
+   "hailey bieber",
+   "combo",
+   "kit",
+   "beleza"
+  ],
+  "category_id": 41852690,
+  "weight": 0.4,
+  "stock": 3
+ },
+ {
+  "name": "RHODE THE EDITS - KIT 3 PRODUTOS",
+  "brand": "Rhode",
+  "marca_header": "RHODE",
+  "secao": "O QUE VEM NO KIT",
+  "color": "combo",
+  "price_brl": 872.5,
+  "combo_mode": true,
+  "variant_attr": "Combo",
+  "combos": [
+   {
+    "nome": "Teacup: Blush Teacup · Lip Shape Push · Lip Tint Ribbon",
+    "tons": [
+     "Blush Teacup",
+     "Lip Shape Push",
+     "Lip Tint Ribbon"
+    ]
+   },
+   {
+    "nome": "Candy Apple: Blush Candy Apple · Lip Shape Flex · Lip Tint Raspberry Jelly",
+    "tons": [
+     "Blush Candy Apple",
+     "Lip Shape Flex",
+     "Lip Tint Raspberry Jelly"
+    ]
+   },
+   {
+    "nome": "Nude: Blush Tan Line · Lip Shape Lean · Lip Tint Toast",
+    "tons": [
+     "Blush Tan Line",
+     "Lip Shape Lean",
+     "Lip Tint Toast"
+    ]
+   },
+   {
+    "nome": "Sunset: Blush Sun Soak · Lip Shape Spin · Lip Tint Espresso",
+    "tons": [
+     "Blush Sun Soak",
+     "Lip Shape Spin",
+     "Lip Tint Espresso"
+    ]
+   },
+   {
+    "nome": "Pink: Blush Piggy · Lip Shape Squeeze · Lip Tint Sweet Pea",
+    "tons": [
+     "Blush Piggy",
+     "Lip Shape Squeeze",
+     "Lip Tint Sweet Pea"
+    ]
+   }
+  ],
+  "gallery": [
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/main-edit1-tanline-SQ.png",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/teacup-edit-mobile.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/candyapple-edits-hero1-mobile.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/edit-hero1-mobile.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/edit1-hero2-mobile.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/edit3-hero2-mobile.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/edit2-hero2-mobile.jpg"
+  ],
+  "imagens_por_url": true,
+  "descricao": "Um edit completo de rosto e labios com beneficios de skincare: Pocket Blush para um rubor acetinado, Peptide Lip Shape para contornar e dar volume, e Peptide Lip Tint para um brilho nutritivo com cor. Tres produtos tamanho real nos tons que voce escolher.",
+  "caimento_material": [
+   "Kit = 3 produtos tamanho real (Blush + Lip Shape + Lip Tint)",
+   "Rubor acetinado + contorno + brilho com cor",
+   "Beneficios de skincare em cada item",
+   "Produto 100% original Rhode (Hailey Bieber)"
+  ],
+  "seo_title": "Rhode The Edits - Kit Blush + Lip Shape + Lip Tint",
+  "seo_description": "Kit Rhode com Pocket Blush, Peptide Lip Shape e Lip Tint nos tons que voce escolher. Original, importado, em ate 12x na Stivali.",
+  "tags": [
+   "rhode",
+   "hailey bieber",
+   "combo",
+   "kit",
+   "beleza"
+  ],
+  "category_id": 41852690,
+  "weight": 0.4,
+  "stock": 3
+ },
+ {
+  "name": "RHODE FULL RHODE KIT",
+  "brand": "Rhode",
+  "marca_header": "RHODE",
+  "secao": "O QUE VEM NO KIT",
+  "color": "kit skincare",
+  "price_brl": 1314.5,
+  "sizes": [
+   "Único"
+  ],
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/rhodekitmainimage_1.png",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/rhode-kit-hero-size-m-1_1.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/Hero-3-mobile_49a1e90a-5f83-4f16-b480-8177a4e9d26b.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/rhode-kit-hero-size-m_1.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/rhodekit-hero-mobile.jpg"
+  ],
+  "imagens_por_url": true,
+  "descricao": "Os classicos da Rhode reunidos na bubble bag oficial. Essenciais de skincare formulados para nutricao maxima da barreira, com toque sedoso e uso versatil: de manha e a noite, sozinhos ou com outros produtos, misturados a maquiagem ou na viagem.",
+  "caimento_material": [
+   "Kit de skincare essencial da Rhode",
+   "Vem na bubble bag oficial",
+   "Nutricao da barreira - uso manha e noite",
+   "Produto 100% original Rhode (Hailey Bieber)"
+  ],
+  "seo_title": "Rhode Full Rhode Kit - Skincare na Bubble Bag",
+  "seo_description": "Kit completo de skincare da Rhode na bubble bag oficial. Original, importado, em ate 12x na Stivali.",
+  "tags": [
+   "rhode",
+   "hailey bieber",
+   "combo",
+   "kit",
+   "beleza"
+  ],
+  "category_id": 41852690,
+  "weight": 0.6,
+  "stock": 3
+ },
+ {
+  "name": "RHODE POCKET DUO - BRONZE + BLUSH",
+  "brand": "Rhode",
+  "marca_header": "RHODE",
+  "secao": "O QUE VEM NO KIT",
+  "color": "combo",
+  "price_brl": 736.0,
+  "combo_mode": true,
+  "variant_attr": "Combo",
+  "combos": [
+   {
+    "nome": "Plunge + Teacup: Bronze Plunge · Blush Teacup",
+    "tons": [
+     "Bronze Plunge",
+     "Blush Teacup"
+    ]
+   },
+   {
+    "nome": "Drench + Candy Apple: Bronze Drench · Blush Candy Apple",
+    "tons": [
+     "Bronze Drench",
+     "Blush Candy Apple"
+    ]
+   },
+   {
+    "nome": "Bake + Tan Line: Bronze Bake · Blush Tan Line",
+    "tons": [
+     "Bronze Bake",
+     "Blush Tan Line"
+    ]
+   },
+   {
+    "nome": "Sunbed + Sun Soak: Bronze Sunbed · Blush Sun Soak",
+    "tons": [
+     "Bronze Sunbed",
+     "Blush Sun Soak"
+    ]
+   },
+   {
+    "nome": "Pebble + Piggy: Bronze Pebble · Blush Piggy",
+    "tons": [
+     "Bronze Pebble",
+     "Blush Piggy"
+    ]
+   }
+  ],
+  "gallery": [
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/pocket-duo-menu.png",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/pocket-duo-hero3-mobile_f7df1237-3a74-460d-a8bf-4c16a4507e8b.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/pocket-duo-hero3-mobile_0df42c30-0485-4475-947c-aaa38d99a340.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/plunge-hero1-mobile_ddca1a96-fe16-4c84-bd4e-a0ee308bd6c5.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/pocket-duo-hero1-mobile.jpg"
+  ],
+  "imagens_por_url": true,
+  "descricao": "Escolha o seu duo de bronzer e blush com beneficios de skincare. Pocket Bronze traz calor onde o sol naturalmente bate, com cor hidratante e buildable. Pocket Blush acorda as bochechas com um rubor acetinado e difuso. Dois produtos tamanho real nos tons que voce escolher.",
+  "caimento_material": [
+   "Kit = Pocket Bronze + Pocket Blush (tamanho real)",
+   "Cor hidratante e buildable que dura o dia todo",
+   "Beneficios de skincare",
+   "Produto 100% original Rhode (Hailey Bieber)"
+  ],
+  "seo_title": "Rhode Pocket Duo - Bronze + Blush nos tons a escolher",
+  "seo_description": "Duo Rhode de Pocket Bronze e Pocket Blush nos tons que voce escolher. Original, importado, em ate 12x na Stivali.",
+  "tags": [
+   "rhode",
+   "hailey bieber",
+   "combo",
+   "kit",
+   "beleza"
+  ],
+  "category_id": 41852690,
+  "weight": 0.4,
+  "stock": 3
+ },
+ {
+  "name": "RHODE POCKET BLUSH TRIO",
+  "brand": "Rhode",
+  "marca_header": "RHODE",
+  "secao": "O QUE VEM NO KIT",
+  "color": "combo",
+  "price_brl": 924.5,
+  "combo_mode": true,
+  "variant_attr": "Combo",
+  "combos": [
+   {
+    "nome": "Rosados: Teacup · Candy Apple · Piggy",
+    "tons": [
+     "Teacup",
+     "Candy Apple",
+     "Piggy"
+    ]
+   },
+   {
+    "nome": "Nudes: Tan Line · Toasted Teddy · Freckle",
+    "tons": [
+     "Tan Line",
+     "Toasted Teddy",
+     "Freckle"
+    ]
+   },
+   {
+    "nome": "Vibrantes: Sun Soak · Spicy Marg · Juice Box",
+    "tons": [
+     "Sun Soak",
+     "Spicy Marg",
+     "Juice Box"
+    ]
+   },
+   {
+    "nome": "Suaves: Sprinkle · Sleepy Girl · Date Cake",
+    "tons": [
+     "Sprinkle",
+     "Sleepy Girl",
+     "Date Cake"
+    ]
+   },
+   {
+    "nome": "Favoritos: Teacup · Sun Soak · Plum",
+    "tons": [
+     "Teacup",
+     "Sun Soak",
+     "Plum"
+    ]
+   }
+  ],
+  "gallery": [
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/mainimage-SQ-blushtrio.png",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/blush-set-Hero_Mobile_1_6f1d056b-6bee-42de-809b-e08518f94ee4.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/blush-trio-piggy-Hero_Mobile_1.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/blush-trio-Hero_Mobile_280ce36e-cd18-440b-9604-a0bc6c3663c7.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/blush-collection-hero-mobile.jpg"
+  ],
+  "imagens_por_url": true,
+  "descricao": "Monte sua colecao de Pocket Blush em tres tons a sua escolha. O blush em creme da Rhode acorda bochechas e labios com um rubor acetinado e difuso que derrete na pele e dura o dia todo, com acabamento glowy sem sensacao oleosa. 5,3g / 0,18 oz cada.",
+  "caimento_material": [
+   "Kit = 3 Pocket Blush (tamanho real, 5,3g cada)",
+   "Blush em creme com acabamento glowy",
+   "Hidrata e deixa as bochechas macias",
+   "Produto 100% original Rhode (Hailey Bieber)"
+  ],
+  "seo_title": "Rhode Pocket Blush Trio - 3 tons a escolher",
+  "seo_description": "Trio de Pocket Blush em creme da Rhode nos 3 tons que voce escolher. Original, importado, em ate 12x na Stivali.",
+  "tags": [
+   "rhode",
+   "hailey bieber",
+   "combo",
+   "kit",
+   "beleza"
+  ],
+  "category_id": 41852690,
+  "weight": 0.4,
+  "stock": 3
+ },
+ {
+  "name": "RHODE SPOTWEAR TRIO",
+  "brand": "Rhode",
+  "marca_header": "RHODE",
+  "secao": "O QUE VEM NO KIT",
+  "color": "combo",
+  "price_brl": 710.0,
+  "combo_mode": true,
+  "variant_attr": "Combo",
+  "combos": [
+   {
+    "nome": "Mix 1: Strawberry · Daisy · Bubble",
+    "tons": [
+     "Strawberry",
+     "Daisy",
+     "Bubble"
+    ]
+   },
+   {
+    "nome": "Mix 2: Shroom · Jelly Bean · Curve",
+    "tons": [
+     "Shroom",
+     "Jelly Bean",
+     "Curve"
+    ]
+   },
+   {
+    "nome": "Mix 3: Strawberry · Jelly Bean · Daisy",
+    "tons": [
+     "Strawberry",
+     "Jelly Bean",
+     "Daisy"
+    ]
+   },
+   {
+    "nome": "Mix 4: Bubble · Curve · Shroom",
+    "tons": [
+     "Bubble",
+     "Curve",
+     "Shroom"
+    ]
+   }
+  ],
+  "gallery": [
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/spotwear-trio-main-png-2000x2000.png",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/spotwear-trio-hero1-mobile.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/spotwear-hero1-mobile-1.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/spotwear-set-hero4-mobile.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/spotwear-set-hero2-mobile.jpg"
+  ],
+  "imagens_por_url": true,
+  "descricao": "Monte sua colecao de Spotwear em tres estilos a sua escolha. Os adesivos 100% hidrocoloide da Rhode sao clinicamente comprovados para minimizar a aparencia das espinhas, criando uma bolha protetora que absorve o excesso de oleo e protege contra agressores. 36 adesivos por cartela, 108 no total.",
+  "caimento_material": [
+   "Kit = 3 cartelas de Spotwear (108 adesivos)",
+   "Adesivos 100% hidrocoloide",
+   "Minimiza a aparencia das espinhas",
+   "Produto 100% original Rhode (Hailey Bieber)"
+  ],
+  "seo_title": "Rhode Spotwear Trio - 3 estilos a escolher",
+  "seo_description": "Trio de adesivos Spotwear hidrocoloide da Rhode nos 3 estilos que voce escolher. Original, importado, em ate 12x na Stivali.",
+  "tags": [
+   "rhode",
+   "hailey bieber",
+   "combo",
+   "kit",
+   "beleza"
+  ],
+  "category_id": 41852690,
+  "weight": 0.4,
+  "stock": 3
+ },
+ {
+  "name": "RHODE STARTER TRIO",
+  "brand": "Rhode",
+  "marca_header": "RHODE",
+  "secao": "O QUE VEM NO KIT",
+  "color": "3 minis",
+  "price_brl": 534.5,
+  "sizes": [
+   "Único"
+  ],
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/starter-trio-png-2000x2000.png",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/starter-trio-hero1-mobile.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/starter-trio-hero2-mobile.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/starter-trio-hero3-mobile_7af3cbbd-344b-48fb-9ad1-35b767f9ea3c.jpg"
+  ],
+  "imagens_por_url": true,
+  "descricao": "Bem-vinda ao mundo da Rhode. Experimente a rotina com tres passos essenciais de skincare para usar de manha e a noite. Amigavel para todos os tipos de pele e formulado com ingredientes eficazes para o glaze assinatura da Rhode e uma barreira nutrida.",
+  "caimento_material": [
+   "Kit = 3 minis: Pineapple Refresh, Glazing Milk e Barrier Butter (15 mL cada)",
+   "Rotina completa de skincare para iniciar",
+   "Para todos os tipos de pele",
+   "Produto 100% original Rhode (Hailey Bieber)"
+  ],
+  "seo_title": "Rhode Starter Trio - 3 minis de skincare",
+  "seo_description": "Trio inicial de skincare da Rhode: Pineapple Refresh, Glazing Milk e Barrier Butter. Original, importado, em ate 12x na Stivali.",
+  "tags": [
+   "rhode",
+   "hailey bieber",
+   "combo",
+   "kit",
+   "beleza"
+  ],
+  "category_id": 41852690,
+  "weight": 0.6,
+  "stock": 3
+ },
+ {
+  "name": "RHODE PEPTIDE LIP COMBOS",
+  "brand": "Rhode",
+  "marca_header": "RHODE",
+  "secao": "O QUE VEM NO KIT",
+  "color": "combo",
+  "price_brl": 684.0,
+  "combo_mode": true,
+  "variant_attr": "Combo",
+  "combos": [
+   {
+    "nome": "Ribbon: Lip Shape Push · Lip Tint Ribbon",
+    "tons": [
+     "Lip Shape Push",
+     "Lip Tint Ribbon"
+    ]
+   },
+   {
+    "nome": "Raspberry: Lip Shape Flex · Lip Tint Raspberry Jelly",
+    "tons": [
+     "Lip Shape Flex",
+     "Lip Tint Raspberry Jelly"
+    ]
+   },
+   {
+    "nome": "Toast: Lip Shape Lean · Lip Tint Toast",
+    "tons": [
+     "Lip Shape Lean",
+     "Lip Tint Toast"
+    ]
+   },
+   {
+    "nome": "Espresso: Lip Shape Spin · Lip Tint Espresso",
+    "tons": [
+     "Lip Shape Spin",
+     "Lip Tint Espresso"
+    ]
+   },
+   {
+    "nome": "Sweet Pea: Lip Shape Squeeze · Lip Tint Sweet Pea",
+    "tons": [
+     "Lip Shape Squeeze",
+     "Lip Tint Sweet Pea"
+    ]
+   }
+  ],
+  "gallery": [
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/lip-duo-main-ribbon.png",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/lip-duo-hero-m-1.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/lip-duo-hero-m.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/lip-duo-hero-m-2.jpg"
+  ],
+  "imagens_por_url": true,
+  "descricao": "Monte seu combo de labios para um look diario e sem esforco. Peptide Lip Shape combina cor soft-focus e skincare de alta performance para criar efeito contornado e realcar o volume. Peptide Lip Tint derrete nos labios com cor e brilho rico, deixando-os hidratados e macios. Dois produtos tamanho real nos tons a escolher.",
+  "caimento_material": [
+   "Kit = Peptide Lip Shape + Peptide Lip Tint (tamanho real)",
+   "Contorno + brilho com cor",
+   "Hidrata e realca o volume dos labios",
+   "Produto 100% original Rhode (Hailey Bieber)"
+  ],
+  "seo_title": "Rhode Peptide Lip Combos - Lip Shape + Lip Tint",
+  "seo_description": "Combo Rhode de Peptide Lip Shape e Lip Tint nos tons que voce escolher. Original, importado, em ate 12x na Stivali.",
+  "tags": [
+   "rhode",
+   "hailey bieber",
+   "combo",
+   "kit",
+   "beleza"
+  ],
+  "category_id": 41852690,
+  "weight": 0.4,
+  "stock": 3
+ },
+ {
+  "name": "RHODE SUN-KISSED SET",
+  "brand": "Rhode",
+  "marca_header": "RHODE",
+  "secao": "O QUE VEM NO KIT",
+  "color": "combo",
+  "price_brl": 755.5,
+  "combo_mode": true,
+  "variant_attr": "Combo",
+  "combos": [
+   {
+    "nome": "Tom 01: Highlight Milk 01 · Bronze Plunge",
+    "tons": [
+     "Highlight Milk 01",
+     "Bronze Plunge"
+    ]
+   },
+   {
+    "nome": "Tom 02: Highlight Milk 02 · Bronze Drench",
+    "tons": [
+     "Highlight Milk 02",
+     "Bronze Drench"
+    ]
+   },
+   {
+    "nome": "Tom 03: Highlight Milk 03 · Bronze Bake",
+    "tons": [
+     "Highlight Milk 03",
+     "Bronze Bake"
+    ]
+   },
+   {
+    "nome": "Tom 04: Highlight Milk 04 · Bronze Sunbed",
+    "tons": [
+     "Highlight Milk 04",
+     "Bronze Sunbed"
+    ]
+   }
+  ],
+  "gallery": [
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/sun-kissed-set-main.png",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/sun-kissed-set-hero3-mobile.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/sun-kissed-set-hero3-mobile_bc2c2827-9432-427b-9e8a-60663ca4a78b.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/sun-kissed-set-hero2-mobile.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/sun-kissed-set-hero1-mobile.jpg"
+  ],
+  "imagens_por_url": true,
+  "descricao": "Escolha seu combo de iluminador e bronzer para um look radiante e sun-kissed. Highlight Milk e um luminizador hibrido que realca a pele e a maquiagem com brilho naturalmente luminoso. Pocket Bronze entrega cor hidratante e buildable que dura o dia todo. Dois produtos tamanho real nos tons a escolher.",
+  "caimento_material": [
+   "Kit = Highlight Milk + Pocket Bronze (tamanho real)",
+   "Brilho luminoso + calor sun-kissed",
+   "Cor hidratante e buildable",
+   "Produto 100% original Rhode (Hailey Bieber)"
+  ],
+  "seo_title": "Rhode Sun-Kissed Set - Highlight Milk + Bronze",
+  "seo_description": "Set Rhode de Highlight Milk e Pocket Bronze nos tons que voce escolher. Original, importado, em ate 12x na Stivali.",
+  "tags": [
+   "rhode",
+   "hailey bieber",
+   "combo",
+   "kit",
+   "beleza"
+  ],
+  "category_id": 41852690,
+  "weight": 0.4,
+  "stock": 3
+ },
+ {
+  "name": "RHODE PEPTIDE LIP TREATMENT SET",
+  "brand": "Rhode",
+  "marca_header": "RHODE",
+  "secao": "O QUE VEM NO KIT",
+  "color": "combo",
+  "price_brl": 788.0,
+  "combo_mode": true,
+  "variant_attr": "Combo",
+  "combos": [
+   {
+    "nome": "Doces: Strawberry Glaze · Rhode Vanilla · Watermelon Slice",
+    "tons": [
+     "Strawberry Glaze",
+     "Rhode Vanilla",
+     "Watermelon Slice"
+    ]
+   },
+   {
+    "nome": "Gourmet: Salted Caramel · Rhode Vanilla · Strawberry Glaze",
+    "tons": [
+     "Salted Caramel",
+     "Rhode Vanilla",
+     "Strawberry Glaze"
+    ]
+   },
+   {
+    "nome": "Frutados: Watermelon Slice · Strawberry Glaze · Salted Caramel",
+    "tons": [
+     "Watermelon Slice",
+     "Strawberry Glaze",
+     "Salted Caramel"
+    ]
+   },
+   {
+    "nome": "Vanilla Lovers: Rhode Vanilla · Salted Caramel · Watermelon Slice",
+    "tons": [
+     "Rhode Vanilla",
+     "Salted Caramel",
+     "Watermelon Slice"
+    ]
+   }
+  ],
+  "gallery": [
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/trio-plt-main.png",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/strawberry-glaze-hero1-mobile-1.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/strawberry-glaze-hero2-mobile_835b10c7-da00-4baa-bab2-83807545b238.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/strawberry-glaze-hero3-mobile-1.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/trio-salty-jelly-strawb-hero3-mobile.jpg"
+  ],
+  "imagens_por_url": true,
+  "descricao": "Monte sua colecao de Peptide Lip Treatment em tres aromas a sua escolha. A formula nutritiva hidrata e repoe os labios com acabamento glossy de alto brilho, na formula aprimorada - mesmo gloss nutritivo de sempre, com textura suave e duradoura. 10 ml / 0,3 fl oz cada.",
+  "caimento_material": [
+   "Kit = 3 Peptide Lip Treatment (tamanho real, 10 ml cada)",
+   "Gloss nutritivo de alto brilho",
+   "Formula aprimorada, textura duradoura",
+   "Produto 100% original Rhode (Hailey Bieber)"
+  ],
+  "seo_title": "Rhode Peptide Lip Treatment Set - 3 aromas a escolher",
+  "seo_description": "Set Rhode com 3 Peptide Lip Treatment nos aromas que voce escolher. Original, importado, em ate 12x na Stivali.",
+  "tags": [
+   "rhode",
+   "hailey bieber",
+   "combo",
+   "kit",
+   "beleza"
+  ],
+  "category_id": 41852690,
+  "weight": 0.4,
+  "stock": 3
+ },
+ {
+  "name": "RHODE SOFT GLAM SET",
+  "brand": "Rhode",
+  "marca_header": "RHODE",
+  "secao": "O QUE VEM NO KIT",
+  "color": "combo",
+  "price_brl": 905.0,
+  "combo_mode": true,
+  "variant_attr": "Combo",
+  "combos": [
+   {
+    "nome": "Tom 01: Highlight Milk 01 · Bronze Plunge · Little Glazing Mist",
+    "tons": [
+     "Highlight Milk 01",
+     "Bronze Plunge",
+     "Little Glazing Mist"
+    ]
+   },
+   {
+    "nome": "Tom 02: Highlight Milk 02 · Bronze Drench · Little Glazing Mist",
+    "tons": [
+     "Highlight Milk 02",
+     "Bronze Drench",
+     "Little Glazing Mist"
+    ]
+   },
+   {
+    "nome": "Tom 03: Highlight Milk 03 · Bronze Bake · Little Glazing Mist",
+    "tons": [
+     "Highlight Milk 03",
+     "Bronze Bake",
+     "Little Glazing Mist"
+    ]
+   },
+   {
+    "nome": "Tom 04: Highlight Milk 04 · Bronze Sunbed · Little Glazing Mist",
+    "tons": [
+     "Highlight Milk 04",
+     "Bronze Sunbed",
+     "Little Glazing Mist"
+    ]
+   }
+  ],
+  "gallery": [
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/soft-glam-set-main.png",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/soft-glam-set-hero2-mobile.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/soft-glam-set-hero3-mobile.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/soft-glam-set-hero1-mobile.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/soft-glam-set-hero4-mobile.jpg"
+  ],
+  "imagens_por_url": true,
+  "descricao": "Tres essenciais hidratantes para um glam suave e sem esforco: Highlight Milk para realcar pele e maquiagem com brilho perolado, Pocket Bronze para o calor sun-kissed, e Little Glazing Mist para hidratar e refrescar o look. Highlight e Bronze nos tons a escolher; Mist incluso.",
+  "caimento_material": [
+   "Kit = Highlight Milk + Pocket Bronze + Little Glazing Mist (30 mL)",
+   "Brilho perolado + calor + hidratacao",
+   "Highlight e Bronze nos tons a escolher",
+   "Produto 100% original Rhode (Hailey Bieber)"
+  ],
+  "seo_title": "Rhode Soft Glam Set - Highlight + Bronze + Mist",
+  "seo_description": "Set Rhode de Highlight Milk, Pocket Bronze e Little Glazing Mist. Tons a escolher. Original, importado, ate 12x na Stivali.",
+  "tags": [
+   "rhode",
+   "hailey bieber",
+   "combo",
+   "kit",
+   "beleza"
+  ],
+  "category_id": 41852690,
+  "weight": 0.4,
+  "stock": 3
+ },
+ {
+  "name": "RHODE POCKET BLUSH SET - KIT 6 TONS",
+  "brand": "Rhode",
+  "marca_header": "RHODE",
+  "secao": "O QUE VEM NO KIT",
+  "color": "combo",
+  "price_brl": 1490.0,
+  "combo_mode": true,
+  "variant_attr": "Combo",
+  "combos": [
+   {
+    "nome": "Coleção Rosa: Teacup · Candy Apple · Piggy · Sun Soak · Plum · Juice Box",
+    "tons": [
+     "Teacup",
+     "Candy Apple",
+     "Piggy",
+     "Sun Soak",
+     "Plum",
+     "Juice Box"
+    ]
+   },
+   {
+    "nome": "Coleção Nude: Tan Line · Toasted Teddy · Freckle · Date Cake · Sleepy Girl · Sprinkle",
+    "tons": [
+     "Tan Line",
+     "Toasted Teddy",
+     "Freckle",
+     "Date Cake",
+     "Sleepy Girl",
+     "Sprinkle"
+    ]
+   },
+   {
+    "nome": "Coleção Completa: Teacup · Candy Apple · Tan Line · Sun Soak · Piggy · Spicy Marg",
+    "tons": [
+     "Teacup",
+     "Candy Apple",
+     "Tan Line",
+     "Sun Soak",
+     "Piggy",
+     "Spicy Marg"
+    ]
+   },
+   {
+    "nome": "Best Sellers: Teacup · Candy Apple · Sun Soak · Piggy · Tan Line · Toasted Teddy",
+    "tons": [
+     "Teacup",
+     "Candy Apple",
+     "Sun Soak",
+     "Piggy",
+     "Tan Line",
+     "Toasted Teddy"
+    ]
+   }
+  ],
+  "gallery": [
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/main_image_-_SQ_-_blush_set_small_16964444-342e-4436-ae5a-7f8990284bd6.png",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/Blush-Set-Hero-1-mobile_5126878a-1704-4fbb-8983-efe956c0eedd.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/Piggy-Hero-1_Mobile.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/DateCakeDuo-Hero_Mobile.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/blush-collection-hero-mobile.jpg"
+  ],
+  "imagens_por_url": true,
+  "descricao": "Monte sua colecao de Pocket Blush em seis tons a sua escolha. O blush em creme da Rhode acorda bochechas e labios com um rubor acetinado e difuso que derrete na pele e dura o dia todo, com acabamento glowy sem sensacao oleosa. 5,3g / 0,18 oz cada.",
+  "caimento_material": [
+   "Kit = 6 Pocket Blush (tamanho real, 5,3g cada)",
+   "Blush em creme com acabamento glowy",
+   "Hidrata e deixa as bochechas macias",
+   "Produto 100% original Rhode (Hailey Bieber)"
+  ],
+  "seo_title": "Rhode Pocket Blush Set - Kit 6 tons a escolher",
+  "seo_description": "Kit Rhode com 6 Pocket Blush em creme nos tons que voce escolher. Original, importado, em ate 12x na Stivali.",
+  "tags": [
+   "rhode",
+   "hailey bieber",
+   "combo",
+   "kit",
+   "beleza"
+  ],
+  "category_id": 41852690,
+  "weight": 0.6,
+  "stock": 3
+ },
+ {
+  "name": "RHODE THE DUOS - BLUSH + LIP TINT",
+  "brand": "Rhode",
+  "marca_header": "RHODE",
+  "secao": "O QUE VEM NO KIT",
+  "color": "combo",
+  "price_brl": 690.5,
+  "combo_mode": true,
+  "variant_attr": "Combo",
+  "combos": [
+   {
+    "nome": "Teacup + Ribbon: Blush Teacup · Lip Tint Ribbon",
+    "tons": [
+     "Blush Teacup",
+     "Lip Tint Ribbon"
+    ]
+   },
+   {
+    "nome": "Candy Apple + Raspberry: Blush Candy Apple · Lip Tint Raspberry Jelly",
+    "tons": [
+     "Blush Candy Apple",
+     "Lip Tint Raspberry Jelly"
+    ]
+   },
+   {
+    "nome": "Tan Line + Toast: Blush Tan Line · Lip Tint Toast",
+    "tons": [
+     "Blush Tan Line",
+     "Lip Tint Toast"
+    ]
+   },
+   {
+    "nome": "Sun Soak + Espresso: Blush Sun Soak · Lip Tint Espresso",
+    "tons": [
+     "Blush Sun Soak",
+     "Lip Tint Espresso"
+    ]
+   },
+   {
+    "nome": "Piggy + Sweet Pea: Blush Piggy · Lip Tint Sweet Pea",
+    "tons": [
+     "Blush Piggy",
+     "Lip Tint Sweet Pea"
+    ]
+   }
+  ],
+  "gallery": [
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/main-duo-teacup-pretzel-SQ.png",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/duos-hero3-mobile.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/duos-hero5-mobile.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/duos-hero1-mobile.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/duos-hero6-mobile.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/duos-hero7-mobile.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/duos-hero4-mobile.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/duos-hero2-mobile.jpg"
+  ],
+  "imagens_por_url": true,
+  "descricao": "Escolha seu duo de Pocket Blush e Peptide Lip Tint para um look diario e sem esforco. Pocket Blush acorda bochechas e labios com rubor acetinado; Peptide Lip Tint derrete nos labios com cor e brilho rico, deixando-os hidratados e macios. Dois produtos tamanho real nos tons a escolher.",
+  "caimento_material": [
+   "Kit = Pocket Blush + Peptide Lip Tint (tamanho real)",
+   "Rubor acetinado + brilho com cor",
+   "Beneficios de skincare",
+   "Produto 100% original Rhode (Hailey Bieber)"
+  ],
+  "seo_title": "Rhode The Duos - Blush + Lip Tint nos tons a escolher",
+  "seo_description": "Duo Rhode de Pocket Blush e Peptide Lip Tint nos tons que voce escolher. Original, importado, em ate 12x na Stivali.",
+  "tags": [
+   "rhode",
+   "hailey bieber",
+   "combo",
+   "kit",
+   "beleza"
+  ],
+  "category_id": 41852690,
+  "weight": 0.4,
+  "stock": 3
+ },
+ {
+  "name": "RHODE PEPTIDE LIP SHAPE SET - KIT 4 TONS",
+  "brand": "Rhode",
+  "marca_header": "RHODE",
+  "secao": "O QUE VEM NO KIT",
+  "color": "combo",
+  "price_brl": 1113.0,
+  "combo_mode": true,
+  "variant_attr": "Combo",
+  "combos": [
+   {
+    "nome": "Naturais: Push · Lean · Balance · Move",
+    "tons": [
+     "Push",
+     "Lean",
+     "Balance",
+     "Move"
+    ]
+   },
+   {
+    "nome": "Marcados: Flex · Spin · Twist · Press",
+    "tons": [
+     "Flex",
+     "Spin",
+     "Twist",
+     "Press"
+    ]
+   },
+   {
+    "nome": "Favoritos: Push · Flex · Lean · Spin",
+    "tons": [
+     "Push",
+     "Flex",
+     "Lean",
+     "Spin"
+    ]
+   },
+   {
+    "nome": "Completo: Jump · Squeeze · Push · Move",
+    "tons": [
+     "Jump",
+     "Squeeze",
+     "Push",
+     "Move"
+    ]
+   }
+  ],
+  "gallery": [
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/SET-pls-main-png-sq.png",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/set-pls-hero-m_2x_09ad6ac1-b22b-428b-a892-b1278d92a709.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/set-pls-hero2-m.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/set-pls-hero-m_3cc6e29d-24e7-4793-8719-4b04e650c188.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/set-pls-hero4-m.jpg"
+  ],
+  "imagens_por_url": true,
+  "descricao": "Monte sua colecao de Peptide Lip Shape em quatro tons a sua escolha. O lip shaper combina cor soft-focus e skincare de alta performance para dar dimensao aos labios. Mais cremoso e sem esforco que um lapis, desliza criando efeito contornado e entrega ingredientes que realcam o volume. 0,75g cada.",
+  "caimento_material": [
+   "Kit = 4 Peptide Lip Shape (tamanho real, 0,75g cada)",
+   "Contorno cremoso soft-focus",
+   "Realca o volume dos labios",
+   "Produto 100% original Rhode (Hailey Bieber)"
+  ],
+  "seo_title": "Rhode Peptide Lip Shape Set - Kit 4 tons a escolher",
+  "seo_description": "Kit Rhode com 4 Peptide Lip Shape nos tons que voce escolher. Original, importado, em ate 12x na Stivali.",
+  "tags": [
+   "rhode",
+   "hailey bieber",
+   "combo",
+   "kit",
+   "beleza"
+  ],
+  "category_id": 41852690,
+  "weight": 0.4,
+  "stock": 3
+ },
+ {
+  "name": "RHODE REFRESH SET",
+  "brand": "Rhode",
+  "marca_header": "RHODE",
+  "secao": "O QUE VEM NO KIT",
+  "color": "combo",
+  "price_brl": 859.5,
+  "combo_mode": true,
+  "variant_attr": "Combo",
+  "combos": [
+   {
+    "nome": "R Icon + Cherry Vanilla Cola: Eye Prep R Icon · Lip Boost Cherry Vanilla Cola · Little Glazing Mist",
+    "tons": [
+     "Eye Prep R Icon",
+     "Lip Boost Cherry Vanilla Cola",
+     "Little Glazing Mist"
+    ]
+   },
+   {
+    "nome": "Rhode Logo + Cherry Vanilla Cola: Eye Prep Rhode Logo · Lip Boost Cherry Vanilla Cola · Little Glazing Mist",
+    "tons": [
+     "Eye Prep Rhode Logo",
+     "Lip Boost Cherry Vanilla Cola",
+     "Little Glazing Mist"
+    ]
+   },
+   {
+    "nome": "R Icon + Sugarmint: Eye Prep R Icon · Lip Boost Sugarmint · Little Glazing Mist",
+    "tons": [
+     "Eye Prep R Icon",
+     "Lip Boost Sugarmint",
+     "Little Glazing Mist"
+    ]
+   },
+   {
+    "nome": "Rhode Logo + Sugarmint: Eye Prep Rhode Logo · Lip Boost Sugarmint · Little Glazing Mist",
+    "tons": [
+     "Eye Prep Rhode Logo",
+     "Lip Boost Sugarmint",
+     "Little Glazing Mist"
+    ]
+   }
+  ],
+  "gallery": [
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/refresh-set-main.png",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/refresh-set-hero1-mobile.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/refresh-set-hero2-mobile.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/refresh-set-hero3-mobile.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/refresh-set-hero4-mobile.jpg"
+  ],
+  "imagens_por_url": true,
+  "descricao": "Tres essenciais para um refresh rapido entre compromissos: Peptide Eye Prep para desinchar e iluminar a area dos olhos, Peptide Lip Boost para preencher e hidratar os labios, e Little Glazing Mist para borrifar a qualquer hora. Escolha o estilo do Eye Prep e o aroma do Lip Boost; Mist incluso.",
+  "caimento_material": [
+   "Kit = Peptide Eye Prep + Peptide Lip Boost + Little Glazing Mist",
+   "Desincha os olhos + preenche os labios + hidrata",
+   "Estilo e aroma a escolher",
+   "Produto 100% original Rhode (Hailey Bieber)"
+  ],
+  "seo_title": "Rhode Refresh Set - Eye Prep + Lip Boost + Mist",
+  "seo_description": "Set Rhode de Peptide Eye Prep, Lip Boost e Little Glazing Mist. Estilo e aroma a escolher. Original, importado, ate 12x.",
+  "tags": [
+   "rhode",
+   "hailey bieber",
+   "combo",
+   "kit",
+   "beleza"
+  ],
+  "category_id": 41852690,
+  "weight": 0.4,
+  "stock": 3
+ },
+ {
+  "name": "RHODE PEPTIDE EYE PREP SET",
+  "brand": "Rhode",
+  "marca_header": "RHODE",
+  "secao": "O QUE VEM NO KIT",
+  "color": "2 estilos",
+  "price_brl": 723.0,
+  "sizes": [
+   "Único"
+  ],
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/eyeprep-r-icon-main-png-2000x2000-1.png",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/eye-prep-set-hero1-mobile.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/eye-prep-set-hero2-mobile.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/eye-prep-r-hero1-mobile_4fcc0fdb-101c-4017-b67b-3e53f6db7d95.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/eye-prep-set-hero4-mobile.jpg"
+  ],
+  "imagens_por_url": true,
+  "descricao": "Os dois estilos de Peptide Eye Prep juntos em um set. Os patches de hidrogel gelado desincham e iluminam a area dos olhos enquanto ajudam a reduzir a aparencia de linhas finas e olheiras. Use na rotina, para preparar a maquiagem ou leve para qualquer lugar.",
+  "caimento_material": [
+   "Kit = 2 estilos de Peptide Eye Prep: rhode logo (6 pares) + r icon (6 pares)",
+   "Patches de hidrogel gelado",
+   "Desincham e iluminam a area dos olhos",
+   "Produto 100% original Rhode (Hailey Bieber)"
+  ],
+  "seo_title": "Rhode Peptide Eye Prep Set - 2 estilos",
+  "seo_description": "Set Rhode com os 2 estilos de Peptide Eye Prep (rhode logo + r icon). Original, importado, em ate 12x na Stivali.",
+  "tags": [
+   "rhode",
+   "hailey bieber",
+   "combo",
+   "kit",
+   "beleza"
+  ],
+  "category_id": 41852690,
+  "weight": 0.6,
+  "stock": 3
+ },
+ {
+  "name": "RHODE BARRIER SET",
+  "brand": "Rhode",
+  "marca_header": "RHODE",
+  "secao": "O QUE VEM NO KIT",
+  "color": "3 produtos",
+  "price_brl": 1067.5,
+  "sizes": [
+   "Único"
+  ],
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/barrier-set-main.png",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/barrier-set-hero-mobile_6c90acda-d1f0-4122-a87f-5a72f30632e7.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/barrier-set-hero-mobile.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/barrier-set-hero-mobile-1.jpg"
+  ],
+  "imagens_por_url": true,
+  "descricao": "Tres formulas essenciais que nutrem a barreira da pele para entregar um resultado glazed e glowy. A colecao trabalha em conjunto para preparar, glaze e confortar a pele, encaixando na rotina de manha e noite - segura para todos os tipos de pele.",
+  "caimento_material": [
+   "Kit = 3 produtos tamanho real: Glazing Milk, Peptide Glazing Fluid e Barrier Restore Cream",
+   "Nutre a barreira - pele glazed e glowy",
+   "Para todos os tipos de pele",
+   "Produto 100% original Rhode (Hailey Bieber)"
+  ],
+  "seo_title": "Rhode Barrier Set - 3 produtos de skincare",
+  "seo_description": "Set Rhode de skincare: Glazing Milk, Peptide Glazing Fluid e Barrier Restore Cream. Original, importado, ate 12x na Stivali.",
+  "tags": [
+   "rhode",
+   "hailey bieber",
+   "combo",
+   "kit",
+   "beleza"
+  ],
+  "category_id": 41852690,
+  "weight": 0.6,
+  "stock": 3
+ },
+ {
+  "name": "RHODE TRAVEL SET",
+  "brand": "Rhode",
+  "marca_header": "RHODE",
+  "secao": "O QUE VEM NO KIT",
+  "color": "6 minis",
+  "price_brl": 1210.5,
+  "sizes": [
+   "Único"
+  ],
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/travel-set-mist-main.png",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/travel-set-hero4-mobile_eb139350-58ca-449e-b824-db838436adbb.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/travel-set-hero-m_ed8508e4-8657-4149-8c2d-0de5200d0c0c.jpg",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/travel-set-hero1-mobile.jpg"
+  ],
+  "imagens_por_url": true,
+  "descricao": "Leve a rotina Rhode para qualquer lugar. O set de seis minis de skincare mantem a pele hidratada e glazed da decolagem ao pouso. Use de manha e a noite, sozinhos ou com outros produtos, e misture com a maquiagem.",
+  "caimento_material": [
+   "Kit = 6 minis: Pineapple Refresh, Glazing Mist, Glazing Milk, Peptide Glazing Fluid, Barrier Restore Cream e Barrier Butter",
+   "Tamanhos de viagem",
+   "Pele hidratada e glazed",
+   "Produto 100% original Rhode (Hailey Bieber)"
+  ],
+  "seo_title": "Rhode Travel Set - 6 minis de skincare",
+  "seo_description": "Set de viagem Rhode com 6 minis de skincare essenciais. Original, importado, em ate 12x na Stivali.",
+  "tags": [
+   "rhode",
+   "hailey bieber",
+   "combo",
+   "kit",
+   "beleza"
+  ],
+  "category_id": 41852690,
+  "weight": 0.6,
+  "stock": 3
+ },
+ {
+  "name": "RHODE BIRTHDAY SET",
+  "brand": "Rhode",
+  "marca_header": "RHODE",
+  "secao": "O QUE VEM NO KIT",
+  "color": "edicao limitada",
+  "price_brl": 788.0,
+  "sizes": [
+   "Único"
+  ],
+  "images": [
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/bday-set-2026-main.png",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/bday-set-2026-hero1-mobile.png",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/bday-set-2026-hero6-mobile.png",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/bday-set-2026-hero2-mobile.png",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/bday-set-2026-hero4-mobile.png",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/bday-set-2026-hero5-mobile.png"
+  ],
+  "imagens_por_url": true,
+  "descricao": "Essenciais de labios e bochechas da capsula de aniversario de 30 anos da Hailey. Set navy de edicao limitada com Pocket Plush nos tons Baldwin e Tucson para um rubor aveludado e matte, e Peptide Lip Boost em Cherry Vanilla Cola, uma mascara labial plumping em tom rosa cereja translucido. Tudo em uma caixa navy especial.",
+  "caimento_material": [
+   "Kit = Pocket Plush Baldwin + Pocket Plush Tucson + Peptide Lip Boost Cherry Vanilla Cola",
+   "Edicao limitada - caixa navy de aniversario",
+   "Rubor aveludado matte + lip boost plumping",
+   "Produto 100% original Rhode (Hailey Bieber)"
+  ],
+  "seo_title": "Rhode Birthday Set - Edicao Limitada Navy",
+  "seo_description": "Set de aniversario Rhode (edicao limitada): Pocket Plush Baldwin e Tucson + Lip Boost Cherry Vanilla Cola. Original, ate 12x.",
+  "tags": [
+   "rhode",
+   "hailey bieber",
+   "combo",
+   "kit",
+   "beleza"
+  ],
+  "category_id": 41852690,
+  "weight": 0.6,
+  "stock": 3
+ },
+ {
+  "name": "RHODE CARRY KIT",
+  "brand": "Rhode",
+  "marca_header": "RHODE",
+  "secao": "O QUE VEM NO KIT",
+  "color": "combo",
+  "price_brl": 996.0,
+  "combo_mode": true,
+  "variant_attr": "Estilo Eye Prep",
+  "combos": [
+   {
+    "nome": "R Icon: Eye Prep R Icon · Lip Boost Cherry Vanilla Cola · Carry Case",
+    "tons": [
+     "Eye Prep R Icon",
+     "Lip Boost Cherry Vanilla Cola",
+     "Carry Case"
+    ]
+   },
+   {
+    "nome": "Rhode Logo: Eye Prep Rhode Logo · Lip Boost Cherry Vanilla Cola · Carry Case",
+    "tons": [
+     "Eye Prep Rhode Logo",
+     "Lip Boost Cherry Vanilla Cola",
+     "Carry Case"
+    ]
+   }
+  ],
+  "gallery": [
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/carry-kit-main_e9ec1174-36ad-4cb0-bf64-2d933137aa3a.png",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/carry-kit-hero2-mobile.png",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/carry-kit-hero3-mobile.png",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/carry-kit-hero4-mobile.png",
+   "https://cdn.shopify.com/s/files/1/0606/5451/8510/files/carry-kit-hero4-desktop_de8c0383-2512-4836-a2ac-334e0fed5a7c.png"
+  ],
+  "imagens_por_url": true,
+  "descricao": "Os favoritos de skincare da Hailey para preparar e preencher em qualquer lugar. Kit de edicao limitada com Peptide Eye Prep para desinchar e iluminar os olhos e Peptide Lip Boost para preencher os labios instantaneamente e ao longo do tempo. Tudo na Carry Case de edicao limitada. Escolha o estilo do Eye Prep.",
+  "caimento_material": [
+   "Kit = Peptide Eye Prep + Peptide Lip Boost Cherry Vanilla Cola + Carry Case",
+   "Edicao limitada",
+   "Desincha os olhos + preenche os labios",
+   "Produto 100% original Rhode (Hailey Bieber)"
+  ],
+  "seo_title": "Rhode Carry Kit - Eye Prep + Lip Boost + Carry Case",
+  "seo_description": "Kit Rhode de edicao limitada: Peptide Eye Prep, Lip Boost e Carry Case. Estilo a escolher. Original, importado, ate 12x.",
+  "tags": [
+   "rhode",
+   "hailey bieber",
+   "combo",
+   "kit",
+   "beleza"
+  ],
+  "category_id": 41852690,
+  "weight": 0.4,
+  "stock": 3
+ }
 ]
