@@ -948,6 +948,33 @@ def monta_payload_cores(p):
     }
 
 
+def monta_payload_combo(p):
+    """Produto UNICO tipo KIT: atributo 'Combo' com N opcoes (cada uma = kit de 4 tons),
+    preco unico (price_brl). A galeria recebe TODAS as fotos dos tons (p['gallery']) para
+    a cliente ver as opcoes; nao ha foto por combo. combos = [{nome, tons:[...]}]."""
+    combos = p["combos"]
+    attr = p.get("variant_attr", "Combo")
+    pr = f'{float(p["price_brl"]):.2f}'
+    variants = [{"price": pr, "stock": p.get("stock", 4),
+                 "values": [{"pt": c["nome"]}],
+                 "weight": p.get("weight", 0.4), "width": 12, "height": 6, "depth": 12}
+                for c in combos]
+    return {
+        "name": {"pt": p["name"]},
+        "description": {"pt": monta_descricao(p)},
+        "brand": p.get("brand", "Rhode"),
+        "published": True,
+        "requires_shipping": True,
+        "attributes": [{"pt": attr}],
+        "categories": p.get("category_ids") or [p["category_id"]],
+        "seo_title": {"pt": p["seo_title"]},
+        "seo_description": {"pt": p["seo_description"]},
+        "tags": ", ".join(p.get("tags", [])),
+        "variants": variants,
+        "images": _montar_imagens(p.get("gallery", []), p.get("imagens_por_url", True)),
+    }
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--arquivo", required=True, help="JSON de produtos, ex.: acne_saias.json")
@@ -982,6 +1009,25 @@ def main():
         mpn = p.get("mpn", "")
         _tam = " | ".join(str(t) for t in p.get("sizes", []))
         print(f"[{i}/{len(produtos)}] {nome}  ->  R$ {p['price_brl']:.0f}  ({p['color']})  [tam: {_tam}]")
+        if p.get("combo_mode"):
+            combos = p["combos"]
+            print(f"    KIT: {len(combos)} combos (preco unico R$ {p['price_brl']:.0f}) | galeria: {len(p.get('gallery', []))} fotos")
+            if not args.live:
+                continue
+            try:
+                existentes = ns.find_by_name(nome)
+                if existentes and not args.substituir:
+                    print("    ja existe na loja -> pulando"); pulados += 1; continue
+                if existentes and args.substituir:
+                    for pid in existentes:
+                        ns.delete(pid)
+                    print(f"    (apaguei {len(existentes)} versao(oes) antiga(s))")
+                ns.create(monta_payload_combo(p))
+                print(f"    + criado ({len(combos)} combos)"); criados += 1
+                time.sleep(1)
+            except Exception as e:  # noqa
+                print(f"    ! falhou: {e}"); falhas += 1
+            continue
         if p.get("color_variants"):
             cvs = p["color_variants"]
             print(f"    produto UNICO com {len(cvs)} cores (1 foto por cor)")
