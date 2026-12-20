@@ -57,7 +57,8 @@ tint_set={
  "seo_description":"Set da Rhode: escolha 4 Peptide Lip Tints entre 9 tons. Original, importado, em ate 12x. Compre na Stivali.",
  "tags":["rhode","hailey bieber","labios","kit","mais vendidos"],
  "sizes":["\u00danico"],"category_id":CAT,"weight":0.3,"stock":2,"color":"\u00danico",
- "shopify_url":"https://www.rhodeskin.com/en-es/products/the-peptide-lip-tint-set","imagens_por_url":True,
+ "images":[IMGBASE+a for a in ["quad-tplt-main.png","tint-set-hero1-mobile_c48b5fea-7890-4537-af8b-259eea708ffa.jpg","tint-set-hero2-mobile_47c1c630-3681-4c28-a991-4c143f790fbb.jpg","tint-set-hero4-mobile_a1367262-ef4c-4adf-9ba6-97bce3ebb261.jpg"]],
+ "imagens_por_url":True,
 }
 
 out=[lip_treat,cleanser,tint_set]
