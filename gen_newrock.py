@@ -61,6 +61,12 @@ def imgs_for(handle, code, n):
     for i in range(1, n): out.append(f"{BASE}{code}_{i}.jpg")
     return out
 
+# handles marcados como MADE TO ORDER no site (selo grid-product__tag--made-to-order)
+MTO = {"m-106gx-c1","m-mili083cctg-c1","m-overztank002g-c1","m-overztank106g-c1","m-106n2-c1",
+       "m-120n2-c1","m-mili083cct3-c1","m-373g-c1","m-373-c471","m-373-c472","m-373-c473",
+       "m-373-c474","m-373-c470","m-mr010-c4","m-776-c10","m-met065-c4","m-1482-c10",
+       "m-314-c13","m-235-c22","m-215-c48","m-1535-s1"}
+
 out = []
 for handle, cents, tp, col, mat, feat, szeu, nimg in DATA:
     code = handle.upper()
@@ -69,13 +75,18 @@ for handle, cents, tp, col, mat, feat, szeu, nimg in DATA:
     tipo = TIPO[tp]
     desc = (f"A {tipo} {code} da colecao {col} da New Rock. {MAT[mat]} {FEAT[feat]} "
             f"Design punk e rock com a forca e o acabamento de uma New Rock original - moda e atitude com o poder extremo da marca.").replace("  ", " ")
+    bullets = [f"{tipo.capitalize()} - colecao {col}", MAT[mat].rstrip('.'),
+               "Design punk/rock original New Rock", "Produto 100% original New Rock"]
+    eh_mto = handle in MTO
+    if eh_mto:
+        desc = "<strong>Pedido sob encomenda.</strong> " + desc
+        bullets.insert(0, "<strong>Pedido sob encomenda (made to order)</strong>")
     out.append({
         "name": "NEW ROCK " + code, "brand": "New Rock", "marca_header": "NEW ROCK", "secao": "DETALHES",
         "color": "\u00danico", "price_brl": PR, "sizes": sizes,
         "images": imgs_for(handle, code, nimg), "imagens_por_url": True,
         "descricao": desc,
-        "caimento_material": [f"{tipo.capitalize()} - colecao {col}", MAT[mat].rstrip('.'),
-                              "Design punk/rock original New Rock", "Produto 100% original New Rock"],
+        "caimento_material": bullets,
         "seo_title": (f"New Rock {code} - {tipo}")[:70],
         "seo_description": (f"{tipo.capitalize()} New Rock {code}, colecao {col}. {MAT[mat].rstrip('.')}. Original, importado, ate 12x na Stivali.")[:160],
         "tags": ["new rock", "newrock", "botas", "novidades", "calcados"],
