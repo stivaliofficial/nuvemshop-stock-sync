@@ -1,0 +1,59 @@
+[
+ {
+  "name": "DR. MARTENS 1461 SUPREME WOVEN NAPPA LUX SHOE",
+  "brand": "Dr Martens",
+  "marca_header": "DR. MARTENS x SUPREME",
+  "secao": "CARACTERÍSTICAS",
+  "color": "2 cores",
+  "price_brl": 4447.0,
+  "variant_attr": "Cor",
+  "variant_attr2": "Tamanho",
+  "single_attr": false,
+  "color_variants": [
+   {
+    "cor": "Black and White — Nappa Lux",
+    "price_brl": 4447.0,
+    "img": "https://cdn.media.amplience.net/i/drmartens/NX_43505002.80?w=1200&fmt=jpg&qlt=85",
+    "sizes": [
+     "36"
+    ]
+   },
+   {
+    "cor": "Plum Purple — Nappa Lux",
+    "price_brl": 4447.0,
+    "img": "https://cdn.media.amplience.net/i/drmartens/NX_43505500.80?w=1200&fmt=jpg&qlt=85",
+    "sizes": [
+     "37",
+     "40"
+    ]
+   }
+  ],
+  "descricao": "A icone 1461 da Dr. Martens ganha uma nova versao em parceria com a Supreme. O cabedal e tecido a mao, fileira por fileira, em couro Nappa Lux macio e liso, com os tres ilhoses classicos. Traz etiqueta com o logo Supreme na lateral e palmilha com co-branding das duas marcas. A sola DMS tem acabamento welted (costura Goodyear) com welt liso. Uma edicao de colecionador que une a construcao original da Dr. Martens ao DNA da Supreme. Escolha a cor e o tamanho disponiveis.",
+  "caimento_material": [
+   "Colab Dr. Martens x Supreme (edicao limitada)",
+   "Cabedal tecido a mao em couro Nappa Lux",
+   "3 ilhoses, logo Supreme na lateral, palmilha co-branded",
+   "Sola DMS welted (costura Goodyear)",
+   "Numeracao europeia (EU) · Produto 100% original Dr. Martens"
+  ],
+  "seo_title": "Dr. Martens x Supreme 1461 Woven Nappa Lux - Collab",
+  "seo_description": "Dr. Martens x Supreme 1461 Woven Nappa Lux: colab 2026 em couro tecido a mao, edicao limitada. Original, importado, ate 12x na Stivali.",
+  "tags": [
+   "dr martens",
+   "supreme",
+   "colab",
+   "1461",
+   "nappa lux",
+   "edicao limitada",
+   "2026"
+  ],
+  "sizes": [
+   "36",
+   "37",
+   "40"
+  ],
+  "category_id": 37386832,
+  "weight": 0.9,
+  "stock": 1
+ }
+]
