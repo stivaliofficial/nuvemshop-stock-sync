@@ -82,15 +82,23 @@
   "brand": "SKYLRK",
   "marca_header": "SKYLRK",
   "secao": "DETALHES",
-  "color": "Melon",
+  "color": "2 cores",
   "price_brl": 3717.0,
-  "images": [
-   "https://cdn.shopify.com/s/files/1/0631/8214/3667/files/juice-melon_1_front.png",
-   "https://cdn.shopify.com/s/files/1/0631/8214/3667/files/juice-melon_2_back_2.png",
-   "https://cdn.shopify.com/s/files/1/0631/8214/3667/files/juice-melon_3_phone_v2.png"
+  "variant_attr": "Cor",
+  "single_attr": true,
+  "color_variants": [
+   {
+    "cor": "Melon",
+    "price_brl": 3717.0,
+    "img": "https://cdn.shopify.com/s/files/1/0631/8214/3667/files/juice-melon_1_front.png"
+   },
+   {
+    "cor": "Chalk",
+    "price_brl": 3717.0,
+    "img": "https://cdn.shopify.com/s/files/1/0631/8214/3667/files/juice-chalk_1_front.png"
+   }
   ],
-  "imagens_por_url": true,
-  "descricao": "O JUICE 1 e um power bank sem fio compacto e magnetico, que gruda na parte de tras do celular e o mantem carregando em movimento. Certificado Qi2, com bateria de 5.000 mAh. Carrega por inducao ou por cabo, pela porta USB-C de entrada e saida. Tem modo trickle charge integrado para carregar fones e outros dispositivos pequenos, e quatro LEDs que mostram a bateria restante.",
+  "descricao": "O JUICE 1 e um power bank sem fio compacto e magnetico, que gruda na parte de tras do celular e o mantem carregando em movimento. Certificado Qi2, com bateria de 5.000 mAh. Carrega por inducao ou por cabo, pela porta USB-C de entrada e saida. Tem modo trickle charge integrado para carregar fones e outros dispositivos pequenos, e quatro LEDs que mostram a bateria restante. Escolha a cor.",
   "caimento_material": [
    "Power bank sem fio magnetico",
    "Certificado Qi2 - bateria de 5.000 mAh",
@@ -98,7 +106,7 @@
    "Modo trickle charge + 4 LEDs de nivel de bateria"
   ],
   "seo_title": "SKYLRK JUICE 1 - Power Bank Magnetico Sem Fio Qi2",
-  "seo_description": "Power bank magnetico sem fio SKYLRK JUICE 1: Qi2, 5.000mAh, USB-C. Marca do Justin Bieber. Original, ate 12x na Stivali.",
+  "seo_description": "Power bank magnetico sem fio SKYLRK JUICE 1: Qi2, 5.000mAh, USB-C, cores Melon e Chalk. Marca do Justin Bieber. Original, ate 12x na Stivali.",
   "tags": [
    "skylrk",
    "justin bieber",
