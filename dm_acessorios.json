@@ -1,0 +1,126 @@
+[
+ {
+  "name": "DR. MARTENS HEART & TASSEL KEYCHAIN",
+  "brand": "Dr Martens",
+  "marca_header": "DR. MARTENS",
+  "secao": "DETALHES",
+  "color": "cores",
+  "price_brl": 1637.0,
+  "variant_attr": "Cor",
+  "single_attr": true,
+  "color_variants": [
+   {
+    "cor": "Black",
+    "price_brl": 1637.0,
+    "img": "https://cdn.media.amplience.net/i/drmartens/NX_43625001.80?w=1200&fmt=jpg&qlt=85"
+   },
+   {
+    "cor": "DMS Red",
+    "price_brl": 1637.0,
+    "img": "https://cdn.media.amplience.net/i/drmartens/NX_43625600.80?w=1200&fmt=jpg&qlt=85"
+   }
+  ],
+  "descricao": "Chaveiro Heart & Tassel da Dr. Martens em Smooth Leather, com coracoes e borlas de couro removiveis e argola para chaves com os detalhes DM's. O Smooth Leather e um couro de nerf corrigido, macio e durável. Escolha a cor.",
+  "caimento_material": [
+   "Chaveiro com coracoes e borlas de couro removiveis",
+   "Smooth Leather com detalhes DM's",
+   "Argola para chaves",
+   "Produto 100% original Dr. Martens"
+  ],
+  "seo_title": "Dr. Martens Heart & Tassel Keychain - Chaveiro de Couro",
+  "seo_description": "Chaveiro Heart & Tassel da Dr. Martens em Smooth Leather, coracoes e borlas removiveis. Original, importado, ate 12x na Stivali.",
+  "tags": [
+   "dr martens",
+   "acessorios",
+   "chaveiro",
+   "pulseira"
+  ],
+  "sizes": [
+   "Único"
+  ],
+  "category_id": 37386830,
+  "weight": 0.1,
+  "stock": 2
+ },
+ {
+  "name": "DR. MARTENS LOGO WRISTBAND",
+  "brand": "Dr Martens",
+  "marca_header": "DR. MARTENS",
+  "secao": "DETALHES",
+  "color": "cores",
+  "price_brl": 1567.0,
+  "variant_attr": "Cor",
+  "single_attr": true,
+  "color_variants": [
+   {
+    "cor": "Black",
+    "price_brl": 1567.0,
+    "img": "https://cdn.media.amplience.net/i/drmartens/NX_43629001.80?w=1200&fmt=jpg&qlt=85"
+   },
+   {
+    "cor": "DMS Pink",
+    "price_brl": 1567.0,
+    "img": "https://cdn.media.amplience.net/i/drmartens/NX_43629650.80?w=1200&fmt=jpg&qlt=85"
+   }
+  ],
+  "descricao": "Pulseira (wristband) com logo AirWair da Dr. Martens, em faixa trancada com argola prateada para chaves e os detalhes DM's. Removivel e versatil. Escolha a cor.",
+  "caimento_material": [
+   "Pulseira AirWair em faixa trancada",
+   "Argola prateada para chaves",
+   "Detalhes DM's - removivel",
+   "Produto 100% original Dr. Martens"
+  ],
+  "seo_title": "Dr. Martens Logo Wristband - Pulseira AirWair",
+  "seo_description": "Pulseira Logo AirWair da Dr. Martens, faixa trancada com argola para chaves. Original, importado, ate 12x na Stivali.",
+  "tags": [
+   "dr martens",
+   "acessorios",
+   "chaveiro",
+   "pulseira"
+  ],
+  "sizes": [
+   "Único"
+  ],
+  "category_id": 37386830,
+  "weight": 0.1,
+  "stock": 2
+ },
+ {
+  "name": "DR. MARTENS CARABINER KEYCHAIN",
+  "brand": "Dr Martens",
+  "marca_header": "DR. MARTENS",
+  "secao": "DETALHES",
+  "color": "cores",
+  "price_brl": 1637.0,
+  "variant_attr": "Cor",
+  "single_attr": true,
+  "color_variants": [
+   {
+    "cor": "Amber Tan",
+    "price_brl": 1637.0,
+    "img": "https://cdn.media.amplience.net/i/drmartens/NX_43626201.80?w=1200&fmt=jpg&qlt=85"
+   }
+  ],
+  "descricao": "Chaveiro Carabiner da Dr. Martens em couro Mayhem, com mosquetao, argola para chaves e pulseira AirWair trancada, com os detalhes DM's. O couro Mayhem tem nerf corrigido para um acabamento liso.",
+  "caimento_material": [
+   "Chaveiro com mosquetao (carabiner)",
+   "Couro Mayhem com detalhes DM's",
+   "Pulseira AirWair trancada + argola",
+   "Produto 100% original Dr. Martens"
+  ],
+  "seo_title": "Dr. Martens Carabiner Keychain - Chaveiro Mosquetao",
+  "seo_description": "Chaveiro Carabiner da Dr. Martens em couro Mayhem, com mosquetao e pulseira AirWair. Original, importado, ate 12x na Stivali.",
+  "tags": [
+   "dr martens",
+   "acessorios",
+   "chaveiro",
+   "pulseira"
+  ],
+  "sizes": [
+   "Único"
+  ],
+  "category_id": 37386830,
+  "weight": 0.1,
+  "stock": 2
+ }
+]
