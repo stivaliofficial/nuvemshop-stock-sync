@@ -4,15 +4,55 @@
   "brand": "Marine Serre",
   "marca_header": "MARINE SERRE",
   "secao": "DETALHES",
-  "color": "Black",
+  "color": "3 cores",
   "price_brl": 8707.0,
-  "images": [
-   "https://cdn.shopify.com/s/files/1/0563/8989/4284/files/MSN003A_RLEA0080_BK99_P_1e0fcc22-b11e-4440-a8cd-72eb59760721.png",
-   "https://cdn.shopify.com/s/files/1/0563/8989/4284/files/MSN003A_RLEA0080_BK99_3.png",
-   "https://cdn.shopify.com/s/files/1/0563/8989/4284/files/WSN003A_RLEA0080_BK99_4.png"
+  "variant_attr": "Cor",
+  "variant_attr2": "Tamanho",
+  "single_attr": false,
+  "color_variants": [
+   {
+    "cor": "Black",
+    "price_brl": 8707.0,
+    "img": "https://cdn.shopify.com/s/files/1/0563/8989/4284/files/MSN003A_RLEA0080_BK99_P_1e0fcc22-b11e-4440-a8cd-72eb59760721.png",
+    "sizes": [
+     "34",
+     "35",
+     "36",
+     "37",
+     "38",
+     "39"
+    ]
+   },
+   {
+    "cor": "Gold",
+    "price_brl": 8707.0,
+    "img": "https://cdn.shopify.com/s/files/1/0563/8989/4284/files/WSN003A_CLEA0074_MT50_P_b1f23b7a-9808-44ac-a447-56f665b5ef7c.png",
+    "sizes": [
+     "33",
+     "34",
+     "35",
+     "36",
+     "37",
+     "38",
+     "39"
+    ]
+   },
+   {
+    "cor": "Silver",
+    "price_brl": 8707.0,
+    "img": "https://cdn.shopify.com/s/files/1/0563/8989/4284/files/WSN003A_CLEA0074_MT10_P.png",
+    "sizes": [
+     "33",
+     "34",
+     "35",
+     "36",
+     "37",
+     "38",
+     "39"
+    ]
+   }
   ],
-  "imagens_por_url": true,
-  "descricao": "Tenis MS Rise Tyko II da Marine Serre, com fechamento em cadarco e cabedal construido em mix de nylon, couro nappa e camurca. Forro 100% poliester e logo Marine Serre em relevo.",
+  "descricao": "Tenis MS Rise Tyko II da Marine Serre, com fechamento em cadarco e cabedal construido em mix de nylon, couro nappa e camurca. Forro 100% poliester e logo Marine Serre em relevo. Escolha a cor e o tamanho.",
   "caimento_material": [
    "Cabedal em nylon, couro nappa e camurca",
    "Fechamento em cadarco",
@@ -20,12 +60,15 @@
    "Forro 100% poliester"
   ],
   "seo_title": "Marine Serre MS Rise Tyko II Sneakers - Tenis",
-  "seo_description": "Tenis Marine Serre MS Rise Tyko II em nylon, nappa e camurca, logo em relevo. Original, importado, ate 12x na Stivali.",
+  "seo_description": "Tenis Marine Serre MS Rise Tyko II em nylon, nappa e camurca, cores Black, Gold e Silver. Original, importado, ate 12x na Stivali.",
   "tags": [
    "marine serre",
+   "tenis",
+   "sneakers",
    "importado"
   ],
   "sizes": [
+   "33",
    "34",
    "35",
    "36",
